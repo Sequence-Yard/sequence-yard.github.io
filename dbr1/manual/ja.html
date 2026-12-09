@@ -634,13 +634,13 @@
 <h3 id="synthsound">音を作る（SOUND）</h3>
 <figure><img src="img/synth_preset.webp" alt="プリセットの一覧"><figcaption>PRESET ▾ の一覧。種類で絞り込み、タップで入れて試し弾き</figcaption></figure>
 <p><b>PRESET ▾</b>（左の列の一番上）: 内蔵の音色 100 種類（BASS / LEAD / BRASS / STRINGS / PAD / CHOIR / KEYS / PLUCK / ARP / FX）から選びます。タップで入れて試し弾きし、開いたまま次を試せます（↶ で戻せます。ミキサー・MIDI・パートの名前は変わりません）。下の欄に名前を付けて <b>SAVE</b> すると、今の音色を <b>USER</b> に残せます（端末に保存。× で消す）。ボタンの下に最後に入れたプリセットの名前が出ます。</p>
-<p>左の番号の順に進むと、シンセの音作りの基本どおりに音ができます（上の流れの図からも選べます。<b>NEXT ▶</b> で次へ、<b>KEYS</b> で下の鍵盤を出して試し弾き）。どのページも、左に絵（波形・フィルターの形・エンベロープなど）、右に設定です。</p>
+<p>左の番号の順に進むと、シンセの音作りの基本どおりに音ができます（上の流れの図からも選べます。<b>NEXT ▶</b> で次へ、<b>KEYS</b> で下の鍵盤を出して試し弾き。鍵盤の左の <b>VEL</b> のタップで弾く強さを 30 → 64 → 100 → 127 と変えられるので、強さでフィルターが開く VEL→FLT なども確かめられます）。どのページも、左に絵（波形・フィルターの形・エンベロープなど）、右に設定です。</p>
 <table>
 <tr><th>ページ</th><th>内容</th></tr>
 <tr><td>1 OSC / FM / SAMPLE</td><td><b>ENGINE</b> で音源の方式を選びます。<b>ANALOG</b> = 波形 2 つ（SAW / SQR / TRI / SIN / PULSE / SUPER = 7 本重ねたのこぎり波）+ ノイズを混ぜる（2 つ目は半音・微調整でずらせる、PW = パルスの幅、SUPER の DETUNE / SPREAD）。<b>FM</b> = 4 つのオペレーターが揺らし合う（アルゴリズム 8 種、各 RATIO・LEVEL・DECAY・SUSTAIN、FEEDBACK）。<b>SAMPLE</b> = 録った音・ファイルを鍵盤の高さで鳴らす（→ 下の「SAMPLE」）</td></tr>
 <tr><td>2 FILTER</td><td>フィルター（LP / HP / BP など）・CUTOFF・RESO、エンベロープ（ADSR）とその量（ENV AMT、マイナスも）、KEY TRACK（高い音ほど開く）、VEL（強いほど開く）</td></tr>
 <tr><td>3 AMP</td><td>音量のエンベロープ（ATTACK / DECAY / SUSTAIN / RELEASE）</td></tr>
-<tr><td>4 LFO</td><td>ゆっくり揺らす: RATE・DEPTH と揺らす先（PITCH = ビブラート / CUTOFF = ワウ / AMP = トレモロ / PW）</td></tr>
+<tr><td>4 LFO</td><td>ゆっくり揺らす: 波形（SINE / TRI / SAW = 上がる / RAMP = 下がる / SQR / S&amp;H = 1 周ごとにでたらめな値）・RATE・DEPTH と揺らす先（PITCH = ビブラート / CUTOFF = ワウ / AMP = トレモロ / PW）</td></tr>
 <tr><td>5 VOICE</td><td>POLY（同時に鳴らす音の数）/ MONO（1 音。GLIDE = 音から音へすべらせる、ノートの SLIDE でつなぐ）、<b>ARP</b>（アルペジエーター: 押さえた和音を UP / DOWN / UP-DN / RAND / ORDER / CHORD で、1/4〜1/32 の速さ・1〜4 オクターブ・音の長さ GATE・HOLD = 離しても続ける。再生中はテンポに合わせて刻みます）</td></tr>
 <tr><td>6 FX</td><td>エフェクトのスロット 4 つ。EFFECTS（COMP / CHORUS / PHASER / WAH / SWEEP / CRUSH / FLANGE）と、遊びで使える FUN 9 種: <b>GATE</b>（16 ステップのパターンで音量を刻む）・<b>AUTO PAN</b>（テンポに合わせて左右）・<b>STUTTER</b>（拍の頭でときどき短くくり返す）・<b>TAPE STOP</b>（小節の終わりでテープが止まるように）・<b>REVERSE</b>（ときどき直前を逆向きに）・<b>VOWEL</b>（母音のフィルター）・<b>RESONATOR</b>（決めた音で響く）・<b>RING MOD</b>（金属的な音）・<b>LO-FI</b>（テープの揺れ・こもり）。<b>MOVE</b> で順番を入れ替え（つなぐ順で音が変わります）、BYPASS で一時的に外す。選んだエフェクトの絵・説明・使い方のこつも出ます</td></tr>
 <tr><td>7 OUTPUT</td><td>音量・PAN・EQ（3 バンド）・REVERB / DELAY へのセンド（リズムのトラックと同じマスターの FX）と、MIDI（→ 下の「MIDI」）</td></tr>
