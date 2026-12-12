@@ -523,6 +523,7 @@
 <tr><td>PAD</td><td>トラックの音を鳴らします（REC 中は記録。強さはパッドの強さの設定）。再生などでそのトラックが鳴ったときも、右のパッドと同じく少しの間光ります</td></tr>
 <tr><td>MUTE・SOLO</td><td>TRACK で 1 トラックを選ぶほか、<b>ALL 16 TRACKS</b>（16 トラック全部。1 つでもオンなら全部オフ、全部オフなら全部オン）、<b>INVERT ALL</b>（16 トラックのオン・オフをそれぞれ反転）、シンセのパート S1〜S4</td></tr>
 <tr><td>SYNTH FX</td><td>シンセのパートのエフェクトのスロット 1 つの ON / OFF（音作りの BYPASS と同じ）</td></tr>
+<tr><td>SYNTH SOUND</td><td>シンセのパートの音色を切り替え: ENGINE（ANALOG / FM）・OSC 1 / OSC 2 の波形・WAVETABLE（内蔵の表）・FM ALGO。決めた値にするか、◀ PREV / NEXT ▶ で 1 つずつ。波形・表を選ぶとパートは ANALOG に、ALGO なら FM に。WHILE HELD なら離すと前の音色へ（SAMPLE は音を選ぶ必要があるので対象外）</td></tr>
 <tr><td>PATTERN・◀ PATTERN・PATTERN ▶</td><td>決めた番号のパターンへ / 前・次のパターンへ。再生中に切り替わるタイミングは、ふだんはメニューの Pattern switch のとおり。PATTERN のボタンは <b>SWITCH (while playing)</b> でボタンごとに DEFAULT（メニューのとおり、既定）/ BAR / BEAT / NOW を選べます。PRESS を <b>WHILE HELD</b> にすると、押している間だけそのパターンになり、離すと元のパターンに戻ります（離すまでに別のパターンを選んでいたら、そちらのまま。NOW と組み合わせると、押している間だけのフィルインに）</td></tr>
 <tr><td>SCENE A・SCENE B・SCENE A⇄B</td><td>FX シーンの切り替え</td></tr>
 <tr><td>REVERB・DELAY・DIST</td><td>エフェクトの ON / OFF</td></tr>
@@ -681,7 +682,7 @@
   <li><b>MIDI IN</b>（7 OUTPUT の MIDI）: パートごとに受けるチャンネル（既定 S1〜S4 = ch 2〜5。ドラムの ch 10 とは別。MIDI… の IN CH に 2〜5 のどれかを選んでいるときは、そのチャンネルはリズムのトラック用になり、そのパートの IN は OFF が既定です）。そのチャンネルの MIDI キーボードの音でパートが鳴り、REC 中は記録します。ピッチベンドとモジュレーションホイールも効きます（この 2 つは記録しません）。</li>
   <li><b>MIDI OUT</b>: パートごとに送るチャンネルと、送り先 <b>SEND TO</b>（MIDI OUTPUT = MIDI… の OUT の機器 / つないでいる機器のポート。端末に保存。選んだ機器をつないでいない間は送りません）。シーケンスの音は長さどおり、鍵盤の音は離したときにノートオフ。ARP が ON なら刻んだアルペジオの音を送ります。<b>MIDI ONLY</b> = DBR-1 の中では鳴らさず、外のシンセだけを鳴らします（アルペジエーターも動きます）。</li>
   <li><b>CC</b>: 外のつまみでパートの音を動かせます（番号は MIDI… の CC MAP… の SYNTH の列。LEARN でも）。TARGET が SELECTED TRACK のときは、パートの IN のチャンネルに来た CC と、SYN の画面を開いている間に MIDI… の IN の CH に来た CC が、そのパートに効きます。CH 1-16 = TRACKS のときは、SYNTH の列の項目だけが、パートの IN のチャンネルで効きます。CC の SEND が ON なら、動かしたつまみをパートの MIDI OUT へ送ります。</li>
-  <li><b>パフォーマンス画面</b>（→ <a href="#performscreen">7</a>）: ボタンの MUTE / SOLO と <b>SYNTH FX</b>（スロットの ON / OFF）、フェーダー・ノブの PARAMETER で S1〜S4 を選べます。メインフェーダーの <a href="#macro">USER</a> にも、パートのつまみを割り当てられます。</li>
+  <li><b>パフォーマンス画面</b>（→ <a href="#performscreen">7</a>）: ボタンの MUTE / SOLO と <b>SYNTH FX</b>（スロットの ON / OFF）・<b>SYNTH SOUND</b>（発音方式・波形・ウェーブテーブル・FM ALGO の切り替え）、フェーダー・ノブの PARAMETER で S1〜S4 を選べます。メインフェーダーの <a href="#macro">USER</a> にも、パートのつまみを割り当てられます。</li>
   <li><b>ミキサー</b>: MIX の右上の <b>SYNTH + AUDIO</b>（スマートフォンは SYN + AUD）で S1〜S4 のストリップ（音量・パン・EQ・メーター・S / M。7 OUTPUT と同じ値）。</li>
   <li><b>オートメーション</b>: AUTO の画面の対象に S1〜S4（→ <a href="#automation">8</a>）。音量・PAN・フィルター・センドのほか、ENV AMT・エンベロープ・FM の RATIO / LEVEL・LFO・GLIDE・スロットのエフェクトのつまみなどの線を描けます（FREE / LINE / WAVE。パートはステップのロックではなく線だけ）。一覧には今の音色で使っているものが並びます。<b>REC</b> を点けて再生中に、音作り・ミキサーのこれらのつまみを動かすと、その動きを線に記録します。再生中は、線のあるつまみが線に合わせて動きます。</li>
   <li><b>書き出し</b>（→ <a href="#save">11</a>）: WAV・M4A・MP4 にシンセも入ります。STEMS ではパートごとに 1 本、MIDI ファイルではパートの音を音の高さ・長さのとおりに（Type 1 はパートごとのトラック）。ARP が ON のパートは、刻んだアルペジオの音を書きます。</li>
