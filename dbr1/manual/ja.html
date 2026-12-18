@@ -77,7 +77,7 @@
 <tr><td class="n"><span class="num">17</span></td><td>LEN・ページ・FOLLOW</td><td>パターンの長さ（1〜64 ステップ）、表示するページ（1〜4）、ページを再生位置に合わせるか。<b>A+B</b> = A と B の 16 トラックを並べて表示（行の左の帯の色がバンク。B の行を触ると、そのトラックが選ばれます）</td></tr>
 <tr><td class="n"><span class="num">18</span></td><td>SWIPE</td><td>なぞって入力するときの間隔（1/16 = 毎ステップ・1/8 = 2 つおき・3/16 = 3 つおき・1/4 = 4 つおき・1/2 = 8 つおき）と GAPS（間のステップも消す）。どれもタップ 1 回で切り替わります（→ <a href="#beat">2</a>）</td></tr>
 <tr><td class="n"><span class="num">19</span></td><td>FLT（全体フィルター）/ USER</td><td>上へ動かすとハイパス、下へ動かすとローパス。上の名前のタップで USER1・USER2 …（割り当てたパラメーターの足し引き）に切り替え、長押しで割り当て（→ <a href="#macro">7</a>）</td></tr>
-<tr><td class="n"><span class="num">20</span></td><td>ROLL・SLIP・REV</td><td>演奏用のボタン（→ <a href="#perform">7</a>）。<b>ERASE</b> = 押さえたままパッドを押さえると、再生位置が通ったそのトラックの音を消します（止まっているときは、そのトラックのこのパターンの音を全部消します。↶ で戻せます）</td></tr>
+<tr><td class="n"><span class="num">20</span></td><td>ROLL・SLIP・REV</td><td>演奏用のボタン（→ <a href="#perform">7</a>）。<b>ERASE</b> = 押さえたままパッドを押さえると、再生位置が通ったそのトラックの音を消します（再生中は押さえている間だけで、短く押しただけでは消えないことがあります。離したときに消した数を知らせます。止まっているときは、そのトラックのこのパターンの音を全部消します。↶ で戻せます）</td></tr>
 <tr><td class="n"><span class="num">21</span></td><td>パッド</td><td>叩くと鳴り、そのトラックを選択します（別のバンクのパッドならバンクも切り替わります）。再生中は鳴ったトラックのパッドが光ります。MIDI の機器をつないでいると、右下にノート番号（MIDI… の NOTES の対応。MIDI の機器から鳴らすときの番号・外へ送る番号）が出ます。パッドに MIDI を割り当てていれば「MIDI 60」のように、送るノート（和音は根音）を出します。止まっているときに<b>長押し</b>するとメニュー: Sounds… / ● Record into this pad… / ✦ Generate… / MIDI… / Rename… / Color… / Swap with…</td></tr>
 <tr><td class="n"><span class="num">22</span></td><td>タブ</td><td>SOUND / FILTER / VELOCITY / FX / SONG の切り替え。タブの下に、いま触っているトラックの名前と色が出ます</td></tr>
 </table>
@@ -459,7 +459,7 @@
 <figure class="small"><img src="img/tab_fx_master.webp" alt="MASTER"></figure>
 <div>
 <ul>
-  <li><b>Sidechain</b>: <b>trigger</b> で選んだトラック（キックなど）が鳴るたびに（シンセのパート S1〜S4 を選べば、そのパートが音を鳴らし始めるたびに。アルペジオの音も）、ほかのトラックの音量を <b>depth</b> だけ下げ、<b>release</b>（30〜630ms）で戻します。ハウス・テクノの「ポンピング」が作れます。音を分析せず鳴るタイミングで下げるので軽く、ミュート中のトラックでは下げません。</li>
+  <li><b>Sidechain</b>: <b>trigger</b> で選んだトラック（キックなど）が鳴るたびに（シンセのパート S1〜S4 を選べば、そのパートが音を鳴らし始めるたびに。アルペジオの音も）、ほかのトラックの音量を <b>depth</b> だけ下げ、<b>release</b>（30〜630ms）で戻します。下げるトラックは <b>duck</b> で選べます（既定は ALL = 全部。キックでシンセのベースだけ下げる、など。ドラムの 16 トラックとシンセの S1〜S4 から。オーディオトラックは下げません）。ハウス・テクノの「ポンピング」が作れます。音を分析せず鳴るタイミングで下げるので軽く、ミュート中のトラックでは下げません。</li>
   <li><b>glue comp</b>: 全体を軽く圧縮してまとまりを出します（0 = OFF）。リバーブ・ディレイの後、全体フィルターの前にかかります。</li>
   <li>MASTER の設定はプロジェクトに保存されます（↶ の対象外。MASTER の音量と同じ）。書き出しにもかかります。</li>
 </ul>
@@ -555,6 +555,7 @@
 <tr><th>フェーダー・ノブの CONTROLS</th><th>はたらき</th></tr>
 <tr><td>FLT</td><td>全体フィルター（上 = ハイパス、下 = ローパス）</td></tr>
 <tr><td>USER</td><td>USER1〜8 の割り当てを足し引きします（→ <a href="#macro">USER</a>）。メインフェーダーの USER とも足し合わされ、いくつ同時に動かしてもかまいません。<b>Edit USER…</b> で割り当ての画面へ</td></tr>
+<tr><td>PERF VOL</td><td>演奏用の音量。トラックの音量（SOUND の volume）はそのままに、上から掛けて上げ下げします。<b>3/4 の位置 = 0 dB</b>（作ったバランスのまま）、上は +6 dB まで。ダブルタップで 0 dB に戻ります。TARGET で SELECTED TRACK・決まったトラック・シンセの S1〜S4 を選びます。保存せず、書き出しにもかかりません（RECORD の録音には入ります）</td></tr>
 <tr><td>MIDI (external)</td><td>外部の機材へ MIDI を送ります。SEND で値の形を選びます: <b>CC 0–127</b>（下 = 0、上 = 127）/ <b>CC PAN</b>（真ん中 = 64。表示は L64〜C〜R63、パンのように真ん中のあるパラメーター向け）/ <b>PITCH BEND</b>（14bit、真ん中 = 0）/ <b>AFTERTOUCH</b>（チャンネルプレッシャー 0〜127）</td></tr>
 <tr><td>PARAMETER</td><td>パラメーター 1 つ。TARGET で SELECTED TRACK（選択中のトラック）・決まったトラック（17 種類）、シンセのパート S1〜S4（その音色で使っているつまみ）か、FX / MASTER（13 種類）を選びます</td></tr>
 </table>

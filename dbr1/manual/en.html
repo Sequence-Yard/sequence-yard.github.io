@@ -77,7 +77,7 @@
 <tr><td class="n"><span class="num">17</span></td><td>LEN, pages, FOLLOW</td><td>Pattern length (1–64 steps), the page on screen (1–4), and whether the page follows the playhead. <b>A+B</b> shows all 16 tracks of A and B (the stripe on the left shows the bank; touching a B row selects that track)</td></tr>
 <tr><td class="n"><span class="num">18</span></td><td>SWIPE</td><td>The spacing used when you swipe across steps (1/16 = every step, 1/8 = every 2nd, 3/16 = every 3rd, 1/4 = every 4th, 1/2 = every 8th) and GAPS (also clears the steps in between). Each is a single tap (→ <a href="#beat">2</a>)</td></tr>
 <tr><td class="n"><span class="num">19</span></td><td>FLT (master filter) / USER</td><td>Up = high-pass, down = low-pass. Tap the name above it to switch to USER1, USER2 … (adds to / subtracts from assigned parameters); long-press to assign (→ <a href="#macro">7</a>)</td></tr>
-<tr><td class="n"><span class="num">20</span></td><td>ROLL, SLIP, REV</td><td>Performance buttons (→ <a href="#perform">7</a>). <b>ERASE</b>: hold it and hold a pad to erase that track's notes as the playhead passes (when stopped, it erases all of that track's notes in this pattern; ↶ undoes it)</td></tr>
+<tr><td class="n"><span class="num">20</span></td><td>ROLL, SLIP, REV</td><td>Performance buttons (→ <a href="#perform">7</a>). <b>ERASE</b>: hold it and hold a pad to erase that track's notes as the playhead passes (while playing it only erases while you hold the pad, so a short tap may erase nothing — it tells you how many it erased when you let go; when stopped, it erases all of that track's notes in this pattern; ↶ undoes it)</td></tr>
 <tr><td class="n"><span class="num">21</span></td><td>Pads</td><td>Hit to play the sound and select that track (a pad of the other bank switches the bank too). While playing, the pad of each track that plays lights up. With a MIDI device connected, the bottom right shows the note number (MIDI… NOTES mapping: the note that plays the pad from a MIDI device and that is sent out). On a pad with MIDI assigned it reads like “MIDI 60”, the note it sends (the root for a chord). When stopped, <b>long-press</b> a pad for a menu: Sounds… / ● Record into this pad… / ✦ Generate… / MIDI… / Rename… / Color… / Swap with…</td></tr>
 <tr><td class="n"><span class="num">22</span></td><td>Tabs</td><td>Switch between SOUND, FILTER, VELOCITY, FX and SONG. The name and colour of the track you are editing show just below the tabs</td></tr>
 </table>
@@ -459,7 +459,7 @@
 <figure class="small"><img src="img/tab_fx_master.webp" alt="MASTER"></figure>
 <div>
 <ul>
-  <li><b>Sidechain</b>: each time the <b>trigger</b> track (a kick, say) plays — or, if you pick a synth part S1–S4, each time that part starts a note (arpeggio notes too) — the other tracks dip by <b>depth</b> and come back over <b>release</b> (30–630 ms) — the house / techno "pump". It follows the hits instead of analysing the sound, so it is light; a muted trigger track does not duck.</li>
+  <li><b>Sidechain</b>: each time the <b>trigger</b> track (a kick, say) plays — or, if you pick a synth part S1–S4, each time that part starts a note (arpeggio notes too) — the other tracks dip by <b>depth</b> and come back over <b>release</b> (30–630 ms). <b>duck</b> picks which tracks dip (ALL by default; for example only the synth bass under the kick — any of the 16 drum tracks and synth parts S1–S4; the audio track never dips) — the house / techno "pump". It follows the hits instead of analysing the sound, so it is light; a muted trigger track does not duck.</li>
   <li><b>glue comp</b>: gentle compression on the whole mix to glue it together (0 = off). It comes after reverb / delay and before the master filter.</li>
   <li>MASTER settings are saved with the project (not undoable, like the MASTER volume) and apply to exports.</li>
 </ul>
@@ -555,6 +555,7 @@
 <tr><th>Fader / knob CONTROLS</th><th>What it does</th></tr>
 <tr><td>FLT</td><td>Master filter (up = high-pass, down = low-pass)</td></tr>
 <tr><td>USER</td><td>Adds / subtracts a USER1–8 assignment (→ <a href="#macro">USER</a>). It adds up with the main fader's USER, and any number can move at once. <b>Edit USER…</b> opens the assignment screen</td></tr>
+<tr><td>PERF VOL</td><td>Live volume. It sits on top of the track's own volume (SOUND volume) without changing it: <b>3/4 of the way up = 0 dB</b> (the mix as you set it), up to +6 dB at the top. Double-tap returns to 0 dB. Under TARGET, choose SELECTED TRACK, a fixed track or a synth part S1–S4. Not saved and not applied to exports (RECORD captures it)</td></tr>
 <tr><td>MIDI (external)</td><td>Sends MIDI to external gear. SEND picks the value format: <b>CC 0–127</b> (bottom = 0, top = 127) / <b>CC PAN</b> (center = 64, shown L64 – C – R63, for parameters with a center such as pan) / <b>PITCH BEND</b> (14-bit, center = 0) / <b>AFTERTOUCH</b> (channel pressure 0–127)</td></tr>
 <tr><td>PARAMETER</td><td>A single parameter. Under TARGET, choose SELECTED TRACK, a fixed track (17 parameters), a synth part S1–S4 (the knobs its sound uses) or FX / MASTER (13 parameters)</td></tr>
 </table>
