@@ -1,0 +1,1050 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DBR-1 取扱説明書 | Android サンプリング・リズムマシン</title>
+<meta name="description" content="DBR-1（Android のサンプリング・リズムマシン）の取扱説明書。ステップ入力・パッド・サンプリング・FX・オートメーション・ソング・MIDI・書き出しの使い方。">
+<link rel="canonical" href="https://sequence-yard.github.io/dbr1/manual/ja.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Sequence Yard">
+<meta property="og:title" content="DBR-1 取扱説明書 | Android サンプリング・リズムマシン">
+<meta property="og:description" content="DBR-1（Android のサンプリング・リズムマシン）の取扱説明書。ステップ入力・パッド・サンプリング・FX・オートメーション・ソング・MIDI・書き出しの使い方。">
+<meta property="og:url" content="https://sequence-yard.github.io/dbr1/manual/ja.html">
+<meta property="og:image" content="https://sequence-yard.github.io/dbr1/og.png">
+<meta property="og:locale" content="ja_JP">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" hreflang="ja" href="https://sequence-yard.github.io/dbr1/manual/ja.html">
+<link rel="alternate" hreflang="en" href="https://sequence-yard.github.io/dbr1/manual/en.html">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+
+<p class="sitenav"><a href="../">← DBR-1 トップ</a></p>
+<header class="cover">
+  <span class="lang"><a href="en.html">English</a></span>
+  <h1>DBR-1</h1>
+  <p>サンプリング・リズムマシン 取扱説明書</p>
+  <p class="qs-link"><a href="quick_ja.html">はじめての方へ: クイックスタート →</a></p>
+  <p class="qs-link"><a href="release-notes_ja.html">リリースノート（バージョンごとの変更） →</a></p>
+</header>
+
+<nav class="toc">
+  <strong>目次</strong>
+  <ol>
+    <li><a href="#overview">画面の見かた</a></li>
+    <li><a href="#beat">ビートを作る</a></li>
+    <li><a href="#track">トラックの操作</a></li>
+    <li><a href="#rec">パッドとリアルタイム録音</a></li>
+    <li><a href="#sound">音を変える（SOUND / FILTER）</a></li>
+    <li><a href="#fx">エフェクト（FX）</a></li>
+    <li><a href="#perform">演奏用の機能（ROLL / REV / フィルター）</a></li>
+    <li><a href="#pattern">パターンとソング</a></li>
+    <li><a href="#synth">シンセトラック（SYN）</a></li>
+    <li><a href="#tempo">テンポ</a></li>
+    <li><a href="#save">保存・読み込み・共有</a></li>
+    <li><a href="#midi">MIDI と USB オーディオ</a></li>
+    <li><a href="#trouble">困ったとき</a></li>
+    <li><a href="#spec">仕様</a></li>
+  </ol>
+</nav>
+
+<!-- ============================================================ -->
+<section id="overview">
+<h2>1. 画面の見かた</h2>
+
+<h3>タブレット</h3>
+<figure><img src="img/tablet_overview.webp" alt="タブレットの画面"></figure>
+<table>
+<tr><th class="n">#</th><th>名前</th><th>はたらき</th></tr>
+<tr><td class="n"><span class="num">1</span></td><td>ロゴ</td><td>タップでメニュー: この説明書（<b>Manual</b>）、1 分の案内（<b>Quick tour</b>）、デモソング（<b>Demo songs…</b>）、ジャンルのテンプレート（<b>Templates…</b>）、設定（<b>Settings…</b>）、このアプリについて（<b>About</b>）。<b>Settings…</b> には、説明・注意・確認の文の言語（<b>LANGUAGE</b>: AUTO = 端末の言語 / EN / 日本語 / ES / PT / FR / DE / RU。ボタンなどの名前は英語のまま。ES〜RU にするとこの説明書はその言語のクイックスタートから開きます）、MIDI の設定（MIDI…）・オーディオの入出力（Audio I/O…）、STOP の後の PLAY を頭から / 続きから（After STOP）、再生中のパターンの切り替えのタイミング（Pattern switch）、パターンが変わったら前の音を止めるか（Cut sounds on switch）、トラック名に触れたとき・ステップを入れたときに音を鳴らすか（Sound on track tap / Sound on step input）、画面を消さない（<b>Keep screen on</b>: OFF = 端末の設定どおり / WHILE PLAYING = 再生中だけ（既定）/ ALWAYS = いつも。ライブで画面が消えてロックされないように）、画面が消えても・ロックされても再生を続ける（<b>Play in background</b>: 既定 ON。再生中は <b>STOP</b> つきの通知が出ます。録音・サンプリング・書き出しの最中は今までどおり止まります）、オートメーションの動きの表示（Animate automation）、読み込む音の長さの上限（Max sample length）、シンセの同時発音数の上限（Max synth voices）、スマートフォンと同じ配置にする（Phone layout）が、それぞれ短い説明つきで並びます。初めて起動したときは、デモ曲を聴く / 1 分の案内で始める / テンプレートから始める / そのまま始める、を選ぶカードが出ます。デモ曲は選ぶとすぐに鳴ります。<b>1 分の案内</b>は、PLAY・ステップ・パッド・SAVE を順に枠と吹き出しで指し、実際に操作すると次へ進みます（NEXT でも進み、SKIP でやめられます）。あとからメニューの Quick tour でもう一度見られます（スマホは ≡ のメニュー）。開いているプロジェクトの名前は、ロゴのすぐ下に出ます（長い名前は「…」で省略。全体はメニューの先頭の PROJECT: …）。まだ保存していなければ出ません</td></tr>
+<tr><td class="n"><span class="num">2</span></td><td>SAVE / LOAD</td><td>プロジェクト・パターン・キットの保存と読み込み（→ <a href="#save">11</a>）。LOAD の Templates… でジャンルの定番ビート（→ <a href="#templates">2</a>）、Demo songs… でデモソング（→ <a href="#demosongs">2</a>）、Built-in kits… で内蔵のキット（→ <a href="#builtinkits">2</a>）。LOAD の先頭の <b>New project…</b> で空のプロジェクトを始めます（全パターン・ソングを空に、キットを内蔵の音に、BPM 120。先に保存するかを選べ、↶ で戻せます）。SAVE → Project の名前は、開いているプロジェクト（読み込んだ・保存したファイル、デモ曲なら曲名）の名前が最初から入るので、そのまま OK で上書きできます</td></tr>
+<tr><td class="n"><span class="num">3</span></td><td>パターン番号</td><td>◀ ▶ で切り替え（00〜99）。タップで<b>パターンの一覧</b>（10 × 10。中身のある番号は色付き、今の番号は緑。タップで切り替え。スマートフォンも同じ一覧が画面の真ん中に出ます）。選ぶと一覧は閉じます。一覧の下の <b>KEEP OPEN</b> をオンにすると閉じなくなり（上の Copy・Paste・Clear・Duplicate の後も）、ライブで続けてパターンを切り替えられます（閉じるのは <b>Close</b> か一覧の外をタップ）。長押しでメニュー: <b>Duplicate to next empty</b>（今のパターンを次の空いた番号へ写してそこへ移る。バリエーション作りに）、コピー / ペースト / 消去、FX だけのコピー / ペースト。一覧の上にも Duplicate to next empty があります。メニューの <b>Rename…</b> でパターンに名前（「Intro」「Drop」など、12 文字まで）を付けると、パターンの一覧に出ます。<b>Color…</b> でパターンに色（NONE で色なし）。パターンの一覧・ソングの行がその色になり、パターン番号の下にも色の線が出ます</td></tr>
+<tr><td class="n"><span class="num">4</span></td><td>SEQ / SYN / AUTO / MIX / PERF / SONG</td><td>左の大きな場所に出す画面の切り替え（今の画面が点灯）。SYN = シンセトラック（→ <a href="#synth">9</a>）。SEQ = ステップ、MIX = ミキサー（→ <a href="#mixer">ミキサー</a>）、AUTO = オートメーション（→ <a href="#automation">オートメーション</a>）、PERF = パフォーマンス画面（→ <a href="#performscreen">7</a>）、SONG = ソングの画面（→ <a href="#songscreen">8</a>）。SEQ 以外の画面では、端末の「戻る」でその画面を閉じます</td></tr>
+<tr><td class="n"><span class="num">5</span></td><td>BANK A / B</td><td>表示するトラック（A01〜A08 / B01〜B08）の切り替え。今のバンクは、トラックの並びの背景の色（A = 緑、B = 紫）と左の帯でも分かります。パッドで別のバンクのトラックを選ぶとバンクも切り替わり、スイッチと帯が少しの間光ります</td></tr>
+<tr><td class="n"><span class="num">6</span></td><td>REC</td><td>録音の待機。点灯中に再生してパッドを叩くと、ステップに記録されます（→ <a href="#rec">4</a>）</td></tr>
+<tr><td class="n"><span class="num">7</span></td><td>METRO</td><td>メトロノームの ON / OFF</td></tr>
+<tr><td class="n"><span class="num">8</span></td><td>PLAY / STOP</td><td>再生と停止。PLAY モードが SONG のときはボタンが <b>▶ SONG</b>（紫）になり、ソング全体を再生します（編集中のパターンだけ鳴らすには、SONG タブの PLAY を PATTERN に）。止めた後の PLAY は、既定では頭から再生します。メニューの <b>After STOP</b> を <b>continue</b> にすると、止めた位置の続きから再生します（パターン・ソングの行がそのままのとき。止めている間にパターンを選び直すと頭から。ソングを最後まで再生したときも頭から。MIDI クロックを送っていれば、位置（Song Position Pointer）と Continue を送ります）</td></tr>
+<tr><td class="n"><span class="num">9</span></td><td>CLEAR</td><td>表示中のバンクのステップを消す（確認が出ます。↶ で戻せます）</td></tr>
+<tr><td class="n"><span class="num">10</span></td><td>↶ ↷</td><td>元に戻す / やり直す（最大 100 回）</td></tr>
+<tr><td class="n"><span class="num">11</span></td><td>TAP</td><td>リズムに合わせて叩くとテンポを設定</td></tr>
+<tr><td class="n"><span class="num">12</span></td><td>BPM</td><td>テンポ。タップでスライダー、長押しで数字入力（→ <a href="#tempo">10</a>）</td></tr>
+<tr><td class="n"><span class="num">13</span></td><td>SWING / ALL S / ALL M</td><td>スウィング（タップでスライダー、横にドラッグでも変更）と、バンク全体のソロ / ミュート</td></tr>
+<tr><td class="n"><span class="num">14</span></td><td>再生位置</td><td>今鳴っているステップ。録音のカウントイン中は赤く光ります。鳴ったステップのボタンもパッドと同じように一瞬光ります</td></tr>
+<tr><td class="n"><span class="num">15</span></td><td>トラック名・S・M</td><td>タップで選択（その音が鳴ります）、長押しでメニュー（→ <a href="#track">3</a>）。名前の下の <b>⋯</b> は長押しでメニューが出る印（パターン番号も同じ）。S = ソロ、M = ミュート</td></tr>
+<tr><td class="n"><span class="num">16</span></td><td>ステップ</td><td>タップで ON / OFF。中のバーの高さは音の強さ（ベロシティ）。<b>長押ししたまま、右の SOUND・FILTER・FX のつまみを動かす</b>と、そのステップだけの値（ロック）になります（もとの値は変わりません。全体のつまみはそのステップの位置に）。ロックのあるステップは左下に白い四角が付きます</td></tr>
+<tr><td class="n"><span class="num">17</span></td><td>LEN・ページ・FOLLOW</td><td>パターンの長さ（1〜64 ステップ）、表示するページ（1〜4）、ページを再生位置に合わせるか。<b>A+B</b> = A と B の 16 トラックを並べて表示（行の左の帯の色がバンク。B の行を触ると、そのトラックが選ばれます）</td></tr>
+<tr><td class="n"><span class="num">18</span></td><td>SWIPE</td><td>なぞって入力するときの間隔（1/16 = 毎ステップ・1/8 = 2 つおき・3/16 = 3 つおき・1/4 = 4 つおき・1/2 = 8 つおき）と GAPS（間のステップも消す）。どれもタップ 1 回で切り替わります（→ <a href="#beat">2</a>）</td></tr>
+<tr><td class="n"><span class="num">19</span></td><td>FLT（全体フィルター）/ USER</td><td>上へ動かすとハイパス、下へ動かすとローパス。上の名前のタップで USER1・USER2 …（割り当てたパラメーターの足し引き）に切り替え、長押しで割り当て（→ <a href="#macro">7</a>）</td></tr>
+<tr><td class="n"><span class="num">20</span></td><td>ROLL・SLIP・REV</td><td>演奏用のボタン（→ <a href="#perform">7</a>）。<b>ERASE</b> = 押さえたままパッドを押さえると、再生位置が通ったそのトラックの音を消します（再生中は押さえている間だけで、短く押しただけでは消えないことがあります。離したときに消した数を知らせます。止まっているときは、そのトラックのこのパターンの音を全部消します。↶ で戻せます）</td></tr>
+<tr><td class="n"><span class="num">21</span></td><td>パッド</td><td>叩くと鳴り、そのトラックを選択します（別のバンクのパッドならバンクも切り替わります）。再生中は鳴ったトラックのパッドが光ります。MIDI の機器をつないでいると、右下にノート番号（MIDI… の NOTES の対応。MIDI の機器から鳴らすときの番号・外へ送る番号）が出ます。パッドに MIDI を割り当てていれば「MIDI 60」のように、送るノート（和音は根音）を出します。止まっているときに<b>長押し</b>するとメニュー: Sounds… / ● Record into this pad… / ✦ Generate… / MIDI… / Rename… / Color… / Swap with…</td></tr>
+<tr><td class="n"><span class="num">22</span></td><td>タブ</td><td>SOUND / FILTER / VELOCITY / FX / SONG の切り替え。タブの下に、いま触っているトラックの名前と色が出ます</td></tr>
+</table>
+
+<h3>スマートフォン</h3>
+<figure><img src="img/phone_overview.webp" alt="スマートフォンの画面"></figure>
+<table>
+<tr><th class="n">#</th><th>名前</th><th>はたらき</th></tr>
+<tr><td class="n"><span class="num">1</span></td><td>≡ メニュー</td><td>いちばん上に開いているプロジェクトの名前（PROJECT: …）。名前は、アプリを開いたときとプロジェクトを読み込んだ直後にも、画面の上に数秒出ます。保存・読み込み、メトロノーム、Manual、<b>Settings…</b>（LANGUAGE・MIDI…・Audio I/O…・After STOP・Pattern switch・Cut sounds on switch・Sound on track tap / step input・Animate automation・Max sample length・Max synth voices・タブの並びを元に戻す。タブレットと同じ画面）、About。タブレットで Phone layout にしているときは、いちばん上の <b>Tablet layout</b> で元の配置に戻ります</td></tr>
+<tr><td class="n"><span class="num">2</span></td><td>パターン番号</td><td>タブレットと同じ</td></tr>
+<tr><td class="n"><span class="num">3</span></td><td>ROLL・⋯・REV</td><td>ROLL の下に今の長さ（SLIP が ON なら「S」）。<span class="key">⋯</span> でロールの長さ（1/4〜1/32）と SLIP を選びます</td></tr>
+<tr><td class="n"><span class="num">4〜10</span></td><td>BANK・REC・▶・CLR・↶↷・TAP・BPM</td><td>タブレットと同じ</td></tr>
+<tr><td class="n"><span class="num">11</span></td><td>画面の切り替え</td><td>SEQ（ステップ）/ SYNTH（シンセトラック、→ <a href="#synth">9</a>）/ VEL / PADS / PERF（パフォーマンス画面、→ <a href="#performscreen">7</a>）/ SOUND / FILTER / FX / AUTO（オートメーション）/ MIX（ミキサー）/ SONG。<b>長押し（振動）して上下にドラッグ</b>すると並びを入れ替えられます（ジャンルや作り方に合わせて。端末に保存、≡ → Settings… の Tab order の Reset で元の並びに）。端末の「戻る」は、SEQ 以外の画面なら SEQ に戻り、SEQ のときはアプリを閉じます</td></tr>
+<tr><td class="n"><span class="num">12</span></td><td>FLT</td><td>全体フィルター / USER（PERF 以外のどの画面でも使えます）</td></tr>
+</table>
+<div class="cols">
+<figure><img src="img/phone_pads.webp" alt="PADS 画面"><figcaption>PADS: 16 個のパッド。止まっているときの長押しで音のメニュー（Sounds… / Record / Generate… など）、下の ERASE を押さえたままパッドを押さえると、そのトラックの鳴った所を消します</figcaption></figure>
+<figure><img src="img/phone_sound.webp" alt="SOUND 画面"><figcaption>SOUND など: 左のリストでトラックを選んで設定</figcaption></figure>
+<figure><img src="img/phone_mix.webp" alt="MIX 画面"><figcaption>MIX: ミキサー（EQ はボタンでフェーダーと切り替え）</figcaption></figure>
+</div>
+<div class="tip">タブレットでも、ロゴのメニューの Settings… の <b>Phone layout</b> でこの配置にできます（ボタンや文字はスマートフォンより大きめ、1 画面ずつ大きく表示。PADS のパッドが大きくなるので演奏向き）。端末ごとに保存され、≡ のメニューの <b>Tablet layout</b> で戻ります。</div>
+<div class="tip">横幅の狭いスマートフォンでは、REV SEQ / REV SND も ROLL の横の <span class="key">⋯</span> にまとまります。パターン番号の ◀ ▶ は省かれるので、数字のタップで一覧から選んでください。</div>
+<h3 id="gestures">長押し・2 本指でできること</h3>
+<p>見た目のボタンのほかに、長押しなどでしか出ないものがあります。右下に小さな <b>⋯</b> の印がある所は、長押しでメニューや直接入力が出ます。枠のある <span class="key">⋯</span> のボタンは、タップでメニューが開きます。</p>
+<table>
+<tr><th>場所</th><th>操作</th><th>できること</th></tr>
+<tr><td>トラック名</td><td>長押し（SOUND の名前の横の <b>⋯</b> でも）</td><td>入れ替え・名前・色・コピー / 切り取り / ペースト・ステップのくり返し・消去・3 連符・トラックの長さ（→ <a href="#track">3</a>）</td></tr>
+<tr><td>パターン番号</td><td>長押し（タップの一覧にも Copy / Paste / Clear / Color）</td><td>パターンの複製・名前・色・コピー / ペースト・FX だけのコピー・消去（→ <a href="#pattern">8</a>）</td></tr>
+<tr><td>ページ番号 1〜4</td><td>長押し（LEN のメニューにも）</td><td>そのページ（A / B 全トラック）のコピー / 切り取り / ペースト / 消去。<b>▶ Play from here</b> = そのページの頭から再生（ソングのときは、今のパターンを使う最初の行の、そのページから）。<b>↻ Loop this page</b> = そのページだけをくり返す。SYN の画面では、コピー / 切り取り / ペースト / 消去は選んでいるシンセのパートのそのページだけ</td></tr>
+<tr><td>ステップ</td><td>長押しして上下</td><td>音の強さ（ベロシティ）</td></tr>
+<tr><td>ステップ</td><td>長押ししたまま右のつまみ</td><td>そのステップだけの値（ロック）</td></tr>
+<tr><td>パッド（止まっているとき。スマホは PADS のタブ）</td><td>長押し</td><td>音の管理・録音・音を作る・MIDI・名前・色・入れ替え</td></tr>
+<tr><td>FLT の名前</td><td>長押し</td><td>USER の割り当て（→ <a href="#macro">7</a>）</td></tr>
+<tr><td>BPM</td><td>長押し</td><td>数字を直接入力</td></tr>
+<tr id="sliders"><td>横のスライダー（SOUND・FX・シンセの音作りなど）</td><td>ゆっくりドラッグ / 右の数字をタップ</td><td>つまみをつかんでゆっくり動かすほど細かく、速く動かすと指の位置まで動きます。数字のタップで <b>−1 / +1</b> のボタン（押し続けるとくり返し）。指を離すときの小さなずれでは値が変わりません</td></tr>
+<tr><td>ミキサー・パフォーマンス画面のフェーダー・つまみ</td><td>ダブルタップ</td><td>元の値に戻す。EQ のつまみは長押しで周波数</td></tr>
+<tr><td>ピアノロール</td><td>音の右の端を引く / 音の長押し / 2 本指で広げる</td><td>長さ / 強さ・SLIDE・ACCENT / 横に拡大</td></tr>
+<tr><td>AUTO の描く面</td><td>長押ししてなぞる / 2 本指で広げる</td><td>消す / 横に拡大</td></tr>
+<tr><td>サンプリングの波形</td><td>2 本指</td><td>拡大・スクロール</td></tr>
+<tr><td>スマートフォンの左のタブ</td><td>長押しして上下</td><td>並べ替え</td></tr>
+</table>
+<div class="tip">録音（サンプリング）は SOUND タブの波形の右上の <b>● REC</b> から始められます。初めのうちは、関係のある操作をしたときに「Tip」の案内が 1 回ずつ出ます。</div>
+</section>
+
+<!-- ============================================================ -->
+<section id="beat">
+<h2>2. ビートを作る</h2>
+<ol class="steps">
+  <li><span class="key">PLAY</span> を押して再生します。</li>
+  <li>ステップをタップして ON / OFF します（指を離したときに切り替わります）。</li>
+  <li>違う音を使うときは、トラック名かパッドをタップして選びます。</li>
+</ol>
+<h3 id="templates">ジャンルのテンプレートから始める</h3>
+<p>LOAD →「<b>Templates…</b>」で、10 ジャンル（Hip-Hop・Trap・Lo-Fi・House・Techno・Drum &amp; Bass・Funk・Rock・Reggaeton・Afrobeats）の定番のビートを今のパターン番号に入れられます。BPM と SWING もそのジャンルに合わせて変わります。</p>
+<ul>
+  <li><b>BASIC</b> = 基本の形、<b>VARI</b>（VARIATION）= 少し変化をつけた形、<b>FILL</b> = 小節の終わりのおかず（フィル）。</li>
+  <li><b>ALL 3</b> は今の番号から 3 つ続けて入れます。SONG で「BASIC ×3 → FILL ×1」のように並べると曲らしくなります。</li>
+  <li>BANK A の 8 トラック（kick〜tom lo）を使います。入れる先に内容があるときは確認が出ます。↶ で戻せます（TEMPO が GLOBAL のときは BPM は戻りません）。</li>
+</ul>
+<h3 id="demosongs">デモソングを聴く</h3>
+<p>LOAD →「<b>Demo songs…</b>」で、DBR-1 の機能だけで作った 15 曲を読み込めます。読み込んだら PLAY で最後まで流れます（PLAY モードは SONG）。オートメーション（AUTO）、FX シーン、パターンごとのテンポ、ピッチのロックで作ったベースラインなど、どう作られているかを見ながら聴けます。</p>
+<figure class="small"><img src="img/demo_songs.webp" alt="Demo songs の画面"><figcaption>Demo songs…</figcaption></figure>
+<table>
+<tr><th>曲</th><th>内容</th></tr>
+<tr><td>Sequence Yard</td><td>テクノ（134 BPM）。長さの違う無機質なシーケンス（12・10・9・7・5 ステップ）が 4 つ打ちとずれながら重なり、アシッドの線とダブのコードが動く（トラックごとの長さ → <a href="#track">3</a>）</td></tr>
+<tr><td>Let's Play Sequence</td><td>デジタルファンク（108 BPM）。ハットだけの打ち込みから、キック・スネア → スラップベース → クラビ・ブラス → ワウのコード・リード と重ねていく。強めの SWING で跳ね、3 連符のコンガ・スネア・ブラス（→ <a href="#triplet">3</a>）と 6・5 ステップのカウベル・ピュンで揺らす</td></tr>
+<tr><td>Yard Lights</td><td>重厚なインダストリアル（120 BPM）。止まっていた工場の機械が動き出すように、炉のドローンと蒸気から、歪んだキック・ランブル・金属を潰して削る破壊音・削るようなベースが重なっていく。ハンマーの一撃のドロップ、ハーフタイムの踏み鳴らし、12・7 ステップで回る機械と鎖（トラックごとの長さ）、1/16T で詰めるビルドアップ</td></tr>
+<tr><td>Haze Yard</td><td>アンビエント（100 BPM）→ ドリームポップ（112 BPM）。海や宇宙のような広い残響の中に、長さの違うミニマルなシーケンス（12・7・5 ステップのアルペジオ・星・ブリップ）を散りばめる。テープのように揺れるディレイ</td></tr>
+<tr><td>Candy Yard</td><td>アップテンポのチップチューン（150 BPM）。昔のゲーム機の音源のように、パルス波・三角波・ノイズだけで作った音（音量は 16 段、音程は 1/60 秒ごとの段々）。速いアルペジオで和音を鳴らし、ピッチのロックでコードを動かす。リードには 3 ステップ遅れのエコー、5 ステップで回る「ピロン」（トラックごとの長さ）、1/16T で転がるタム、最後のサビは 1 音上げて転調</td></tr>
+<tr><td>Velvet Sequence</td><td>R&amp;B / ネオソウル（84 BPM）。レコードのノイズとこもったエレピから始まり、ゆったり跳ねるドラム（SWING 28）、線（AUTO）で音程をすべらせる 808 のベース、パンの線でゆれるエレピ、「ウー」のコーラスとなめらかなリード。2 回目の Aメロはハットが 1/16T で細かく転がる</td></tr>
+<tr><td>Abyss Yard</td><td>深海をイメージしたディープなトランス（126 BPM）。水圧のような低いうなりとソナーの音から潜り始め、低く丸いキック・暗いハット・低いところで転がるベースに、6 ステップのスタブ・7 ステップのしずくがずれながら重なる催眠的なグルーヴ。泡、遠くで鳴くクジラ。ブレイクで暗いパッドの進行が開き、水面の方へ上がるようなうねりと 1/16T のクラップで持ち上げて全部入りへ、最後はローパスで沈んでいく。キックでほかを下げるサイドチェイン（FX の SC / GLUE）でゆっくりうねる</td></tr>
+<tr><td>Driving Sequence</td><td>ブレイクビーツ / ビッグビート（135 BPM）。1 打ずつ組んだ太いブレイク（確率のゴーストスネア、チョークのハット）に、カットオフの線で開いていく FM のゴリッとしたベースのリフ。左のスーパーソーのパワーコードと右のオルガン、ブラスのスタブ・オーケストラヒット・スクラッチ・掛け声が E D A E の明るい進行に乗る</td></tr>
+<tr><td>Container Yard</td><td>ローファイ・ハウス（120 BPM）。周波数とビット数を落とした「昔のサンプラー」のようなざらついた音で、四つ打ちに Dm7 B♭add9 Fadd9 Cadd9 のシンセの和音（カットオフの線）と声のチョップのフック。確率のシェイカー、ラチェットのクラップのロール、テープストップ。キックでほかを下げるサイドチェイン（FX の SC / GLUE）で揺れる</td></tr>
+<tr><td>Sequence Orbit</td><td>5/8 拍子のマス・ロック風（138 BPM）。パターンの長さを 40（1 小節 10 ステップ = 3 + 2 の 8 分 × 4 小節）にした変拍子で、きらきらしたタッピングのギター（Amaj9 E F#m11 Dmaj9。パンの線（AUTO のサイン波）で左右を飛び回り、盛り上がるほど速く広く回る）・跳ねるベース・ラチェットのタムのフィル。途中で長さ 64 の 4/4 に切り替えて大きく開き、ブレイクでは長さ 16 のグロッケンが 5/8 の上をずれながら回って 5 小節ごとに頭がそろう（パターンの長さ・トラックごとの長さ → <a href="#track">3</a>）</td></tr>
+<tr><td>Midnight Yard</td><td>フューチャーベース（150 BPM のハーフタイム）。B♭maj9 Cadd9 Am7 Dm9。<b>シンセのパート</b>が主役で、S1 = すべる 808、S2 = スーパーソウの和音（ドロップでは刻み、後半のドロップはカットオフの線で揺れるウォブル）、S3 = アルペジエーターのプラック、S4 = ドロップのフックを鳴らすリード。キックに合わせて和音が毎拍「ふわっ」と揺れるポンピングは MASTER の SC（2・4 拍目は強さ 1 の聞こえないキックで下げるだけ、ドロップは線（AUTO）で深く）。女声の you / are を音程のロックで和音の音に合わせた声のチョップ、トラップのハットの連打。ビルドは和音の刻みが細かくなり、スネアのロールと全体フィルターの線でドロップへ（シンセ → <a href="#synth">9</a>）</td></tr>
+<tr><td>Rush Sequence</td><td>ドラムンベース（174 BPM）。夜の高速道路を走り抜ける。キック・スネアの 2 ステップに、後半のドロップは細かい刻み。S1 = ノコギリ波 2 本をずらしたリースベース（カットオフの線（AUTO）でうねる）、S2 = コーラスのかかったパッド、S3 = FM のベルの短いリフ、S4 = スーパーソウのリードの短い呼びかけ（Fm D♭ A♭ E♭）。声の「you / are / human」をちぎってディレイで返し、ビルドはスネアのラチェット・全体のフィルター・長いライザー（シンセ → <a href="#synth">9</a>）</td></tr>
+<tr><td>Two Step Yard</td><td>UK ガラージの 2 ステップ（140 BPM、swing 30）。キックは 1 拍目と 3 拍目の裏、跳ねるハットとリム。S1 = VOWEL でしゃべるベース（すべり）、S2 = 4 音の 7th / 9th の和音のスタブ、S3 = FM のベルのアルペジエーター（1/16 の 3 連符）、S4 = 和音の音を跳ねて刻むプラックのシーケンス（サビだけ）（Dm9 B♭maj7 Gm9 A7）。9 行目（ブレイク）では、オーディオトラックに入れた合成の声がロボットのオペラ風に歌います（シンセ → <a href="#synth">9</a>、オーディオトラック → <a href="#audiotrack">8</a>）</td></tr>
+<tr><td>Bounce Sequence</td><td>フューチャーハウス（124 BPM）。明るく跳ねる。S1 = 金属的な FM のスラップベースの 16 分のライン、S2 = ストリングスを飛び道具の GATE で刻む和音、S3 = プラック（ふだんはパートの長さ 12 で 4 つ打ちとずれて回り、ビルドでは 3 連符）、S4 = 主旋律の場所で和音を上下するアルペジエーター（A♭maj7 B♭ Gm7 Cm）。電子音のシーケンス（音程のロック）と、キックでほかを下げるサイドチェイン（シンセ → <a href="#synth">9</a>）</td></tr>
+<tr><td>Lagoon Yard</td><td>チルアウト（88 BPM、swing 15）。夕方の入り江でぼんやりする。S1 = 丸いサブベース、S2 = 柔らかいパッド、S3 = トレモロのかかったエレピの和音、S4 = カリンバのシーケンス（C メジャーのペンタトニックをくり返す）（Fmaj9 Em7 Dm9 Cmaj7）。柔らかいキック・リム・ブラシに、波・雨・鳥・レコードのノイズ（シンセ → <a href="#synth">9</a>）</td></tr>
+</table>
+<ul>
+  <li>プロジェクトとして読み込むので、今のパターン・キット・BPM はすべて置き換わります（確認が出ます。↶ で戻せます）。残したい内容は先に SAVE してください。</li>
+  <li>曲の音（159 音）は SOUND の SOUNDS… の一覧（DEMO · 曲名）にもあり、自分の曲に使えます。デモソングは最後まで再生すると止まります（SONG タブの → ONCE）。</li>
+  <li>曲のキット（16 トラックの音）だけを自分のパターンで使いたいときは、次の Built-in kits… から選べます。</li>
+</ul>
+<h3 id="builtinkits">内蔵のキットに入れ替える（Built-in kits…）</h3>
+<p>LOAD →「<b>Built-in kits…</b>」で、16 トラックの音をまとめて入れ替えられます。<b>パターンはそのまま</b>なので、打ち込んだリズムを別の音色で鳴らせます（確認が出ます。↶ で戻せます）。</p>
+<table>
+<tr><th>キット</th><th>内容</th></tr>
+<tr><td>DBR-1</td><td>最初のキット（以前の「Built-in kit」と同じ。色も最初に戻ります）</td></tr>
+<tr><td>808</td><td>定番のリズムマシン風: 808 のキック・スネア・タム 3 つ、クラップ・クラベス・マラカス・コンガ・カウベル、808 のベース</td></tr>
+<tr><td>ACOUSTIC</td><td>生ドラム風: キック・スネア・リムショット・タム 3 つ、ブラシ、タンバリン・シェイカー・カホン、ウッドベース</td></tr>
+<tr><td>CHIPTUNE</td><td>ゲーム機風: 矩形波（12.5・25・50%）・三角波・アルペジオのシンセとベース、8bit のドラム</td></tr>
+<tr><td>LATIN</td><td>コンガ・ボンゴ・ティンバレス・カウベル・アゴゴ・クラベス・ギロ・マラカス・カバサ・ホイッスル</td></tr>
+<tr><td>SYNTH</td><td>シーケンス向けのシンセ・ベース・パッド（すべて C）とキック・スネア・ライザー</td></tr>
+<tr><td>COMPUTER</td><td>しゃべる単語（hello・world・i・am・a・human・computer・you・are・who）と 909 のキック・スネア・アシッドのベース</td></tr>
+<tr><td>POP / TRANCE</td><td>PRESET の POP・TRANCE の 16 音</td></tr>
+<tr><td>ENKAI</td><td>宴会・余興のポン出し用: ドラムロール・ジャーン・正解・不正解・チーン・銅鑼・スライド（下がる / 上がる）・ホイッスル・キラキラの効果音 10 と、自分の音・BGM を入れる空き 6 つ（B03〜B08。鳴り方は TOGGLE = もう一度叩くと止まる）。パフォーマンス画面の ENKAI のページ（→ <a href="#enkai">7</a>）と一緒に使えます</td></tr>
+<tr><td>デモソングの 15 曲</td><td>その曲のキット。音の設定（pitch・フィルター・INSERT・EQ・CHOKE など）も曲と同じです（センド量はパターンが持つので入れ替わりません）</td></tr>
+</table>
+<h3 id="kitimport">手持ちのサンプルパックを読み込む（Import kit…）</h3>
+<p>LOAD →「<b>Import kit…</b>」で、手持ちのサンプルのフォルダやサンプルパックから 16 トラックへ音をまとめて入れます。</p>
+<figure><img src="img/kit_import.webp" alt="IMPORT KIT の入り口"><figcaption>入り口: FOLDER… か FILE… で選びます</figcaption></figure>
+<ul>
+  <li><b>FOLDER…</b>: WAV・AIFF・MP3・M4A・OGG・FLAC の入ったフォルダ（中のフォルダも 5 段まで）。<b>FILE…</b>: ZIP・MPC の拡張パック（.xpn）・Decent Sampler のライブラリ（.dslibrary）・SoundFont（.sf2）。ZIP の中の音も ▶ で試聴できます。</li>
+  <li>中にプログラムがあれば、その並びで入れられます: Akai MPC（.xpm・MPC 500 / 1000 の .pgm）・SFZ（.sfz）・Decent Sampler（.dspreset）・SoundFont。上のボタンで使うプログラムか <b>FILES</b>（音のファイルだけ）を選びます。ドラムのキットは General MIDI の音の番号で DBR-1 の並び（A01 = キック、A02 = スネア…）へ、それ以外は音ごとに 1 トラックへ入ります。強さで変わる音・叩くたびに変わる音は、4 枚までトラックの<a href="#layers">レイヤー</a>になります。</li>
+  <li>FILES では名前から並べます（kick → A01、snare → A02、hat → A03、clap → A04、open → A05 …）。フォルダの名前（Kicks・Snares など）も見て、残りのトラックはフォルダを順に回って埋めます。</li>
+  <li>一覧のトラックをタップすると音を選び直せます（▶ で試聴、「今の音のまま」も）。<b>UNUSED</b> = まだどのトラックにも入れていない音だけ、フォルダのボタン = そのフォルダの音だけ。<b>NAME</b> で読み込むトラックの名前を決められます（長いファイル名の代わりに）。</li>
+  <li><b>IMPORT</b> で確認のあと、音を選んだトラックの音・名前・設定を入れ替えます。ほかのトラックとパターンはそのままで、↶ で戻せます。音はアプリの中に写すので、元のファイルを消しても鳴ります。</li>
+  <li>暗号化などで保護されたライブラリは読めません。</li>
+  <li>読み込むのは音と、その並び・強さのレイヤーなどです。元のソフトや機材の設定（エンベロープ・フィルター・エフェクト・細かな鳴らし方など）はすべては移らないため、元の音を 100% 再現できるものではありません。</li>
+  <li>読み込んだ音をどう使えるか（曲での利用・配布など）は、それぞれのサンプルパック・ライブラリのライセンスに従ってください。</li>
+</ul>
+<figure><img src="img/kit_import_assign.webp" alt="IMPORT KIT の割り当ての一覧"><figcaption>割り当ての一覧: 左が DBR-1 のトラック、右が入れる音（強さのレイヤーの枚数も表示）。NAME で名前、▶ で試聴</figcaption></figure>
+<h3>なぞって入力</h3>
+<ul>
+  <li><b>横になぞる</b>: 同じトラックの複数のステップをまとめて ON / OFF。SWIPE の間隔（1/16・1/8・3/16・1/4・1/2）ごとに点灯します。3 連符のトラックでは、同じ時間になるマス数があればその間隔（1/8 = 半拍、1/4 = 1 拍、1/2 = 2 拍）、なければ 3 連符の近い長さ（1/16 → 1/16T、3/16 → 1/4T）になります。1/16T のトラックの 1/8 は 2 マス空けて点灯します。1/8T のトラックでは半拍がマスに合わないので、1/16・1/8 はどちらも 1 マスごとです。</li>
+  <li><b>縦になぞる</b>: 同じステップ（同じタイミング）の複数のトラックをまとめて ON / OFF。</li>
+  <li><b>GAPS</b> を ON にすると、なぞった範囲で間隔に当たらないステップを消します。</li>
+  <li>なぞり始めのステップが OFF なら点け、ON なら消します。なぞり 1 回が ↶ 1 回分です。</li>
+</ul>
+<h3>音の強さ（ベロシティ）</h3>
+<p>ステップを<b>長押し</b>すると振動します。そのまま上下にドラッグすると強さ（0〜127）が変わります。ゆっくり動かすと細かく、速く動かすほど大きく変わります（ミキサーの EQ のつまみも同じ）。VELOCITY タブでは選択中のトラックの 16 ステップ分をまとめて編集できます。16 ステップより長いパターンは、右上の <b>1〜4</b> でページを選びます（スマートフォンと、タブレットでミキサーを開いているとき。ふだんのタブレットはシーケンサの下のページのボタンで）。</p>
+<figure class="small"><img src="img/tab_velocity.webp" alt="VELOCITY タブ"><figcaption>VELOCITY タブ（PROBABILITY を選んだところ）。下段の FIXED / POSITION はパッドの強さ（→ <a href="#rec">4</a>）</figcaption></figure>
+<h3 id="probability">確率とラチェット</h3>
+<p>VELOCITY タブの上の 3 つのボタンで、バーで描くものを切り替えます。どれも選択中のトラックのステップごとの値で、パターンと一緒に保存されます（↶ で戻せます）。</p>
+<table>
+<tr><th>ボタン</th><th>はたらき</th></tr>
+<tr><td>VELOCITY</td><td>強さ（0〜127）</td></tr>
+<tr><td>PROBABILITY</td><td>そのステップが鳴る確率（0〜100%、5% 刻み）。毎回少しずつ違うフレーズになり、同じパターンでも飽きにくくなります。100% 未満のステップは右上に三角が付きます</td></tr>
+<tr><td>RATCHET</td><td>1 ステップを 1〜4 回に分けて鳴らします（ハイハットの細かい連打やロールに）。2 回以上のステップには上に回数の点が付きます。swing・3 連符のトラックでも、そのステップの長さを等分します</td></tr>
+</table>
+<div class="tip">確率は再生のたびに変わります。書き出し（PATTERN / SONG）でも確率どおりに鳴り、ステムとまとめた音（mix）は同じ所で鳴ります。MIDI ファイルには確率を使わず全部のノートを書き、ラチェットは分けて書きます。</div>
+<h3>長さとページ</h3>
+<p><span class="key">LEN</span> をタップするとメニューが開き、パターンの長さを 1〜64 ステップ（1 ステップ = 16 分音符）で選べます。− / + で 1 ずつ、よく使う長さはボタンで選びます（ボタンで選ぶとメニューは閉じます）。長くすると、今の内容をくり返して埋めます。</p>
+<div class="tip">4/4 以外の拍子（変拍子を含む）は、拍子に合わせて長さを変えます。3/4 拍子 = 12、7/8 拍子 = 14、5/4 拍子 = 20、7/4 拍子 = 28 ステップ。最後のページの長さの外のステップは薄く表示され、打ち込めません。メトロノームはパターンの頭で数え直すので、頭がいつも強拍になります。</div>
+<p>1〜4 のボタンで表示するページを切り替えます（再生中のページには点が付きます）。ページの長押しで、そのページ（A / B 全トラック）のコピー / ペースト / 消去ができます。<b>▶ Play from here</b> で、そのページの頭から再生します（パターンの途中から聴きたいとき。カウントインはしません。外の MIDI クロック・Ableton Link に合わせているときは頭から。REV SEQ のときはそのページの最後から逆に）。<b>↻ Loop this page</b> で、そのページ（16 ステップ）だけをくり返します（2.0.7）。ほかのパートを鳴らしながら、その上に音を作るときに。止まっていればそのページから再生し、ページ番号に ↻ が付きます。もう一度選ぶ（<b>■ Stop loop</b>）か別のパターンに移るとやめます。PATTERN のときだけ使えます（MIDI クロックに合わせているときは使えません）。</p>
+<p><span class="key">FOLLOW</span> を ON にすると、再生中は表示するページが再生位置に付いていきます（演奏向け）。OFF のときは選んだページのままです（打ち込み向け）。</p>
+<h3>スウィング</h3>
+<p><span class="key">SWING</span> をタップすると、スライダー（−1 / +1 付き）が出ます。横にドラッグしても変えられます（0〜100）。裏の 16 分音符が遅れて、跳ねたノリになります。パターンごとの設定です。</p>
+</section>
+
+<!-- ============================================================ -->
+<section id="track">
+<h2>3. トラックの操作</h2>
+<div class="cols">
+<figure class="small"><img src="img/track_menu.webp" alt="トラックのメニュー"><figcaption>トラック名を長押しすると開くメニュー</figcaption></figure>
+<div>
+<table>
+<tr><th>項目</th><th>はたらき</th></tr>
+<tr><td>Swap with…</td><td>A / B 全 16 トラックから相手を選んで、音・名前・色・設定・全パターンのステップを丸ごと入れ替え</td></tr>
+<tr><td>Rename…</td><td>トラック（パッド）の名前を変更（16 文字まで）。<b>SOUND NAME</b> で入っている音の名前に戻します（名前を空にして OK でも同じ）。自分で付けた名前は、別の音を入れても残ります</td></tr>
+<tr><td>Color…</td><td>トラック（パッド）の色を 20 色から選ぶか、Other… で自分で作る。パッド・ステップ・名前・SOUND タブの色が変わります</td></tr>
+<tr><td>Copy / Cut / Paste / Clear</td><td>このパターンのこのトラックのステップ。<b>Cut</b> = コピーしてから消す（Paste で別のトラックへ動かすときに。↶ で戻せます）</td></tr>
+<tr><td>Repeat steps…</td><td>一部のステップを、続けて何回かくり返して写します。<b>FROM</b>（元の最初のステップ）と <b>LENGTH</b>（何ステップ分）、<b>TO</b>（写す先の最初のステップ）と <b>TIMES</b>（何回。<b>FILL</b> = 最後まで）を決めて Apply。写す先の内容は置き換わります。<b>COPY</b> で写すものを選べます: <b>STEPS</b>（オン / オフ・強さ・確率・ラチェット）/ <b>LOCKS</b>（パラメーターロック）/ <b>AUTOMATION</b>（描いた線）。STEPS を外すと、同じフレーズのまま線だけを写せます。<b>THIS TRACK</b> = このトラックだけ、<b>ALL TRACKS</b> = 16 トラックすべてと FX・MASTER のオートメーション（16 分で数えます。3 連符のトラックは範囲がそのステップに割り切れるときだけ）。LEN を伸ばした後に短いくり返しを入れるときに便利です。↶ で戻せます</td></tr>
+<tr><td>Steps</td><td>1 ステップの長さ。<b>1/16</b>（通常）/ <b>1/16T</b>（16 分の 3 連符、1 ページ 24 マス）/ <b>1/8T</b>（8 分の 3 連符、1 ページ 12 マス）。下を参照</td></tr>
+<tr><td>Length</td><td>このトラックだけの長さ（1〜パターンの長さ、AUTO = パターンに合わせる）。長さの違うトラックを重ねるとポリリズムになります。パターンを短くすると、それより長いトラックも同じ長さに縮みます（Steps が 1/16 のときだけ）</td></tr>
+</table>
+</div>
+</div>
+<ul>
+  <li><b>S（ソロ）</b>: ソロのものだけを鳴らします。ソロはドラムの 16 トラック・シンセのパート S1〜S4・オーディオトラックの全体で 1 つです（どこかをソロにすると、ソロでないものは全部止まります）。<b>M（ミュート）</b>: 鳴らしません。</li>
+  <li><b>ALL S / ALL M</b>: 表示中のバンクをまとめて切り替えます（1 つでも ON なら全部 OFF、なければ全部 ON）。タブレットで <b>A+B</b>（16 行）のときは 16 トラック全部です。</li>
+  <li>トラック名をタップすると、そのトラックの音が鳴ります。止まっているときにステップを入れたときも、その強さで鳴ります（再生中は、シーケンサがその位置で鳴らします）。鳴らしたくないとき（演奏中に触っても邪魔にならないように）は、ロゴのメニューの Settings…（スマートフォンは ≡ → Settings…）の <b>Sound on track tap</b>・<b>Sound on step input</b> を OFF にしてください。</li>
+  <li>色は名前と同じくキット（音の設定）の一部です。プロジェクト・キットのファイルに保存され、↶ で戻せます。Swap with… で入れ替えると色も一緒に移り、LOAD の「Built-in kits…」の DBR-1 で最初の色に戻ります。</li>
+</ul>
+<h3 id="triplet">3 連符（Steps）</h3>
+<p>トラック名の長押しメニューの <b>Steps</b> で、そのトラックだけ 3 連符にできます。3 連符のトラックは 1 ページ（1 小節）の幅に 12 マス（1/8T）または 24 マス（1/16T）が並び、1 拍の幅に 3 / 6 マスが入るので、ほかのトラックの 16 分と縦の位置で見比べられます。名前の下に 1/8T・1/16T と表示されます。</p>
+<ul>
+<li>切り替えると、打ち込んだ音は時間の近いマスへ移ります（ロックは消えます。UNDO で戻せます）。描いたオートメーションは時間で持っているのでそのままです。</li>
+<li>SWING は 16 分の裏だけにかかり、3 連符のタイミングは変わりません。</li>
+<li>REC で叩くと、3 連符のマスの近いほうに記録します。VELOCITY タブ・オートメーションのロックも 3 連符のマスで並びます。</li>
+<li>変拍子と組み合わせられます（例: 7/8 拍子の 14 ステップを 1/8T にすると 10.5 マス分の長さになり、11 マス目は半分の長さでパターンの頭に戻ります）。3 連符のトラックでは Length（独自の長さ）は使えません。</li>
+</ul>
+<div class="cols">
+<figure class="small"><img src="img/track_color.webp" alt="Track color"><figcaption>Color… で開く色の選択。タップした色にすぐ変わります</figcaption></figure>
+<figure class="small"><img src="img/track_color_custom.webp" alt="Other…"><figcaption>Other… で色を作る: hue（色合い）・saturation（鮮やかさ）・brightness（明るさ）を動かし、左の見本で確かめて OK</figcaption></figure>
+</div>
+<p>自分で作った色は、パレットの Other… の横に表示されます。</p>
+</section>
+
+<!-- ============================================================ -->
+<section id="rec">
+<h2>4. パッドとリアルタイム録音</h2>
+<p>パッドを叩くとその音が鳴り、そのトラックが選択されます（別のバンクならバンクも切り替わります）。</p>
+<h3>録音のしかた</h3>
+<ol class="steps">
+  <li><span class="key">REC</span> を押して点灯させます。</li>
+  <li><span class="key">PLAY</span> を押すと、1 小節のカウントイン（再生位置が赤く光る）のあとに録音が始まります。メトロノームが ON ならクリックも鳴ります。</li>
+  <li>パッドを叩くと、いちばん近いステップに記録されます（音が少し遅れて聞こえる分は自動で補正）。</li>
+</ol>
+<figure><img src="img/count_in.webp" alt="カウントイン"><figcaption>カウントイン中。赤い点が 1 小節分進むと録音が始まります</figcaption></figure>
+<ul>
+  <li>カウントインの最後の半ステップ以内に叩いた音は、1 ステップ目に記録されます。</li>
+  <li>小節の最後で次の頭を狙って叩いた音は、次に鳴るパターン（切り替え待ち・ソングの次の行）の頭に記録されます。</li>
+  <li>停止中は REC が点灯していても記録されません。</li>
+</ul>
+<h3>パッドの強さ</h3>
+<p>タッチパネルは押す強さを検出できないため、VELOCITY タブの下段の <b>PAD HIT</b> で選びます。<b>FIXED</b> = いつも同じ強さ（値は右のスライダー）、<b>POSITION</b> = パッドの上の方を叩くほど強く、下の方ほど弱くなります。</p>
+</section>
+
+<!-- ============================================================ -->
+<section id="sound">
+<h2>5. 音を変える（SOUND / FILTER）</h2>
+<figure class="small"><img src="img/tab_sound.webp" alt="SOUND タブ"><figcaption>SOUND タブ。SOUNDS… で音を差し替え、右下のボタンで鳴り方を選ぶ</figcaption></figure>
+<table>
+<tr><th>項目</th><th>はたらき</th></tr>
+<tr><td>SOUNDS…</td><td><b>音の管理画面（SOUNDS）</b>を開いて、選択中のトラックの音を差し替えます（→ <a href="#soundbrowser">下の「音の管理画面」</a>）</td></tr>
+<tr id="padmidi"><td>MIDI</td><td><b>パッドに MIDI を割り当てます</b>（外部の音源を鳴らすパッドにする）。ON にすると、このトラックが鳴る所（ステップ・パッドのタップ・ROLL・ラチェット）で、決めたノートを MIDI… の OUT の機器へ送ります。<b>CHANNEL</b> = SINGLE（1 つ）/ MULTI（タップで足す・外す、複数のチャンネルへ同時に）、<b>NOTE</b> = 音の高さ（−OCT / −1 / +1 / +OCT）と NOTE（単音）・OCT・5・MAJ・m・sus2・sus4・dim・aug・7・M7・m7・add9・m9（和音）、<b>LENGTH</b> = ノートの長さ（1/32・1/16・1/8・1/4・1/2・1 = 全音符。今のテンポで）、<b>SAMPLE</b> = MIDI only（既定、このトラックのサンプルは鳴らさない）/ MIDI + sample。ベロシティはステップ・パッドの強さ。▶ TEST で試せます。割り当て中は MIDI のボタンが青くなり、波形の所に送る内容が出ます。設定はトラックの音と一緒にプロジェクト・キット・音のファイルに保存され、↶ で戻せます。MIDI の書き出し（SMF）も同じノート・チャンネル・長さで書きます。MIDI… の NOTES / OUT CH の対応は、割り当てのないトラックだけに使います。<br><b>KNOBS &amp; AUTOMATION</b>: このパッドの <b>pitch</b>（ロック・線も）は、送るノートを半音で移します（音源の高さが変わります）。<b>SOUND knobs → CC</b>（既定 ON）なら、volume・pan・フィルター・EQ・センド・INSERT の値を、MIDI… の CC MAP の番号でこのパッドのチャンネルへ CC として送ります（つまみを動かしたとき、再生中のロック・線で値が変わったとき。値が変わったときだけで、割り当てた直後は送りません）。さらに AUTO の一覧に <b>MIDI</b> の見出しで <b>BEND</b>（ピッチベンド）・<b>CC A</b>・<b>CC B</b>（番号はここで決める。既定 1 = モジュレーション・11 = エクスプレッション）が出て、線やロックで外の音源を動かせます。MIDI… の CC の SEND（つまみ → OUT CH）はこのパッドには使いません</td></tr>
+<tr><td>LAYER</td><td>1 つのトラックに音を 4 枚まで入れて、強さで切り替える・順番に鳴らす・重ねる（→ <a href="#layers">下の「レイヤー」</a>）。レイヤーがあるとボタンに枚数が出ます</td></tr>
+<tr><td>start / end</td><td>サンプルの再生範囲</td></tr>
+<tr><td>volume / pan</td><td>音量と左右の位置</td></tr>
+<tr><td>pitch</td><td>音の高さ（−12〜+12 半音。音の長さも変わります）</td></tr>
+<tr><td>decay</td><td>音の消え方（127 = 最後まで鳴らす）</td></tr>
+<tr><td>ONE SHOT / GATE / BAR / TOGGLE</td><td>鳴り方（タップで切り替え）。ONE SHOT = 最後まで鳴らす、GATE = 1 ステップ分で止める、BAR = パターンの終わりで止める（長いループやボーカルを小節に合わせて止めたいときに）、TOGGLE = パッド・MIDI のノートで鳴らし、鳴っている間にもう一度叩くと止める（BGM・長い音のポン出しに。シーケンスからは ONE SHOT と同じ）</td></tr>
+<tr><td>CHOKE</td><td>チョークグループ（タップで OFF → 1 → 2 → 3 → 4）。同じ番号のトラックのどれかが鳴ると、ほかのトラックの音は約 5ms で止まります。例: クローズドハットとオープンハットを同じ番号にすると、クローズドハットでオープンハットの余韻が止まります（本物のハイハットと同じ）。キットの設定として保存されます</td></tr>
+</table>
+<div class="note">再生中に STOP を押すと、鳴っている音はすべて止まります。同じトラックをもう一度鳴らしたときも、前の音は止まります。</div>
+<h3 id="layers">レイヤー（LAYER）</h3>
+<p>SOUND の <b>LAYER</b> で開きます。1 つのトラックに音を <b>4 枚</b>まで入れて、叩くたびにどれを鳴らすかを選びます。強さで音を変える・叩くたびに少し違う音にする・音を重ねて厚くする、などに使います。1 枚目はトラックの音です。</p>
+<figure><img src="img/layers.webp" alt="LAYERS の画面"><figcaption>LAYERS: 上で選び方（VELOCITY / CYCLE / RANDOM / STACK）、各レイヤーに強さの範囲・level・pitch・fine・pan。下の ▶ 30 / 80 / 127 でトラックを強さを変えて試聴</figcaption></figure>
+<table>
+<tr><th>選び方</th><th>鳴るもの</th></tr>
+<tr><td>VELOCITY</td><td>叩いた強さが範囲（vel lo〜vel hi）に入る最初のレイヤー。EVEN で範囲を等分します</td></tr>
+<tr><td>CYCLE</td><td>叩くたびに順番に（ラウンドロビン）</td></tr>
+<tr><td>RANDOM</td><td>叩くたびにランダムに（同じレイヤーは続きません）</td></tr>
+<tr><td>STACK</td><td>強さが範囲に入るレイヤーを全部同時に。範囲を狭めると、強く（弱く）叩いたときだけ足せます。FULL で全部の範囲を 1〜127 に。重ねると大きくなるので、各 level を下げてください</td></tr>
+</table>
+<ul>
+  <li>各レイヤー: <b>LOAD…</b>（音の管理画面から音を選ぶ）・<b>✕</b>（外す）、<b>level</b>（0〜200%）・<b>pitch</b>（±24 半音）・<b>fine</b>（±100 セント）・<b>pan</b>。VELOCITY と STACK では vel lo / vel hi も。<b>+ LAYER</b> で足します。</li>
+  <li><b>▶ 30 / 80 / 127</b>: その強さでトラックを実際に鳴らします（レイヤーの選び方・重なり・フィルター・FX がかかった音）。ボタンを長押しすると、そのボタンの強さ（1〜127）を変えられます（スライダーと −1 / +1）。レイヤーを 4 枚にして EVEN にしたときなど、確かめたい範囲に合わせてください。</li>
+  <li>パッドの強さは、VELOCITY タブで POSITION にしない限り 100 です。ステップと MIDI はそれぞれの強さで鳴ります。</li>
+  <li>レイヤーはキット・プロジェクト・音のファイル（Save this sound…）に保存され、↶ で戻せます。</li>
+</ul>
+<h3 id="soundbrowser">音の管理画面（SOUNDS…）</h3>
+<p><b>音の管理画面（SOUNDS）</b>が開き、選択中のトラック（左上の「→ A01 …」）に入れる音を探せます。</p>
+<p><b>上のタブ</b>: <b>USER</b>（自分の音 = 保存フォルダの DBR-1/Samples の音声ファイルと DBR-1/Sounds の音）/ <b>PRESET</b>（内蔵の 192 音。BANK A / BANK B / EXTRA、種類ごとの KICK 10・SNARE 10・TOM 6（808 / 生の hi・mid・lo）・PERC 27（マラカス・タンバリン・カホン・ギロなど GM の打楽器）・BASS 10（すべて C2）・SYNTH 12（チップチューン・シーケンス向け、C4）・PAD 8（スーパーソウ・金属的・スウィープ）・VOX 32（カウント five〜zero と hello・world・i・am・a・human・computer・you・are・who の単語、それぞれ男声 m・女声 f）・FX 15（GM の効果音など）、POP / TRANCE、ENKAI（宴会の効果音 10））/ <b>DEMO</b>（デモソングの音。曲ごと）。</p>
+<p><b>USER のタブ</b>: ALL / UNSORTED（どのタブにも入れていない音）の右に、自分でタブを作って音を振り分けられます（<b>+ TAB</b> で作る、タブの長押しで名前の変更・並べ替え・削除。タブを消しても音は消えません）。各行の <b>TAB ▾</b> で入れるタブを選びます。</p>
+<p><b>各行</b>: ▶ 試聴（トラックに入れずに原音を鳴らす。もう一度か ■ で止まる）/ 名前（<b>タップでトラックへ</b>。画面は閉じないので続けて聴き比べられます）/ <b>カテゴリ</b>（KICK・SNARE・HAT など。タップで選ぶ・New category… で自由な名前も。決めていない音は名前から推測したカテゴリを薄く表示）/ <b>KEY</b>（音の高さ。例: E2・C#5、和音は Dm9 など、音程のはっきりしない打楽器・環境音・ノイズは UNKNOWN。内蔵の音は作ったときの音名、自分の音は DBR-1 が音を調べて推定したキーを薄く表示（初めて開いたときに順に調べます。「…」は調べている途中）。タップでキーの画面: チューナー（推定の音名・ずれ（セント）・周波数）と <b>Use …</b>（オススメのキーにする）、OCTAVE と 12 音のボタン、UNKNOWN、Chord / other…（和音などを入力）、Auto（決めたキーを消して推定に戻す）。決めたキーは濃い色）/ 形式（WAV・MP3・AIFF など、DBRSND = サンプルと音の設定）/ <b>お気に入り度 ★1〜5</b>（同じ ★ をもう一度で 0）/ USER は ⋯ で共有・名前の変更（Rename…: ファイルの名前を変えます。★・カテゴリ・タブはそのまま、トラックに入れた音もそのまま鳴ります）・削除。</p>
+<p><b>絞り込み</b>: Search（名前・カテゴリ・グループ。キーは C#5 のように完全に一致したもの）/ CATEGORY / FORMAT / ★（★n 以上）/ SORT（並び: 一覧の順・名前・お気に入り度・カテゴリ・キー（低い音から）・新しい順）。</p>
+<p>下の段（スマホは ⋯）: <b>From file…</b>（端末やクラウドのファイル）/ <b>● Record…</b>（マイク・オーディオインターフェース・DBR-1 自身の音から録る。スライス・タイムストレッチもここ → <a href="#sampling">下</a>）/ 下の段の <b>✦ Generate…</b>（タブレット。From file…・● Record… と一緒に「NEW SOUND」にまとまっています。スマートフォンは右上の ✦ GEN）（波形を組み合わせて音を作る → <a href="#generate">下</a>）/ <b>Save this sound…</b>（選択中のトラックの音 = サンプルと音の設定（フィルター・INSERT・EQ など）を DBR-1/Sounds に保存。USER のタブを開いているとそのタブに入ります）/ <b>Change folder</b>（USER のとき。保存フォルダを選び直す）。.dbrsnd を入れるときは確認が出ます。↶ で戻せます。</p>
+<p>音程のある内蔵の音には音名（例: D5。A4 = 440Hz、中央のド = C4）、和音の音にはコード名（例: Dm9）が書いてあります。~ が付いたもの（カウベル・コンガ）は、打楽器でいちばん近い音です。</p>
+<p><small>※ 試聴は原音のまま鳴らします（トラックの pitch・フィルター・FX はかかりません）。カテゴリ・★・タブは保存フォルダの DBR-1/sound_library.json にも控えが残るので、アプリを入れ直しても戻ります</small></p>
+<h3>読み込める音声ファイル</h3>
+<table>
+<tr><th>項目</th><th>仕様</th></tr>
+<tr><td>形式</td><td>WAV・AIFF・MP3・M4A（AAC）・OGG・FLAC</td></tr>
+<tr><td>サンプルレート</td><td>8〜192kHz</td></tr>
+<tr><td>長さ</td><td>1 つにつき 60 秒まで（長いファイルは最初の 60 秒を使います）。Settings… の <b>Max sample length</b> で 3 分・5 分にできます（BGM 用。長いほどメモリを使います。変えた後に読み込む音から。録音は 60 秒まで）</td></tr>
+<tr><td>ステレオ</td><td>ステレオのまま鳴らします（左右がまったく同じファイルはモノラルとして扱います。3 チャンネル以上は混ぜてモノラルに）。ステレオの音の pan は左右のバランス（振った側と反対の音を下げます）</td></tr>
+</table>
+<div class="tip">音を差し替えたとき、トラック名が元の音の名前のままなら新しい音の名前に変わります。<br>LOAD メニューの「Built-in kits…」で 16 トラックを内蔵のキット・デモソングのキットにまとめて入れ替えられます（パターンはそのまま → <a href="#builtinkits">2</a>）。</div>
+<h3 id="generate">音を作る（GENERATE）</h3>
+<p>SOUND タブの SOUNDS… の画面の下の段の <span class="key">✦ Generate…</span>（スマートフォンは右上の <span class="key">✦ GEN</span>）で、波形を組み合わせて自分の音を作れます。できた音はサンプリングの画面に渡して、選択中のトラックに入れます。プリセットにない音が欲しいときや、ベース・コード・パッド・ドラムを手早く作りたいときに使います。</p>
+<figure><img src="img/generate.webp" alt="GENERATE の画面"><figcaption>GENERATE（画像は前の版）</figcaption></figure>
+<p>画面はスクロールせず、左のタブでページを切り替えます（タブレット = <b>WAVE A · B</b> / <b>KEY · AMP · FILTER</b>、スマートフォン = WAVE A / WAVE B / KEY / AMP / FILTER。左手でタブ、右手で操作）。上の行にできた音（合成後）の波形・名前・長さと、🎲 RANDOM・▶ PLAY・<b>HOLD</b>・USE → EDIT… があります。<b>HOLD</b> を点けると、できた音をくり返し鳴らし続けます。そのままフィルターなどを動かすと、鳴っている位置のまま新しい音に切り替わるので、変化を聴きながら調整できます（もう一度押すか PLAY で止まります）。<br>WAVE A / B・AMP・FILTER の <b>RESET</b> で、そのパネルの設定を初期値に戻せます。KEY は鍵盤で根音を選び（コードの構成音も薄く光ります）、右の + / − でオクターブを変えます。コードの音は大譜表で表示します（タブレットは下、スマートフォンは右。基本形のみで転回形は扱いません。音名は音程どおり: Cm7 = C・E♭・G・B♭）。</p>
+<ol class="steps">
+  <li><b>WAVE A</b> で元になる波形を選ぶ: <b>BASIC</b>（SINE / TRI / SAW / SQUARE / PULSE）・<b>SYNTH</b>（SUPERSAW / FM / ORGAN / PLUCK / SYNC）・<b>INST</b>（生楽器っぽい音: PIANO / E.PIANO / GUITAR / BASS / STRINGS / MARIMBA / VIBES / BRASS / FLUTE / CHIME）・<b>DRUM</b>（KICK / SNARE / CLAP / HAT / TOM / RIM / BELL / ZAP）・<b>NOISE</b>（WHITE / PINK / BROWN）・<b>SAMPLE</b>（キットの 16 トラックの音か、保存フォルダの Samples の音。録音した音も使えます）</li>
+  <li><b>WAVE B</b> を on にすると、2 つ目の波形で A を<b>変調</b>するか、A に<b>重ね</b>ます（右上で選ぶ）。<b>FM</b>（既定）= B で A の位相を揺らす（金属的・ベル・うなる音。B の TUNE で響きが変わります）/ <b>RING</b> = A と B を掛け合わせる（リングモジュレーション）/ <b>AM</b> = B で A の音量を揺らす / <b>LAYER</b> = 重ねる（例: SAW に 1 オクターブ下の SINE、キックにノイズ）。FM・RING・AM では B 自体は聞こえず、B の LEVEL が深さ（<b>DEPTH</b>）になります。どの波形の組み合わせにも掛かります（ドラム・サンプルを変調しても OK）</li>
+  <li>それぞれ <b>TUNE</b>（±24 半音）・<b>SHAPE</b>（波形ごとに意味が変わります: FOLD = 折り返しのゆがみ、WIDTH = パルスの幅、DETUNE = スーパーソウの広がり、INDEX = FM の深さ、DRAWBAR = オルガンの倍音、DAMP = 弦のこもり、SYNC = シンクの強さ、TONE = 明るさ、BARK = エレピの硬さ、ENSEMBLE = ストリングスの広がり、HARD = マレットの硬さ、TREMOLO = ビブラフォンの揺れ、BRIGHT = ブラスの明るさ、BREATH = フルートの息、DECAY = ドラムの長さ、START = サンプルの再生開始位置）・<b>LEVEL</b> を決める（NOISE には TUNE がありません）</li>
+  <li><b>AMP</b>（ATTACK / LENGTH = 押している長さ / DECAY / SUSTAIN / RELEASE）と <b>FILTER</b>（OFF / LP / HP / BP、CUTOFF・RESO・ENV = エンベロープでカットオフを動かす量・ENV DEC）、<b>DRIVE</b>（歪み）を決める</li>
+  <li><b>KEY / CHORD</b> で音名（C〜B・OCTAVE 1〜6）と、単音（NOTE）かコード（OCT / 5 / MAJ / m / sus2 / sus4 / dim / aug / 7 / M7 / m7 / add9 / m9）を選ぶと、その音が鳴ります。▶ PLAY でもう一度鳴らせます</li>
+  <li>気に入ったら <span class="key">USE → EDIT…</span>。サンプリングの画面で範囲・名前・KEY（音名・コード名が入っています）を確かめて、<b>Use on …</b> でトラックに入れます（Samples に WAV でも保存）</li>
+</ol>
+<div class="tip">ドラムとノイズにはキーがありません（KEY / CHORD は使わず、ドラムの高さは TUNE で）。音程のある波形とドラムを重ねたときは、キー・コードは音程のある波形だけにかかります。<br><b>🎲 RANDOM</b> で波形とつまみをでたらめに選んで鳴らします（キー・コードはそのまま）。思いがけない音から作り始めるのに便利です。<br>同じ設定なら毎回同じ音になります。設定はアプリを終えるまで残るので、閉じて開き直しても続きから作れます。サンプルの音は、元の音の高さを推定して（わからなければ C4 として）キーに合わせます。</div>
+
+<h3 id="sampling">録音して使う（サンプリング）</h3>
+<figure><img src="img/sampler.webp" alt="SAMPLING"><figcaption>録る → 範囲を選ぶ → 整える → Use でトラックへ</figcaption></figure>
+<p>SOUND タブの SOUNDS… →「● Record…」で、マイクやオーディオインターフェースから録った音を、選択中のトラックに入れられます。初めて開いたときはマイクの使用の許可を求められます（録音はこの画面でだけ使い、録った音は端末の外へ送りません）。DBR-1 自身の音を録る（<a href="#resample">リサンプリング</a>）、録ったリズムを切って別々のパッドに入れる（<a href="#slice">スライス</a>）、長さを変える（STRETCH）もこの画面で行います。</p>
+<figure><img src="img/sampler_input.webp" alt="IN / CH"><figcaption>入力の選び方: IN で機器、CH で録るチャンネル（Scarlett 6i6 なら 1+2 / 3+4 / 5+6 / 1〜6）</figcaption></figure>
+<ol>
+  <li><b>入力を選ぶ</b>: IN で内蔵マイク / USB の機器（オーディオインターフェースなど）。CH で録るチャンネルを選びます。ステレオの機器は L+R（ステレオで録る）/ L / R（モノラル）、3 チャンネル以上の機器は 1+2 / 3+4 / …（2 つをステレオで録る）か、1 / 2 / …（1 チャンネルだけ）。レベルメーターで大きさを確かめます（右端が赤くなったら音が割れているか、割れる寸前です）。周りの音が大きいときや音が大きすぎるときは、メーターの右の <b>LEVEL</b>（−30〜+12dB、既定 0dB）で録音レベルを下げます（小さい音は上げられます）。メーター・AUTO の判定・録る音のすべてにかかり、録っている最中にも変えられます。設定は端末に残ります。<br><small>※ Android ではアプリからマイクそのものの感度は変えられないため、受け取った音の大きさを変えています。マイクの段階で割れてしまう大きさの音は、LEVEL を下げても歪みが残ります（そのときはマイクから離してください）。</small></li>
+  <li><b>録る</b>: ● REC で録り始め、■ STOP で止めます（最長 60 秒）。<b>AUTO</b>（−40 / −30 / −20dB）にすると ● ARM → 音がメーターの線を超えたところから自動で録り始めます。直前 0.1 秒も残ります。ARM を押した直後の 0.4 秒は、タップの音で始まらないよう無視します。待っている間に雑音だけで線を超えてしまうときは、AUTO の線を上げてください（−40 → −30 → −20dB）。▶ PATTERN でパターンを鳴らしながら録ることもできます。</li>
+  <li><b>整える</b>: 波形の黄色いつまみをドラッグして使う範囲を選びます（つまみ以外をなぞると新しく選択、タップすると近い方のつまみがそこへ移ります）。</li>
+</ol>
+<table>
+<tr><th>ボタン</th><th>はたらき</th></tr>
+<tr><td>▶ PLAY</td><td>選んだ範囲を試聴</td></tr>
+<tr><td>ZOOM</td><td>選んだ範囲を拡大して表示（細かく合わせるとき）。全体を選んでいるときは頭のまわりを拡大。波形は 2 本指でピンチすると拡大・縮小、2 本指で横に動かすとスクロールできます。波形の下の方に秒の目盛りが出て、拡大すると細かく（最小 1/1000 秒）なります。拡大中は波形の下にスクロールバー（全体の小さな波形と、いま見ている範囲の枠）が出て、枠をドラッグすると見る位置を動かせます（枠の外をタップするとそこへ移動）</td></tr>
+<tr><td>TRIM</td><td>前後の無音を切る</td></tr>
+<tr><td>DENOISE</td><td>ずっと鳴っている背景の雑音（エアコン・ファン・サー音など）を減らします。録った音のうち静かな部分から雑音の音色を自動で調べるので、音の前後に少し無音を入れて録るとよく効きます。効き方は弱めで、音の余韻を残します。足りなければもう一度押すとさらに減ります（かけすぎると音もやせます。そのときは UNDO で戻せます）</td></tr>
+<tr><td>CROP</td><td>選んだ範囲だけを残す</td></tr>
+<tr><td>NORMALIZE</td><td>選んだ範囲のいちばん大きい所がほぼ最大になるよう、その範囲の音量を上げる（もう最大なら「Already at full level」と出て何もしません）</td></tr>
+<tr><td>FADE IN / FADE OUT</td><td>選んだ範囲を徐々に大きく / 小さくする</td></tr>
+<tr><td>REVERSE</td><td>選んだ範囲を逆向きにする</td></tr>
+<tr><td>MONO</td><td>ステレオで録ったときだけ出ます。モノラルにします: <b>L+R</b>（左右を混ぜる）/ <b>L</b>（左だけ）/ <b>R</b>（右だけ）。広がりのいらない音（ドラムの単音など）に。UNDO でステレオに戻せます。下の段の表示が STEREO → MONO に変わります</td></tr>
+<tr><td>STRETCH</td><td>音の高さを変えずに、選んだ範囲の長さだけを変えます（タイムストレッチ）。<b>FIT TO BARS</b>（1/2 / 1 / 2 / 4 / 8 小節）= 今のテンポでその小節数ぴったりの長さに、<b>FROM TEMPO</b> = 録ったときのテンポ（見当の値が入っています）から今のテンポに合わせます。50〜200% まで。強く伸ばすと音に揺れが出ます。少し時間がかかることがあります（WAIT…）。UNDO で戻せます</td></tr>
+<tr><td>↶ UNDO</td><td>直前の編集を取り消す</td></tr>
+<tr><td>RATE / BIT</td><td>（下の段）トラックに入れるときにサンプルレート（1 秒あたりのサンプル数。そのまま / 32k / 26k / 22k / 12k / 8k）とビット数（16 / 12 / 8）を下げ、昔のサンプラーのようなザラッとした音にします。PLAY の試聴にも反映されます。録った音そのものは変わりません</td></tr>
+<tr><td>● NEW TAKE</td><td>録り直す（今の録音は捨てる）</td></tr>
+</table>
+<figure class="small"><img src="img/sampler_stretch.webp" alt="TIME STRETCH"><figcaption>STRETCH: 小節数か元のテンポで長さを決める</figcaption></figure>
+<p>下の段の <b>KEY</b> はチューナーです。選んだ範囲の音の高さを調べて「KEY E2」「KEY A3 −12¢」のように出します（音程がはっきりしなければ UNKNOWN）。押すとキーの画面で別のキーにもできます。<b>Use on A01</b> で DBR-1/Samples に保存するとき、このキーが音の管理画面の KEY に入ります。</p>
+<p>名前を付けて <b>Use on A01</b>（選択中のトラック）を押すと、選んだ範囲がそのトラックの音になります。保存フォルダを選んでいれば <b>DBR-1/Samples</b> にも WAV で保存されるので、ほかのプロジェクトでも使えます（SOUNDS… の USER）。保存フォルダをまだ選んでいないときは、最初に Use on を押したときに選ぶかを尋ねます（<b>Choose folder</b> = 選んでから保存 / <b>Not now</b> = このプロジェクトの中にだけ残す）。✕ で閉じると録音は使わずに終わります。</p>
+<h3 id="resample">DBR-1 の音を録る（リサンプリング）</h3>
+<p>IN で <b>DBR-1 output (resample)</b> を選ぶと、DBR-1 自身が鳴らしている音（聞こえているとおり = エフェクト・MASTER・全体フィルターをかけた後）をステレオで録れます。パターンを 1 つの音にまとめてループとして使ったり、エフェクトをかけた音を新しい音にしたりできます（マイクの許可はいりません）。</p>
+<figure><img src="img/sampler_resample.webp" alt="リサンプリング"><figcaption>IN = DBR-1 output、PAD で A02 の単音を録るところ（PAD off なら BARS / AUTO が出ます）</figcaption></figure>
+<ul>
+  <li><b>BARS</b>（OFF / 1 / 2 / 4 / 8）: 小節数を選んで <b>● REC N</b> を押すと、パターンを頭から再生し、その最初の音から決めた小節数ぴったりを録って止まります（今のテンポで計算。きれいにループする長さになります）。1 小節は 4/4 の 16 ステップとして数えます。BARS を選ぶと、録る長さ（例:「1 BAR = 16 steps (4/4) at 120 BPM → records 2.00 s」）が REC の下に出ます。パターンの長さが小節と合わないとき（12 ステップなど）や、MIDI クロックを受けてテンポが外から決まるときは、ループの終わりとずれることがあるので、オレンジの注意が出ます。そのときは録った後に範囲を整えてください。</li>
+  <li><b>PAD</b>（OFF / A01〜B08）: パッドを選んで <b>● REC PAD</b> を押すと、パターンを止めてそのパッドを 1 回（最大の強さで）鳴らし、鳴らした瞬間から音が消えるまで（エフェクトの余韻を含む）を録って、自動で止まります（−60dB より小さいのが 0.3 秒続いた所で切る、最長 10 秒）。エフェクト・フィルター・EQ をかけた音を、そのまま 1 つの音にしたいときに。PAD を選んでいる間は BARS / AUTO は使いません。</li>
+  <li>BARS OFF のときはふつうの録音と同じく ● REC 〜 ■ STOP（AUTO も使えます）。▶ PATTERN や自分のパッド演奏も録れます。</li>
+  <li>演奏の録音（書き出しの RECORD）中は使えません。</li>
+  <li><b>外の入力でも</b>: BARS と PAD は、IN をマイクやオーディオインターフェースにしても使えます。DBR-1 がパターンを頭から鳴らす（パッドを鳴らす）と同時に、その MIDI で鳴る外部音源の音を、DBR-1 の出力の遅れ（MIDI… の OFFSET を含む）に合わせた位置から録ります。MIDI… の OUT を外部音源にしておいてください。外部音源そのものの反応の遅れで頭に少し無音が入るときは、上の段の <b>ALIGN</b>（ms、演奏の録音の ALIGN と同じ設定）を上げると、その分だけ後ろから切り出します（下げると前から）。編集の画面でも直せます。</li>
+</ul>
+<h3 id="slice">スライス（切って別々のパッドへ）</h3>
+<p>録ったリズムを音ごとに切り、それぞれを別のトラック（パッド）に入れます。編集の行の右端の <b>SLICE ▸</b> で開きます（使う範囲 = 黄色いつまみの間を切ります）。</p>
+<figure><img src="img/sampler_slice.webp" alt="スライス"><figcaption>自動で 5 つに切ったところ（オレンジの線 = 切れ目、番号 = スライス）</figcaption></figure>
+<figure class="small"><img src="img/sampler_assign.webp" alt="ASSIGN SLICES"><figcaption>割り当ての確認: スライスごとに入れる先を選ぶ</figcaption></figure>
+<ul>
+  <li>開くと音の立ち上がり（キック・スネアなどの頭）で自動で切れ目が入ります。<b>HITS · LOW / MID / HIGH</b> を押すたびに感度が変わります（HIGH ほど細かく切ります）。</li>
+  <li><b>EVEN 4 / 8 / 16</b>: 等分に切ります（ループを拍で分けるとき）。<b>CLEAR</b>: 切れ目を全部消す。</li>
+  <li>波形を<b>タップ</b> = そのスライスを鳴らす（続けてタップすると、鳴っている音はすぐ小さくして次を鳴らします）、<b>長押し</b>（振動）= 切れ目を足す（切れ目の上なら消す）、切れ目を<b>ドラッグ</b> = 動かす。最大 16 スライス。</li>
+  <li><b>ASSIGN TO PADS…</b> で確認の画面が出ます。スライスごとに ▶ で聞きながら、入れる先のトラックを選びます（既定は選択中のトラックから順に。「Don't use」で入れない）。入れる先の今の音（置き換わる音）も表示され、同じトラックが 2 つあると赤くなって決められません。</li>
+  <li>「Also make pattern NN…」にチェックすると、空いているパターンに、スライスを元のリズムどおりに鳴らすパターンを作ります（今のテンポで一番近いステップに置きます）。</li>
+  <li>スライスは 1 つずつ WAV（名前-1, 名前-2, …）として保存され、保存フォルダがあれば DBR-1/Samples にも入ります。入れた先のトラックの音の設定（音量・パン・ピッチ・フィルター・INSERT・EQ など）は初期値に戻ります（トラックの色・ミュート・ソロはそのまま）。↶（ヘッダーの UNDO）でまとめて元に戻せます。</li>
+</ul>
+<div class="note">録音中に入力の音を聞く（モニター）機能はありません。オーディオインターフェースのダイレクトモニターを使ってください。録音中にほかのアプリに切り替えると、そこで録音を止めます（録れた分は残ります）。録った音があるときは、つまみを動かそうとして誤って「戻る」の操作になっても録った音が消えないよう、「戻る」は 2 回続けたときだけ画面を閉じます（✕ はすぐ閉じます）。</div>
+<div class="note">録音したり読み込んだりする音（曲・放送・他人の作品など）の著作権などの権利は、利用者の責任で扱ってください。作った曲を公開・配布するときは、使った音の権利を確認してください。</div>
+<h3>FILTER タブ</h3>
+<figure class="small"><img src="img/tab_filter.webp" alt="FILTER タブ"></figure>
+<ul>
+  <li><b>Filter</b>（選択中のトラック）: OFF / LP12 / LP24 / HP12 / HP24 / BP / NOTCH、cutoff（周波数）、reso（強調）。</li>
+  <li><b>vel</b>（選択中のトラック）: 叩いた強さでフィルターを開け閉めします。0 = 使わない。上げるほど、弱く叩いたときにカットオフが下がります（127 で叩くと cutoff のまま、一番弱いと最大で約 6 オクターブ下）。スネアなどで、強く叩くほど明るい音にしたいときに。Filter が OFF のときは効きません（LP12 などを選んでください）。</li>
+  <li><b>Master</b>（全体フィルターの設定）: LP / HP か BP、12dB / 24dB、reso、AUTO RETURN（指を離すと中央に戻る）。</li>
+</ul>
+
+<h3 id="mixer">ミキサー（音量・定位の仕上げ）</h3>
+<p>表示中のバンクの 8 トラックと MASTER を並べ、全体のバランスをまとめて整える画面です。タブレットはヘッダーの <span class="key">MIX</span> でステップの画面と切り替え、スマートフォンは左の <span class="key">MIX</span> で開きます。もう一方のバンクは BANK A / B で切り替えます。右上の <span class="key">SYNTH</span> で、8 トラックの代わりにシンセのパート S1〜S4（→ <a href="#synth">9</a>）を並べます（音量・パン・EQ・S / M。EQ の帯域は決まった値です）。</p>
+<figure><img src="img/mixer.webp" alt="ミキサー"><figcaption>ミキサー。オーディオインターフェースをつないでいると、名前の下で出力先を選べます。MASTER には EQ と FX（使っている数）</figcaption></figure>
+<table>
+<tr><th>部品</th><th>操作</th><th>はたらき</th></tr>
+<tr><td>トラック名</td><td>タップ</td><td>そのトラックを選択して音を鳴らす（Sound on track tap が OFF なら選択だけ）</td></tr>
+<tr><td>EQ（HI / MID / LO）</td><td>上下にドラッグ / ダブルタップ / 長押し</td><td>高音（既定 8kHz〜）・中音（既定 1kHz 付近）・低音（既定 100Hz 以下）を ±12dB で上げ下げ。上へ動かすと強く、ダブルタップで 0。<b>長押し</b>（振動）でそのバンドの周波数のスライダーが出ます（LO 30〜500Hz・MID 200Hz〜8kHz・HI 2k〜16kHz、Reset で既定）。つまみの左下が今の周波数で、既定から変えるとトラックの色になります。右下の ⋯ が長押しできる印です。例: キックの LO を 60Hz にして重さだけ足す、スネアの MID を 3kHz 付近で上げてアタックを出す。スマートフォンは右上の <span class="key">EQ</span> でフェーダーと切り替えて表示します。シンセのパート・オーディオトラックも同じです</td></tr>
+<tr><td>pan</td><td>横にドラッグ / ダブルタップ</td><td>左右の位置。ダブルタップで C（中央）</td></tr>
+<tr><td>フェーダー</td><td>上下にドラッグ / ダブルタップ</td><td>音量（0〜127）。触った所へ飛ばず、動かした分だけ変わります。ダブルタップで 100（初期値）</td></tr>
+<tr><td>メーター</td><td>—</td><td>そのトラックの音の大きさ（音量・pan をかけた後、エフェクトの前）。−6dB より上は黄色</td></tr>
+<tr><td>→ MAIN ▾</td><td>タップ</td><td>トラックの行き先: <b>MAIN</b>（そのまま全体へ）かグループ <b>G1〜G4</b>（下の説明）。シンセのパート・オーディオトラックも</td></tr>
+<tr><td>S / M</td><td>タップ</td><td>ソロ / ミュート（シーケンサの S / M と同じ）</td></tr>
+<tr><td>FX</td><td>タップ</td><td>このトラックの INSERT のエフェクトを FX タブで開きます（かかっていれば点灯）</td></tr>
+<tr><td>MASTER</td><td>上下にドラッグ / ダブルタップ</td><td>全体の音量（0〜127、ダブルタップで 127）。メーターは出力の大きさ。出力の直前にリミッターがあり、音が重なって上限を超えそうなときは自動で抑えるので、ふつうは歪みません。それでも抑えきれないほど大きいと <b>CLIP</b> が赤く点きます</td></tr>
+<tr><td>MASTER の EQ（HI / MID / LO）</td><td>トラックの EQ と同じ</td><td>全体の音色を ±12dB で整えます（長押しで周波数）。スマートフォンは <span class="key">EQ</span> でフェーダーと切り替え</td></tr>
+<tr><td>MASTER の FX</td><td>タップ</td><td>全体にかけるエフェクトを 3 つまで（<b>MASTER FX</b> の画面）。1・2・3 それぞれで INSERT と同じ種類（COMP・CHORUS・PHASER・WAH・SWEEP・CRUSH・FLANGE）を選び、つまみ 2 つと mix を決めます。左右にかかり、CHORUS・PHASER・FLANGE は左右で揺れをずらして広げます。かかる順は リバーブ・ディレイの後 → 1 → 2 → 3 → MASTER の EQ → グルーコンプ → 全体フィルター → MASTER の音量。使っている数がボタンに出ます（FX 2 など）</td></tr>
+</table>
+<figure class="small"><img src="img/master_fx.webp" alt="MASTER FX"><figcaption>MASTER FX（ミキサーの MASTER の FX から）: 全体にかけるエフェクト 3 つ</figcaption></figure>
+<h3 id="groups">グループ（G1〜G4）</h3>
+<p>いくつかのトラックをグループに入れると、まとめて処理できます。たとえばキックとスネアを 1 つのコンプに、ハイハットをまとめて 1 つのフェイザーに。ミキサーのトラック名の下の <b>→ MAIN ▾</b> か、FX → <b>GROUP</b> の <b>Send to</b> でグループを選びます。ドラムのトラック・シンセのパート・オーディオトラックを入れられます。グループごとに<b>エフェクト 3 つ</b>（MASTER FX と同じ種類）・<b>EQ</b>・<b>パン</b>・<b>音量</b>のフェーダー・<b>M</b>（ミュート）があります。ミキサーの上の <b>GROUP</b> で、G1〜G4 が MASTER の横に並びます。グループの <b>FX</b> でエフェクトを、名前の下の行で入っているトラックを確かめられます。エフェクトの右端の <b>ON / BYPASS</b> で、設定を残したまま外せます（MASTER FX も）。ライブで操作するなら、演奏画面に <b>GROUP FX</b>・<b>MUTE</b> のボタンや <b>GROUP</b> のフェーダーを置けます（→ <a href="#performscreen">7</a>）。</p>
+<p>かかる順は、各トラック（フィルター・INSERT・歪み・EQ・音量・パン）→ グループの 1 → 2 → 3 → EQ → 音量・パン → MAIN。グループの音量 100 = グループに入れる前と同じ大きさです。リバーブ・ディレイのセンドは各トラックからなので、グループをミュートしても残響は残ります。マルチアウトで別の出力に出すトラックは、演奏中はグループを通りません。書き出しはステレオ 1 本なので、そのトラックも混ざり、グループに入っていればグループを通ります。グループはプロジェクトに保存され、書き出しにもかかります（↶ の対象外。オートメーション・CC の対象外）。</p>
+<div class="tip">EQ はトラックの音（キット）と一緒に保存されます。volume・pan・S / M は SOUND タブやシーケンサと同じ値です。どちらで変えても同じで、↶ で元に戻せます。MASTER（音量・EQ・FX）はプロジェクトに保存され、書き出しにもかかります（↶ の対象外。オートメーション・CC の対象外）。CLIP が点くとき（またはリミッターで音が詰まって聞こえるとき）は、MASTER か大きいトラックを下げてください。</div>
+</section>
+
+<!-- ============================================================ -->
+<section id="fx">
+<h2>6. エフェクト（FX）</h2>
+<div class="cols">
+<figure class="small"><img src="img/tab_fx.webp" alt="FX タブ"></figure>
+<div>
+<ul>
+  <li>上のボタンで <b>REVERB</b>（size/tail = 部屋の大きさ・残響の長さ / damp / mix / pre-dly）、<b>DELAY</b>（time / fdbk / mix / sync）、<b>DIST</b>（drive / tone / level）、<b>INSERT</b>（トラックごとのエフェクト。ON / BYPASS で設定はそのまま一時的に止める）、<b>SC / GLUE</b>（サイドチェイン・グルーコンプ。全体にかかる。ほかのマスターのエフェクトはミキサーの MASTER の FX）、<b>GROUP</b>（このトラックを入れるグループとそのエフェクト → <a href="#groups">グループ</a>）を選びます。● が点いているものが使われています。</li>
+  <li>REVERB / DELAY / DIST はそれぞれ ON / OFF でき、下の <b>wet</b> は選択中のトラックにかける量です（REVERB / DELAY はセンド量、DIST はかかり具合）。シンセのパートを選んでいるとき（SYN の画面・ミキサーでパートに触れた後）は、REVERB / DELAY の wet はそのパートのセンドになります（見出しにパートの名前。パッドかトラック名に触れるとドラムに戻ります）。</li>
+  <li>DELAY の sync は 1/4〜付点 8 分のテンポ同期。time を動かすと FREE（10ms〜1s）になります。</li>
+  <li><b>SCENE A / B</b>（REVERB / DELAY / DIST の名前の横）: REVERB / DELAY / DIST の設定をパターンごとに 2 セット持てます。演奏中に切り替えられます。</li>
+  <li><b>GLOBAL</b>（ON / OFF スイッチの左）: 点灯させると、FX（シーン A / B・各トラックのセンド量）を<b>全パターンで 1 つ</b>にします。演奏中にパターンを切り替えても FX が変わらず、どのパターンで動かしても全パターンに効きます。点けたときに今のパターンの FX を全パターンに写します（ほかのパターンに違う FX があれば確認が出ます）。消すと、そのときの FX のままパターンごとに戻ります。プロジェクトに保存されます。</li>
+</ul>
+</div>
+</div>
+<h3 id="insert">INSERT（トラックごとのエフェクト）</h3>
+<div class="cols">
+<figure class="small"><img src="img/tab_fx_insert.webp" alt="INSERT"></figure>
+<div>
+<p>トラックごとに 1 つ、エフェクトを選んでかけられます。フィルターの後・DIST の前にかかり、音（キット）と一緒に保存されます。つまみは 2 つと <b>mix</b>（原音と混ぜる量）。種類を変えると、つまみはその種類のおすすめの値になります。</p>
+<table>
+<tr><th>種類</th><th>つまみ</th><th>使いどころ</th></tr>
+<tr><td>COMP</td><td>amount（量）・attack（0.5〜30ms）</td><td>キック・ベースを太く、スネアにパンチ。attack を長くすると頭が残る。音量は自動で補う</td></tr>
+<tr><td>CHORUS</td><td>rate（0.1〜5Hz）・depth</td><td>パッド・ベル・コードを広げる</td></tr>
+<tr><td>PHASER</td><td>rate（0.05〜4Hz）・depth</td><td>ハット・シンセのうねり</td></tr>
+<tr><td>WAH</td><td>sens（感度）・reso</td><td>叩いた強さで開くオートワウ。ファンクのベース・クラビに</td></tr>
+<tr><td>SWEEP</td><td>rate（2 小節・1 小節・1/2・1/4・1/8・1/16）・depth</td><td>テンポに合わせて開閉するローパス。再生の頭でそろう</td></tr>
+<tr><td>CRUSH</td><td>bits（16〜3 ビット）・rate（48k〜1.5kHz）</td><td>ローファイ・古いサンプラー風の荒れ</td></tr>
+<tr><td>FLANGE</td><td>rate（0.05〜5Hz）・fdbk（帰還 0〜70%）</td><td>フランジャー。ジェット機のような「シュワー」。ハット・ブレイク・パッドに。fdbk を上げると金属的に、mix 64 前後で効きがいちばん強い</td></tr>
+</table>
+</div>
+</div>
+<h3 id="masterfx">SC / GLUE（サイドチェイン・グルーコンプ）</h3>
+<div class="cols">
+<figure class="small"><img src="img/tab_fx_master.webp" alt="MASTER"></figure>
+<div>
+<ul>
+  <li><b>Sidechain</b>: <b>trigger</b> で選んだトラック（キックなど）が鳴るたびに（シンセのパート S1〜S4 を選べば、そのパートが音を鳴らし始めるたびに。アルペジオの音も）、ほかのトラックの音量を <b>depth</b> だけ下げ、<b>release</b>（30〜630ms）で戻します。下げるトラックは <b>duck</b> で選べます（色の付いたトラックが下がります。既定は ALL = 全部入っているので、下げたくないトラックはタップで外します。キックでシンセのベースだけ下げる、など。ドラムの 16 トラックとシンセの S1〜S4 から。オーディオトラックは下げません）。ハウス・テクノの「ポンピング」が作れます。揺れがよく分かるのはベース・パッド・シンセなど伸びる音です（4 つ打ちのスネア・ハットのような短い音は、いちばん下がった所で鳴るので「小さくなった」と聞こえます。外すとよいでしょう）。音を分析せず鳴るタイミングで下げるので軽く、ミュート中のトラックでは下げません。</li>
+  <li><b>Glue comp</b>（下の区分、サイドチェインとは別）: キックも含めた全体を軽く圧縮してまとまりを出します。<b>amount</b> で量（0 = OFF）。リバーブ・ディレイの後、全体フィルターの前にかかります。</li>
+  <li>MASTER の設定はプロジェクトに保存されます（↶ の対象外。MASTER の音量と同じ）。書き出しにもかかります。</li>
+</ul>
+</div>
+</div>
+</section>
+
+<!-- ============================================================ -->
+<section id="perform">
+<h2>7. 演奏用の機能（ROLL / REV / フィルター / パフォーマンス画面）</h2>
+<figure><img src="img/perform_bar.webp" alt="ROLL と REV のボタン"></figure>
+<table>
+<tr><th>ボタン</th><th>操作</th><th>はたらき</th></tr>
+<tr><td>ROLL</td><td>押している間</td><td>押した時点の近くの区切り（1/32・1/16・1/8 は 8 分音符、1/4 以上は拍の頭）から、選んだ長さをくり返します。裏の弱い音だけのステップで押しても、拍の頭の音がくり返されます。画面の再生位置もくり返している範囲を回ります</td></tr>
+<tr><td>1/4・1/8・1/16・1/32</td><td>タップ</td><td>くり返す長さ。1/4 = 4 ステップ、1/16 = 1 ステップの連打、1/32 = 半分の間隔で連打</td></tr>
+<tr><td>SLIP</td><td>ON / OFF</td><td>ROLL を離した後・REV SEQ を切った後の続き方。OFF（既定）= ロール・逆再生していた位置の次から、ON = その間も裏で進んでいた本来の位置から（拍とずれない）</td></tr>
+<tr><td>REV SEQ</td><td>ON / OFF</td><td>ステップを逆の順番で再生</td></tr>
+<tr><td>REV SND</td><td>ON / OFF</td><td>サンプルを後ろから再生（逆回転の音）</td></tr>
+</table>
+<h3>全体フィルター（FLT）</h3>
+<p>縦のフェーダーを中央から上へ動かすとハイパス（低音が削れる）、下へ動かすとローパス（高音が削れる）がかかります。中央付近は OFF です。設定は FILTER タブの Master で変えられます。</p>
+<h3 id="macro">USER（好きなパラメーターをフェーダーで動かす）</h3>
+<p>フェーダーの上の名前（<span class="key">FLT</span>）を<b>タップ</b>するたびに、フェーダーの役割が <b>FLT</b>（全体フィルター）→ <b>USER1</b> → <b>USER2</b> → … → FLT と切り替わります（割り当てのない USER は飛ばします）。USER では、割り当てたパラメーターをまとめて足し引きできます（例: グラインダーのカットオフを開きながら、リバーブを深く、キックを小さく）。</p>
+<ul>
+  <li><b>長押し</b>で割り当ての画面が開きます。上のタブで USER を選び、<b>+ USER</b> で増やせます（USER1〜USER8）。<b>+ Add</b> で行を足し、行ごとに対象（16 トラック・シンセのパート S1〜S4・FX / MASTER）・パラメーター・量（AMT: −100〜+100%）を選びます。量は最初 +50% で、パラメーターを volume にすると +100%（下げきると無音）になります。1 つの USER に 16 まで（全トラックに 1 つずつ割り当てられます）。同じパラメーターを複数入れると量を足し合わせます。<b>Delete</b> でその USER を消します（後ろの番号が詰まります）。<b>名前</b>（USER1 など ✎）をタップすると、5 文字までの好きな名前を付けられます（例: BUILD・DROP）。フェーダーの上にもその名前が出ます。空にすると「USER 番号」に戻ります。割り当てがないまま USER にしようとしたときも、この画面が開きます。</li>
+  <li>一覧はスクロールできます。行の中のボタン・スライダーは指を離したときに反応するので、スクロールしようとして触れても選ばれません（スライダーはタップか横のドラッグで変えます）。</li>
+  <li>フェーダーを中央から<b>上げると量の分だけ足し、下げると引きます</b>（量がマイナスの行は逆向き）。端まで動かすと、ちょうど量の分です。今の値（元の値・ロック・線）に足し引きするので、オートメーションの動きはそのまま残ります。上限・下限まで行ったら、それ以上は変わりません。</li>
+  <li>フェーダーの下には足し引きの量（+ / −）、動かしていないときは割り当ての数（×2 など）が出ます。FILTER タブの AUTO RETURN が ON なら、指を離すと中央（足し引きなし）に戻ります。役割を切り替えると、前の役割の効果は外れます。</li>
+  <li>役割と割り当て・フェーダーの位置はプロジェクトに保存されます（↶ の対象外）。トラックを入れ替えると、割り当ても付いていきます。音の書き出し（PATTERN / SONG）にはかからず、RECORD（演奏の録音・録画）では聞こえるとおりに残ります。</li>
+</ul>
+<h3 id="performscreen">パフォーマンス画面（PERF）</h3>
+<figure><img src="img/perform_screen.webp" alt="パフォーマンス画面"><figcaption>1 ページ目（最初の配置）</figcaption></figure>
+<figure><img src="img/perform_mixer.webp" alt="パフォーマンス画面の 2 ページ目"><figcaption>2 ページ目（最初の配置）: 16 トラックのミニミキサー</figcaption></figure>
+<figure><img src="img/perform_mpc.webp" alt="パフォーマンス画面の 3 ページ目"><figcaption>3 ページ目（最初の配置）: MPC 風</figcaption></figure>
+<figure><img src="img/perform_midicon.webp" alt="パフォーマンス画面の 4 ページ目"><figcaption>4 ページ目（最初の配置）: MIDI コントローラー風（MIDI… の OUT の機器を CH 16 で操作）</figcaption></figure>
+<p>シーケンスを鳴らしながら演奏するための画面です。18×10 のマス目に、ボタン・フェーダー・ノブ・表示（DISPLAY）・鍵盤（KEYS）を好きな大きさで並べて、自分用の演奏の画面を作れます。タブレットはヘッダーの <span class="key">PERF</span>、スマートフォンは左のタブの <b>PERF</b>（PADS の下）で開きます。タブレットでは右上の <span class="key">✕</span> で元の画面に戻ります。</p>
+<ul>
+  <li>ページは 1〜8 です。配置は端末に保存され、どのプロジェクトを開いても同じです（タブレットとスマートフォンの配置は別々）。最初は 1 ページ目の左にボタン 16 個（ROLL・MUTE・シーン・パターン・REV・FX）、真ん中に FLT と MASTER（音量）のフェーダー、右にリバーブ・ディレイのノブ 4 つが並んでいます。2〜4 ページ目は板と画像の部品で飾った配置です（タブレットは 2026-11-22、スマートフォンは 2026-11-23 から）。以下はタブレットの場合で、スマートフォンも同じ種類のページです（細かい並びと板の色は少し違います）。2 ページ目は 16 トラックのミニミキサーです（黒い板。トラックごとに縦 1 列で、上から PITCH / RESO / CUTOFF のノブ・パッド・PAN のノブ・音量のフェーダー。右上に小節・時間とパターン・ステップの DISPLAY、右端に FLT と MASTER）。3 ページ目は MPC 風（白い板。上に横長のタッチストリップ（FLT）・時間とパターンの DISPLAY・ノブ 3 つ（REV MIX・DLY MIX・DLY FB）、NOTE RPT（1/16 の ROLL、押している間）と REV SEQ、左下に音量のフェーダー 5 本（A01・A02・A03・B01・MASTER）、右下に 4×4 のパッド（下の段から A01〜））。4 ページ目は MIDI コントローラー風で、MIDI… の OUT の機器を操作します（黒い板。すべて CH 16: ノブ 8 つ = CC 22〜29、フェーダー 8 本 = CC 31〜38、ボタン 8 つ = ノート C4〜G4、右端にピッチベンドのホイール）。以前の版から使っている配置でも、3・4 ページ目が空なら 1 回だけ入ります。EDIT の ⋯ の「Preset page…」で、最初の配置のページ（演奏・ミニミキサー・MPC 風のパッド・MIDI コントローラー・ENKAI）を好きなページにいつでも読み込めます（部品のあるページは確認してから置き換えます）。<br><small>※ 以前の版（8×4 のマス目）で作った配置は、そのまま 18×10 に引き伸ばして表示します。</small></li>
+  <li id="enkai"><b>ENKAI のページ</b>（宴会・余興のポン出し用）: 5〜8 ページ目の空いている所に 1 回だけ入ります（タブレットは 1 ページ、スマートフォンは効果音と BGM の 2 ページ）。LOAD → Built-in kits… の <b>ENKAI</b> キットの並びに合わせてあり、大きな正解・不正解、効果音、BGM 用の空き 6 つとそれぞれの PAUSE、全部止める（STOP）、MASTER の音量・PITCH・REV SND・エコー（リバーブ）が並びます。空きのパッドに音を入れると、ボタンの名前もその音の名前になります。ボタンの名前は入ったときの言語（日本語 / 英語）で、EDIT で変えられます。
+<figure><img src="img/perform_enkai.webp" alt="ENKAI のページ（タブレット）"><figcaption>ENKAI のページ（タブレット。ENKAI キットを読み込んだところ）</figcaption></figure></li>
+  <li>1 マスはボタンには小さめですが、フェーダーにはちょうどよい太さです。ボタンは 2×2 マスくらいが押しやすい大きさです。小さいノブは文字を減らしてノブを大きく描きます。<b>フェーダー・ノブを触っている間は、上に名前と値が大きく出ます</b>（指で隠れても読めます）。フェーダーは横長に置くと横向きになります（左 = 0、右 = 最大。パンなど真ん中のあるものは真ん中から左右）。<b>ダブルタップ</b>で 0 に戻ります（パン・EQ・ピッチなど真ん中のあるもの、FLT・USER は真ん中）。スマートフォンで 1 マスにしたノブは名前・値を出さずノブだけ、ボタンは小さな文字で表示します。</li>
+  <li>部品はそれぞれ別の指で同時に触れます（ROLL を押しながらフェーダーを動かす、など）。</li>
+  <li>全体フィルターの縦フェーダーはこの画面には出ません。FLT を部品として好きな場所に置けます。</li>
+</ul>
+<p><b>並べ方（EDIT）</b>: 右上の <span class="key">EDIT</span> を押すと、空いたマスに「+」が出ます。</p>
+<ul>
+  <li>空いたマスをタップ → BUTTON / FADER / KNOB / DISPLAY / KEYS を選んで足します（フェーダーは縦 2 マス、DISPLAY は 4×2 マス、KEYS は 10×3 マス）。</li>
+  <li><b>KEYS</b>（2.1.0）: シンセのパートを弾く鍵盤です。下の帯をドラッグしてページいっぱいまで大きくできます。複数の指で和音も弾けます。<b>PART</b> = SELECTED（SYN の画面で選んでいるパート）/ S1〜S4、<b>RANGE</b> = 1〜4 オクターブと一番下の音（◀ ▶）、<b>OCT ▲▼ ON THE KEYS</b> = 鍵盤の左にオクターブを変えるボタン、<b>VELOCITY</b> = POSITION（鍵の上のほうは弱く、下のほうほど強く）か決まった強さ（40 / 70 / 100 / 127）。REC 中に弾くとピアノロールに打ち込まれます。</li>
+  <li><b>DISPLAY</b>: 小節や時間を見るための表示です（触っても何も起きません）。<b>SHOW</b> で出すものを選びます: <b>BAR.BEAT.16TH</b>（小節 . 拍 . 16 分）/ <b>BARS</b>（小節の数を大きく）/ <b>TIME</b>（分 : 秒）/ <b>BAR + TIME</b>（2 行）/ <b>PATTERN · STEP</b>（パターンの番号とその中のステップ）。<b>STYLE</b> は STANDARD / <b>LCD</b>（緑の液晶）/ <b>LED</b>（赤）/ <b>VFD</b>（青緑の蛍光表示管）。<b>FONT</b> は MONO（等幅の字）か <b>7-SEG</b>（電卓や時計のような 7 セグメントの数字。消えているセグメントも薄く見えます）。PLAY の最初のステップから数え、16 ステップを 1 小節とします（パターンの長さ・切り替えによらず 4/4 で数えます）。時間はテンポが変わっても実際の時間です。STOP の後は最後の値のまま止まり、次の PLAY で頭から（After STOP が continue で続きから始めたときは続けて数えます）。REC のカウントイン中は COUNT 4〜1 を出します。</li>
+  <li><b>DISPLAY でシンセを見る</b>: SHOW には、シンセのパートを見るグラフもあります。<b>SCOPE</b>（鳴っている音の波形、エフェクトの後）/ <b>OSC</b>（オシレーターの波形。ウェーブテーブル・FM・サンプルも）/ <b>FILTER</b>（フィルターの形）/ <b>FILTER ADSR</b>・<b>AMP ADSR</b>（エンベロープ）/ <b>LFO</b> / <b>ALL IN ONE</b>（全部を 1 枚に。大きめに置きます）/ <b>SCOPE MASTER</b>（全体の出力の波形。トラックをソロにするとその音だけ）と <b>SPECTRUM</b>（全体の出力を周波数ごとに 20 Hz〜20 kHz で。25 Hz〜5 kHz でいちばん強い音の音名・ずれ（¢）・Hz も出ます。キックやタムをソロにして曲のキーに合わせるのに）。<b>PART</b> で見るパートを選びます（SELECTED = SYN の画面で選んでいるパート）。つまみやオートメーションに合わせて動きます。波形は見やすい大きさに合わせるので、音量は表しません。<br><b>据え置きのシンセのように使う</b>: <span class="key">EDIT</span> → <span class="key">⋯</span> →「Preset page…」の<b>シンセのパネル</b>（S1〜S4）を選ぶと、グラフとノブを並べたページになります。左上の 4 つのノブは、読み込んだときの音色に合うものが入ります（音源を変えたら、読み込み直してください）。</li>
+  <li>部品をタップすると設定が開きます。ドラッグで移動、下のうすい色の帯（右下に <b>◢</b>）をドラッグで大きさを変えます（帯のどこからでも）。ほかの部品と重なる場所・はみ出す場所には置けません。</li>
+  <li>設定のいちばん下の <b>COLOR</b> で部品の色を選べます（<b>Choose…</b> = 20 色か Other… で自由な色、<b>AUTO</b> = 役割やトラックの色。トラックの色を変えると追従します）。</li>
+  <li><b>見た目</b>（設定の COLOR の下）: 自分好みに飾って、世界に 1 つだけのコントローラーにできます。
+    <ul>
+      <li><b>STYLE</b>: 見本の絵の一覧から選びます。ボタンは STANDARD / <b>RUBBER PAD</b>（ゴムのパッド。押すと下から光る）/ <b>ROUND</b>（丸いボタン）/ <b>KEY + LED</b>（昔の機材の押しボタン。上の LED が光る）/ <b>KEY + LED BLACK</b>（その黒）のほか、写真のような <b>GRAY KEY・WHITE KEY・BLACK KEY</b>（四角いキー。どの大きさにも角を保ったまま合わせます）と <b>CHROME ROUND・BLACK ROUND・WHITE ROUND</b>（丸いボタン）。光るときは部品の色（トラックの色など）で光ります。ノブは STANDARD / <b>VINTAGE</b> / <b>DARK</b> / <b>CHROME</b> と、金属などの <b>BLACK METAL・GRAPHITE・STEEL・GOLD・SILVER・WHITE・MATTE BLACK</b>（指す線だけが回ります）。フェーダーは STANDARD / VINTAGE / DARK / CHROME と <b>DISC・WHITE CAP・STUDIO・STUDIO WHITE・BLACK CAP・BLACK CAP RED・GLOW</b>（STUDIO WHITE はつまみの線が白、BLACK CAP RED は赤。GLOW のつまみは部品の色で光ります）、ホイールの <b>PITCH WHEEL・PITCH SMOOTH</b>（ピッチベンド用。枠の真ん中に印）と <b>MOD WHEEL・MOD SMOOTH</b>（モジュレーション用。線が部品の色）。SMOOTH は溝のないホイールです。ホイールは指の位置に線が来ます（離したら戻すかは RETURN の設定のまま）。写真のような部品を選ぶと BACKGROUND は自動で CLEAR になります。「このページ全部にそろえる」で、同じページの同じ種類の部品に STYLE（MY SKIN も）・GUIDE・MATERIAL・BACKGROUND・LIGHT・TEXT をまとめて写せます。</li>
+      <li><b>GUIDE</b>（STANDARD 以外のノブ）: ノブの周りの印を絵の一覧から選びます: <b>NONE</b>（印なし）/ <b>LINE</b>（0〜10 の目盛りの線）/ <b>DOT</b>（値まで点く LED の点）/ <b>STANDARD</b>（値を示す細い弧）。形とは別に選べます。<b>COLOR</b> でガイドの色を選べます（LINE の目盛りの線・STANDARD の下の弧・DOT の消えている点。値まで点く部分は部品の色のまま。<b>AUTO</b> = 元の色）。</li>
+      <li><b>MY SKIN</b>（自分の画像の部品）: STYLE の一覧の最後の <b>+ MY SKIN…</b> で画像を選ぶと、自分の画像の部品ができて一覧に並びます。1 回作れば、ほかの部品でも選べます（タブレットとスマートフォンの配置で共通）。選んでいる MY SKIN は下の MY SKIN の欄で、名前（<b>Rename…</b>）・画像（<b>Choose image…</b>）を変えたり、消したり（<b>Delete…</b>。使っている部品は STANDARD に戻ります）できます。変えると、その MY SKIN を使っている部品すべてに反映します。画像の決まり:
+        <ul>
+          <li>ボタン: <b>OFF</b>（消えているとき）と <b>ON</b>（光っているとき、なくても可）。正方形が目安で、外側 1/4 は角として伸ばさずに、どの大きさのボタンにも合わせます（そのため丸い絵は横長・縦長のボタンでは楕円になります。丸く見せたいときはボタンを正方形に置きます）。ON がなければ OFF の絵を部品の色で光らせます。文字の色は絵の明るさで白か黒になります。</li>
+          <li>ノブ: 背景が透明の正方形の PNG。指す印を<b>真上</b>（= 真ん中の値）に描きます。アプリが左右に 135° ずつ回し、周りの印（GUIDE）はアプリが描きます。</li>
+          <li>フェーダー: <b>PLATE</b>（縦長の板、例: 200×1000）と <b>CAP</b>（つまみ、板と同じ横幅、例: 200×200。なくても可）。板の上下 1/10 は伸ばさない端で、つまみの中心はその境目の間を動きます。横長に置くと 90° 回して描きます。</li>
+        </ul>
+        MY SKIN の画像は縦横とも 16 ピクセル以上にしてください。ガイドの線つきのテンプレートと見本の PNG は <a href="https://sequence-yard.github.io/dbr1/templates/">sequence-yard.github.io/dbr1/templates/</a> にあります。</li>
+      <li><b>MATERIAL</b>（写真のような部品・ホイール・VINTAGE / DARK / CHROME のノブとフェーダー）: 部品の素材の色を変えます。光の当たり方・影・筋はそのままです。VINTAGE / DARK / CHROME はキャップ（CAP）の色。写真のようなフェーダーはつまみ（CAP）と板（PLATE）を別々に。<b>ORIGINAL</b> で元の色に戻します。</li>
+      <li><b>SYMBOL</b>（ボタン）: 文字の代わりに ● REC・▶ PLAY・■ STOP・▶/■・❚❚・◀◀・▶▶ の記号を描きます。</li>
+      <li><b>IMAGE</b>（ボタン）: <b>Choose image…</b> で好きな画像をボタンにします（文字は自動で消えます。透明のある PNG も使えます）。</li>
+      <li><b>LIGHT</b>（ボタン）: <b>GLOW</b> = 押したとき・ON のときに光る / <b>NO LIGHT</b> = 光らない（押すと少し沈むだけ）。</li>
+      <li><b>BACKGROUND</b>: <b>CLEAR</b> で部品の枠と塗りを消して透明にします（ページの背景の画像が見えます）。ボタンは STANDARD か画像のときに選べます。</li>
+      <li><b>TEXT</b>: 文字を行ごとに出すか消すか選べます: <b>NAME</b>（部品の名前。ボタンは大きい文字）/ <b>PART</b>（トラック名・MIDI のチャンネルの行。ボタンは下の小さな文字）/ <b>VALUE</b>（フェーダー・ノブの値）。行ごとに <b>S / M / L / XL</b> で文字の大きさも選べます（既定 M）。名前・パート・値が部品の幅に入らないときは、部品の大きさはそのままで文字を半分まで縮めて収めます。消しても、フェーダー・ノブを触っている間の吹き出しは出ます。<b>COLOR</b> で文字の色も選べます（<b>AUTO</b> = 部品・背景に合わせた色）。</li>
+    </ul>
+  </li>
+  <li><b>背景</b>: EDIT の <span class="key">⋯</span> →「<b>Background…</b>」で、ページごとに背面を選べます: NONE（なし）/ <b>BLACK PANEL</b>・<b>WHITE PANEL</b>（木の側板とねじの付いた板。画面の形に合わせて伸ばし、ねじは元の大きさのまま）/ <b>BLACK PLAIN</b>・<b>WHITE PLAIN</b>（同じ板から線とねじを除いたもの）/ 自分の画像（<b>Choose image…</b>。はみ出す分は切って、マス目の場所いっぱいに表示）。自分の画像は読み込むときに使い方を選べます（あとから一覧の下の MY IMAGE で切り替え）: <b>TEMPLATE</b> = 部品を板のテンプレートのガイドの線の内側に並べる / <b>WALLPAPER</b> = 部品を場所いっぱいに並べる（縮めない）。板を選んだページでは、部品は木の側板と板の縁の内側に並び、CLEAR にした部品の文字が板に合う色になります。画像はアプリの中に写す（大きすぎれば画面の大きさまで縮める）ので、元の写真を消しても表示されます。読めない（壊れた）画像と 3 億画素を超える画像は読み込みません。<br><small>画像の大きさの目安: 背景を置く場所の横:縦は、タブレットで約 1.9:1（1920×1200 の画面で約 1870×1000 ピクセル）、横にしたスマートフォンで約 2.5〜2.7:1（2400×1080 前後の画面で約 2200×830 ピクセル）。比が違う画像は真ん中を残して上下か左右を切ります。ボタンの画像は 2×2 マスで 200〜300 ピクセルほどの正方形が目安です（512 ピクセルより大きければ縮めます）。<br>例: タブレット用は 1900×1000、スマートフォン用は 2200×830 で作ると、ほぼ切られずに表示されます。4 枚の板をこの大きさにした PNG（部品が来る範囲を示すガイドの線つき・線なし）を、背景を作る下絵として <a href="https://sequence-yard.github.io/dbr1/templates/">sequence-yard.github.io/dbr1/templates/</a> で配布しています（アプリの説明書から開くとブラウザで開きます）。テンプレートから作った画像は TEMPLATE で読み込むと、部品がガイドの線の内側に並びます（線は消してから読み込んでかまいません）。</small></li>
+  <li><span class="key">⋯</span> で「このページを空にする（Clear this page）」「最初の配置のページを読み込む（Preset page…）」「背景（Background…）」「このページの書き出し（Export this page…）」「このページに読み込む（Import into this page…）」「全ページの書き出し（Export all pages…）」「全ページの読み込み（Import all pages…）」。<span class="key">DONE</span> で終わります。</li>
+  <li><b>配置の書き出し・読み込み</b>: 1 ページ、または 8 ページすべて（部品・背景・見た目・使っている画像と MY SKIN）を 1 つの <b>.dbrperf</b> ファイルにして、保存フォルダの <b>DBR-1/Performance</b> に保存します。「このページに読み込む」は今のページだけを置き換えます（全ページのファイルからは同じ番号のページを使います）。「全ページの読み込み」は 8 ページを置き換えます（1 ページのファイルなら今のページに入ります）。どちらも確認が出ます。ファイルの中の MY SKIN は今の一覧に足します（64 まで）。別の端末に写す・人と分け合う・控えを取るときに。タブレットとスマートフォンの配置はどちらにも読み込めます。</li>
+</ul>
+<figure><img src="img/perform_item.webp" alt="部品の設定"><figcaption>部品の設定（ボタン: ACTION・TRACK・PRESS・NAME）</figcaption></figure>
+<table>
+<tr><th>ボタンの ACTION</th><th>はたらき</th></tr>
+<tr><td>ROLL</td><td>LENGTH（1/4〜1/32）を選び、押している間くり返します。長さごとに別のボタンにできます。2 つ押したときは後から押したほうが鳴り、離すと前のほうに戻ります</td></tr>
+<tr><td>REV SEQ・REV SND・SLIP</td><td>上の演奏用のボタンと同じ</td></tr>
+<tr><td>PAD</td><td>トラックの音を鳴らします（REC 中は記録。強さはパッドの強さの設定）。再生などでそのトラックが鳴ったときも、右のパッドと同じく少しの間光ります</td></tr>
+<tr><td>MUTE・SOLO</td><td>TRACK で 1 トラックを選ぶほか、<b>ALL 16 TRACKS</b>（16 トラック全部。1 つでもオンなら全部オフ、全部オフなら全部オン）、<b>INVERT ALL</b>（16 トラックのオン・オフをそれぞれ反転）、シンセのパート S1〜S4</td></tr>
+<tr><td>SYNTH FX</td><td>シンセのパートのエフェクトのスロット 1 つの ON / OFF（音作りの BYPASS と同じ）</td></tr>
+<tr><td>INSERT FX</td><td>ドラムのトラックの INSERT のエフェクトの ON / OFF（FX タブの ON / BYPASS と同じ）。WHILE HELD / TOGGLE</td></tr>
+<tr><td>GROUP FX</td><td>グループ G1〜G4 のエフェクト 3 つのうち 1 つの ON / OFF（→ <a href="#groups">グループ</a>）。WHILE HELD / TOGGLE。<b>Edit G1 FX…</b> でグループのエフェクトを開きます。MUTE でグループ全体のミュートも選べます</td></tr>
+<tr><td>SYNTH SOUND</td><td>シンセのパートの音色を切り替え: ENGINE（ANALOG / FM）・OSC 1 / OSC 2 の波形・WAVETABLE（内蔵の表）・FM ALGO。決めた値にするか、◀ PREV / NEXT ▶ で 1 つずつ。波形・表を選ぶとパートは ANALOG に、ALGO なら FM に。WHILE HELD なら離すと前の音色へ（SAMPLE は音を選ぶ必要があるので対象外）</td></tr>
+<tr><td>PATTERN・◀ PATTERN・PATTERN ▶</td><td>決めた番号のパターンへ / 前・次のパターンへ。再生中に切り替わるタイミングは、ふだんはメニューの Pattern switch のとおり。PATTERN のボタンは <b>SWITCH (while playing)</b> でボタンごとに DEFAULT（メニューのとおり、既定）/ BAR / BEAT / NOW を選べます。PRESS を <b>WHILE HELD</b> にすると、押している間だけそのパターンになり、離すと元のパターンに戻ります（離すまでに別のパターンを選んでいたら、そちらのまま。NOW と組み合わせると、押している間だけのフィルインに）</td></tr>
+<tr><td>SCENE A・SCENE B・SCENE A⇄B</td><td>FX シーンの切り替え</td></tr>
+<tr><td>REVERB・DELAY・DIST</td><td>エフェクトの ON / OFF</td></tr>
+<tr><td>PLAY・STOP・REC</td><td>再生 / 停止（ヘッダーの PLAY と同じ）・停止（パッドで鳴らした音も含めて、鳴っている音を全部止めます）・REC の点灯。選ぶと ▶/■・■・● の記号が付きます</td></tr>
+<tr><td>PAUSE</td><td>TRACK のトラック（ALL 16 TRACKS = 全部）の鳴っている音を一時停止し、もう一度押すと続きから鳴らします（PRESS が WHILE HELD なら押している間だけ止める）。点灯 = 止めている。止めている間、そのトラックはシーケンスでは鳴らず、パッドを叩くと止めていた音は捨てて頭から鳴ります。BGM の一時停止や、ループを止めて戻す演奏に</td></tr>
+<tr><td>MIDI</td><td>外部の機材へ MIDI を送ります（下の「MIDI の部品」）。SEND で <b>NOTE</b>（押す = ノートオン、離す / もう一度押す = ノートオフ。VALUE = ベロシティ。CHORD で和音も）/ <b>CC</b>（押す = VALUE、離す / もう一度押す = 0）/ <b>PROGRAM</b>（押したときにプログラムチェンジ）</td></tr>
+</table>
+<p>PRESS: <b>WHILE HELD</b> = 押している間だけ（離すと押す前の状態に戻る）、<b>TOGGLE</b> = 押すたびに切り替え。NAME で 10 文字までの名前を付けられます（空 = 自動）。</p>
+<table>
+<tr><th>フェーダー・ノブの CONTROLS</th><th>はたらき</th></tr>
+<tr><td>FLT</td><td>全体フィルター（上 = ハイパス、下 = ローパス）</td></tr>
+<tr><td>USER</td><td>USER1〜8 の割り当てを足し引きします（→ <a href="#macro">USER</a>）。メインフェーダーの USER とも足し合わされ、いくつ同時に動かしてもかまいません。<b>Edit USER…</b> で割り当ての画面へ。<b>複数のトラックを 1 本で動かす</b>ときはここで（+ Add でトラック × パラメーター × 量を 16 個まで。PARAMETER・PERF VOL は 1 トラックだけ）</td></tr>
+<tr><td>PERF VOL</td><td>演奏用の音量。トラックの音量（SOUND の volume）はそのままに、上から掛けて上げ下げします。<b>3/4 の位置 = 0 dB</b>（作ったバランスのまま）、上は +6 dB まで。ダブルタップで 0 dB に戻ります。TARGET で SELECTED TRACK・決まったトラック・シンセの S1〜S4 を選びます。位置はプロジェクトに保存します。書き出しにはかかりません（RECORD の録音には入ります）</td></tr>
+<tr><td>GROUP</td><td>グループの音量・パン・EQ・エフェクト 3 つのつまみ（→ <a href="#groups">グループ</a>）。MIX → GROUP と同じ値で、プロジェクトに保存します。ダブルタップで元の値へ</td></tr>
+<tr><td>MIDI (external)</td><td>外部の機材へ MIDI を送ります。SEND で値の形を選びます: <b>CC 0–127</b>（下 = 0、上 = 127）/ <b>CC PAN</b>（真ん中 = 64。表示は L64〜C〜R63、パンのように真ん中のあるパラメーター向け）/ <b>PITCH BEND</b>（14bit、真ん中 = 0）/ <b>AFTERTOUCH</b>（チャンネルプレッシャー 0〜127）</td></tr>
+<tr><td>PARAMETER</td><td>パラメーター 1 つ。TARGET で SELECTED TRACK（選択中のトラック）・決まったトラック（17 種類）、シンセのパート S1〜S4（その音色で使っているつまみ）か、FX / MASTER（13 種類）を選びます</td></tr>
+</table>
+<p>ON RELEASE: <b>RETURN</b> = 指を離すと戻る（FLT・USER は中央、パラメーターは触る前の値）、<b>STAY</b> = そのまま。フェーダーは触れた位置へ動き、ノブは上下（または左右）にドラッグして回します。ゆっくり動かすと細かく、速く動かすほど大きく（最大 4 倍）変わるので、端から端まで 1 回で動かせます。</p>
+<h3>MIDI の部品</h3>
+<p>DBR-1 をマスターにして、外部のシンセやエフェクター、照明などを操作するための部品です。ボタンの ACTION の <b>MIDI</b>、フェーダー・ノブの CONTROLS の <b>MIDI (external)</b> で選びます。</p>
+<ul>
+  <li><b>CHANNEL</b>: 送るチャンネル。<b>複数選べます</b>（数字のタップで足す / 外す。例: 1・3・10 に同じものを送る）。<b>ALL</b> は 1〜16 の全部（もう一度押すと 1 だけに戻る）。最後の 1 つは外せません。部品には「CH 1,3,10」「CH 1-4,10」（1〜4 と 10）のように番号で表示し、4 つ以上に分かれるときは「CH 1,3 +3」（ほかに 3 つ）と出ます。</li>
+  <li><b>CC NUMBER / NOTE / PROGRAM</b>: 送る番号（0〜127）。ノートは音名も出ます（60 = C4）。</li>
+  <li><b>CHORD</b>（ボタンの NOTE）: 和音で送ります。NOTE が根音で、NOTE（単音）/ OCT / 5 / MAJ / m / sus2 / sus4 / dim / aug / 7 / M7 / m7 / add9 / m9 から選びます（パッドの MIDI と同じ）。送るノートは設定の画面に音名で出て、ボタンには「C4m7」のように出ます。押すと全部のノートオン、離すと全部のノートオフ。外部のシンセのコードを 1 つのボタンで鳴らせます。127 を超えるノートは送りません。</li>
+  <li><b>SEND TO</b>: 送り先。<b>複数選べます</b>（タップで足す / 外す。1 つの部品で 2 台のシンセを同時に動かす、など）。<b>MIDI OUTPUT</b>（既定）= ロゴのメニューの Settings…（スマートフォンは ≡ → Settings…）の「MIDI…」の OUT で選んだ機器。ほかに、つながっている機器を部品ごとに選べます。出力が 2 つ以上ある MIDI インターフェースは「機器名 · OUT 2」のようにポートごとに出るので、シンセ A は OUT 1、エフェクター B は OUT 2、のように分けられます。送れないとき（出力を選んでいない・機器がつながっていない）は設定の画面に赤い字で出ます。</li>
+  <li>ON RELEASE の RETURN: CC・AFTERTOUCH は触る前の値へ、CC PAN・PITCH BEND は真ん中へ戻ります（ピッチベンドのホイールのように使えます）。</li>
+  <li>フェーダー・ノブの位置はプロジェクトに保存します（2.0.7 から）。開いたときは位置だけ戻し、外の機器へは送りません（動かすと送ります）。同じ値は続けて送りません。</li>
+  <li>シーケンスの MIDI 出力（MIDI… の OUTPUT CHANNEL）とは別に送るので、シーケンスを外部の音源で鳴らしながら、別のチャンネルのつまみを動かせます。MIDI クロックを SEND にすれば、DBR-1 のテンポに機材を合わせられます。</li>
+</ul>
+<figure class="small"><img src="img/perform_midi.webp" alt="MIDI の部品の設定"><figcaption>ボタンの MIDI（NOTE・チャンネル・ノート番号・ベロシティ）</figcaption></figure>
+<figure><img src="img/phone_perform.webp" alt="スマートフォンのパフォーマンス画面"><figcaption>スマートフォン: 左のタブの PERF</figcaption></figure>
+<div class="tip">この画面の MUTE・SOLO・シーン・エフェクトの ON / OFF は演奏の操作として扱い、↶（元に戻す）の履歴には入りません（長く演奏しても、それまでの編集を戻せます。あとで ↶ しても演奏した状態はそのまま）。状態はプロジェクトに保存されます。パラメーターの変更はふだんのつまみと同じく ↶ で戻せます。REC 中に再生しながらパラメーターを動かすと、MIDI の CC と同じようにオートメーションとして記録されます。</div>
+</section>
+
+<!-- ============================================================ -->
+<section id="pattern">
+<h2>8. パターンとソング</h2>
+<div class="cols">
+<figure class="small"><img src="img/pattern_picker.webp" alt="pattern list"><figcaption>パターン番号のタップ: パターンの一覧。色の付いた番号に中身があります</figcaption></figure>
+<figure class="small"><img src="img/pattern_menu.webp" alt="パターン番号のメニュー"><figcaption>パターン番号の長押しメニュー</figcaption></figure>
+<div>
+<ul>
+  <li>パターンは 00〜99 の 100 個。各パターンがステップ・ベロシティ・長さ・スウィング・テンポ・エフェクトの設定・オートメーションを持ちます（音のキットは共通）。</li>
+  <li>再生中にパターン番号を変えると、既定では<b>小節（パターン）の終わり</b>で切り替わります（待っている番号は枠が光ります）。停止中はすぐ切り替わります。</li>
+  <li>ロゴのメニューの Settings…（スマホは ≡ → Settings…）の <b>Pattern switch</b> で、再生中に切り替わるタイミングを選べます（BAR / BEAT / NOW のボタン）。<b>BAR</b>（既定）= パターンの終わりで、次のパターンの頭から / <b>BEAT</b> = 次の拍で / <b>NOW</b> = 次の 16 分で。BEAT と NOW は再生位置をそのままに中身だけ入れ替えるので、リズムが途切れません（次のパターンのほうが短ければ、その長さで折り返した位置から）。パフォーマンス画面の PATTERN ボタンと合わせると、パターンを使ったリアルタイムの演奏ができます。</li>
+  <li>ONE SHOT の長い音は、パターンが切り替わっても最後まで鳴ります（ロックや線で決めた高さなどはそのまま）。切り替わりで止めたいときは、同じ Settings… の <b>Cut sounds on switch</b> を ON に（既定 OFF。書き出しにも効きます。BGM 用の TOGGLE のトラックは止めません）。トラックごとに決めるなら、SOUND の鳴り方を <b>BAR</b> に。</li>
+  <li>長押しで、パターン全体のコピー / ペースト / 消去。<b>Copy FX only / Paste FX only</b> で、FX の設定（シーン A / B・センド量）だけを別のパターンへ写せます。<b>Copy drums only / Paste drums only</b> はドラムの 16 トラックだけ、<b>Copy synths only / Paste synths only</b> はシンセの S1〜S4 だけを写します（ドラムとシンセを別々のパターンから組み合わせるとき。長さは貼る側のパターンのまま）（ステップはそのまま、↶ で戻せます）。</li>
+</ul>
+</div>
+</div>
+<h3>ソング（SONG タブ）</h3>
+<figure class="small"><img src="img/tab_song.webp" alt="SONG タブ"></figure>
+<ul>
+  <li><span class="key">+ ADD</span> で行を追加します（パターンの一覧から選んで足す。行のパターン番号のタップでも一覧から選び直せます）。各行は「パターン番号 × くり返す回数」（最大 99 行）。▲▼ で並べ替え、✕ で削除。スマートフォンでは、各行にパターンの中身の小さな絵が出ます（タップでそのパターンを SEQ で開く）。</li>
+  <li><b>PLAY: SONG</b> にしてから PLAY を押すと、並べた順に再生します。最後まで行ったときの動きは隣のボタンで選びます: <b>↻ LOOP</b> = 先頭に戻ってくり返す（既定）、<b>→ ONCE</b> = 1 回で止める。この設定はプロジェクトに保存されます。再生中に PATTERN ⇄ SONG を切り替えると、再生は止まります。</li>
+  <li>SONG の間は、ヘッダー（スマートフォンは上の段）の再生ボタンが <b>▶ SONG</b>（紫）になります。デモ曲は SONG で読み込まれます。最初に SONG のままパターンを直したときは、その場で PATTERN に切り替えられる案内が 1 回出ます。</li>
+</ul>
+<div class="tip">曲の作り方の流れ: ① SEQ でパターンを作る（例: 00 = イントロ、01 = サビ）→ ② SONG で行を足して並べ、くり返す回数を決める → ③ PLAY を SONG にして <b>▶ SONG</b> で通して聴く → ④ パターンを直すときは PATTERN に戻し、そのパターンだけを鳴らしながら直す。</div>
+<h3 id="songscreen">ソングの画面（タブレット: ヘッダーの SONG）</h3>
+<figure><img src="img/song_screen.webp" alt="ソングの画面"><figcaption>左がソングの並び（行ごとにパターンの中身の小さな絵）、右がパターンの一覧。再生中の行は緑</figcaption></figure>
+<ul>
+  <li>ソング全体を広い画面で見ながら組み立てます。右上に行の数・小節の数・全体の長さ（時間）が出ます。</li>
+  <li>右の<b>パターンの一覧のタップ</b>で、そのパターンを末尾に足します（色の付いた番号に中身があります）。</li>
+  <li>各行: パターン番号（名前と小節の数。タップで一覧から選び直す）/ <b>中身の小さな絵</b>（16 トラックのステップ。タップでそのパターンをシーケンサで開いて直せます）/ <b>♪</b> 音声（→ <a href="#audiotrack">オーディオトラック</a>）/ − ×回数 + / ▲▼ 並べ替え / <b>⧉</b> 直後に複製 / ✕ 削除。</li>
+  <li>再生中は今の行が緑になり、行の中のバーでどこまで進んだか（くり返しも込み）が分かります。画面は今の行を追いかけます。SONG タブと中身は同じです（どちらで直しても同じソング）。</li>
+</ul>
+<h3 id="audiotrack">オーディオトラック（歌・生演奏を曲に入れる）</h3>
+<p>歌声合成アプリなどで作った歌のファイルや、自分の歌・楽器の録音を、ソングに重ねて鳴らすトラックが 1 つあります。音声は<b>ソングの行</b>に置きます。PLAY が SONG のときに鳴ります（PATTERN では鳴りません）。</p>
+<ol>
+  <li>ソングの行を並べておき、音声を始めたい行の <b>♪ + AUDIO</b> を押します（タブレットはヘッダーの SONG の画面、スマートフォンは SONG タブ）。</li>
+  <li><b>CLIP</b> の <span class="key">LOAD…</span> で音声ファイル（WAV・AIFF・MP3・M4A・OGG・FLAC）を選びます。圧縮された WAV のうち A-law・µ-law はそのまま読めます。ADPCM などは Android の機能で変換するので、その旨を知らせます。一度再生して音を確かめてください（端末によっては読めません。そのときは PCM の WAV にしてください）。1 曲分のファイルなら 1 行目に置くだけです。サビだけ・A メロだけのファイルなら、それぞれの行に置けます。</li>
+  <li><span class="key">▶ ROW n</span> でその行から再生し、ずれていれば <b>START</b> で合わせます（再生しながら動かせます）。− = 早く（その分の頭を飛ばす）、+ = 遅く、値のタップで 0。</li>
+</ol>
+<ul>
+  <li>音声は行の頭で鳴り始め、終わるか、次に音声のある行まで続きます（続いている行は <b>♪ →</b>）。行を並べ替え・複製すると、音声も一緒に動きます。✕ で外せます（↶ で戻せます）。</li>
+  <li><b>REC</b> = ソングを流しながら録る: IN（内蔵マイク・USB の機器）と LEVEL を決めて <span class="key">● REC</span>。1 小節のカウントの後、その行からソングが流れ、STOP かソングの最後まで録って、その行に入れます。録り直すと置き換わります（↶ で前のテイクに戻せます）。録っている間、前に置いた音声は鳴りません。自分の声は DBR-1 からは返ってきません。</li>
+  <li>録った音声は、曲の音が聞こえた時刻に合わせて置きます。それでも早い・遅いと感じたら START で合わせてください。次に録る音声も同じ値で始まります。</li>
+  <li><b>MIX</b> = 音量・パン・MUTE・SOLO（このトラックだけを鳴らす）・REVERB / DELAY のセンド・EQ。<b>FX</b> = エフェクトのスロット 4 つ（シンセのパートと同じ → <a href="#synthsound">9</a>）。音量・パン・EQ はミキサーの SYNTH + AUDIO にもあります。この声で、シンセのパートの音をしゃべらせることもできます（パートの 6 FX の <b>VOCODER</b> → <a href="#synthsound">9</a>）。オーディオトラックの FX だけにある <b>HARMONY</b> は、歌に曲のキーに合わせたハモりを重ねます: 声の高さに付いていき、キーの中の 3 度上・5 度上などの音を足します（息や子音には付けません）。<b>VOICES</b> = 3RD UP / 5TH UP / 3RD+5TH / 3RD DOWN / 4TH DOWN / OCT DOWN / OCT UP / 3RD+OCT DN、<b>WIDTH</b> = 左右への広がり、<b>MIX</b> = ハモりの大きさ（元の声はそのまま）。キーはシンセのピアノロールの <b>SCALE</b>（CHROM のときはメジャー）。処理に約 30ms かかる分は歌を先に読んで合わせるので、拍とずれません。</li>
+  <li>ほかの声のエフェクト（オーディオトラックの FX だけ、2.1.0）: <b>PITCH</b> = 声の質を保ったまま高さを上げ下げ（<b>PITCH</b> ±12 半音・<b>FORMANT</b> = 高さはそのままで声を太く / 細く ±6・<b>MIX</b> = 元の声との混ぜ具合。息や子音はそのまま）。<b>ROBOT</b> = どの声も決まった 1 つの高さで鳴らすロボットの声（<b>NOTE</b> C2〜C5・<b>FORMANT</b>・<b>MIX</b>）。<b>TUNE</b> = 声の高さをキーの一番近い音へ寄せる音程の補正（<b>SPEED</b> = HARD ですぐ寄せるとケロケロした効果、ゆっくりにすると自然な補正・<b>AMOUNT</b> = どこまで寄せるか・<b>MIX</b>。キーは HARMONY と同じ SCALE）。どれも約 30ms の遅れは歌を先に読んで合わせます（2 つつなげばその分）。</li>
+  <li>書き出し（SONG の WAV・M4A・MP4）にも入り、STEMS では AUDIO の 1 本になります。音声はプロジェクトに入れて保存します（その分ファイルが大きくなります）。</li>
+</ul>
+<div class="note"><b>テンポは先に決めてください</b>。音声はテンポに合わせて伸び縮みしません。歌のファイルは、曲と同じ BPM で作ります。後から BPM を変えると、行の頭はそろいますが、その中でずれていきます。<br>録るときは<b>ヘッドホン</b>を使ってください（スピーカーだと曲の音も録れます）。Bluetooth のイヤホンは音が大きく遅れるので、有線を使ってください。</div>
+<h3 id="automation">オートメーション（AUTO）</h3>
+<p>音量・パン・フィルター・EQ・センド量・FX・MASTER などを、パターンの中で動かせます。タブレットはヘッダーの <span class="key">AUTO</span>、スマートフォンは左の <span class="key">AUTO</span> で開きます。オートメーションはパターンごとに保存されます。</p>
+<figure><img src="img/automation.webp" alt="オートメーション"><figcaption>左がパラメーターの一覧（それぞれの線を小さく表示）。ind kick のカットオフに LINE と WAVE で線を描いたところ</figcaption></figure>
+<ul>
+  <li><b>対象</b>: 一覧から選びます。タブレットは上の 1 行、スマートフォンは左の縦の一覧です（表示中のバンクの 8 トラックと <b>FX / MASTER</b> = リバーブ・ディレイ・ディストーションの設定、MASTER の音量、全体フィルター。スマートフォンでは「FX / MST」）。</li>
+  <li><b>パラメーターの一覧</b>: SOUND・FILTER・EQ・SEND・INSERT（パッドに MIDI を割り当てたトラックでは、その下に MIDI = BEND・CC A・CC B。→ <a href="#padmidi">MIDI</a>）（FX / MASTER では MASTER（音量・全体フィルター・サイドチェインの深さ・グルー）・REVERB・DELAY・DIST）に分けて並びます。各行の右に、パターン全体の線とロックが小さく出るので、どこに動きがあるか一目で分かります。タップで選びます。</li>
+  <li><b>描くものは上のボタンで選びます</b>（<b>FREE / LINE / WAVE</b> = 線、<b>LOCK</b> = ロック）:
+    <ul>
+      <li><b>LOCK</b>: タップ = そのステップに、触れた高さでロック（パラメーターロック）。なぞると、指の通ったステップに続けてロックします。</li>
+      <li><b>FREE / LINE / WAVE</b>: なぞると線を描きます（向きは関係ありません）。タップはその点だけ。</li>
+      <li>どちらでも、<b>長押し（振動）してからなぞる</b>と、なぞった所のロックと線を消します。</li>
+      <li>選んでいない方は薄く表示されます（ロックと線が重なっていても見分けられます）。同じステップにロックと線があると、ロックが優先です。</li>
+      <li><b>2 本指で広げる・縮める</b>と、描く面を横に拡大できます（最大 6 倍。左下に倍率）。拡大中は 2 本指を横に動かすとずらせます。シンセのパートの 1/64 のノートのロックなど、細かい所に使います。</li>
+    </ul></li>
+  <li><b>ロック</b>: トラックでは、ロックした音はその値で鳴り、次の音（またはロック）まで続きます。ロックのない音は元の値に戻ります。FX / MASTER のロックはそのステップの間だけです。</li>
+  <li><b>鳴っている音にも効く</b>: pitch・decay・end（逆再生のときは start）は、鳴り始めだけでなく、音が鳴っている間も線・ロック・つまみの動きに合わせて変わります（長い音に線を描くと、鳴りながら音の高さがなめらかに変わります）。end を今鳴っている位置より前にすると、短くフェードして止まります。<br><small>※ pitch は、描いた線・つまみの動きでは半音の間の高さもとります（なめらかに上がり下がりする）。ロックは半音ちょうどにそろえるので、決まった音程にしたいステップはロックで指定してください。LOCK で pitch を描くと、棒も半音の段にそろい、半音ごとの薄い横線が出ます</small></li>
+  <li><b>線</b>: 描いた所は線の値、描いていない所は元の値（点線）です。描く面のいちばん下の帯は 0 より下の余白で、ここを触っても 0 になります（画面の下端から上へのスワイプでホームに戻る端末でも、0 を描きやすいように）。1 ステップを 8 点で持ち、間はなめらかにつなぎます。形は 3 つ:
+    <ul>
+      <li><b>FREE</b> = 指でなぞったとおり。</li>
+      <li><b>LINE</b> = 触れた点から離した点までの直線（フェードイン・アウトや、だんだん開くフィルターに）。</li>
+      <li><b>WAVE</b> = 波形。横にドラッグした範囲に、触れた点の高さと指の高さの間を行き来する波を描きます。WAVE を選ぶと 2 行目に形（SIN / TRI / SAW / SQR）と 1 周期の長さ（1/32〜1 BAR、1/8T = 8 分の 3 連符）が出ます。ワブルベース・トレモロ・オートパンに。</li>
+    </ul>
+    LINE と WAVE は、指を離すまで何度でも描き直せます（描き始める前の線に戻してから描きます）。</li>
+  <li>1〜4 で表示するページを切り替えます（パターンが 16 ステップより長いときに表示。スマートフォンでは FOLLOW は「FLW」）。<b>FOLLOW</b> を ON にすると、再生中は表示するページが再生位置に付いていきます（SEQ の FOLLOW と同じ設定で、どちらで切り替えても両方に効きます。指で描いている間はページを動かしません）。</li>
+  <li><b>⋯</b>: 「Clear（パラメーター名）」で選んだパラメーターのロックと線を全部消します。<b>KNOB REC</b> もここで選びます: <span class="key">REC</span> を点けて再生中に画面のつまみ（または MIDI の CC）を動かすと、その動きを記録します。DRAW（既定）= 線として、LOCK = 近いステップのロックとして。OFF = 記録しない（つまみは普通に値を変えます）。記録している間、元の値は変わりません。</li>
+  <li><b>スマートフォン</b>: 右上の <b>FULL</b> で全画面になり、上のボタン列と左のタブが消えて広く描けます。全画面では ▶ / ■（再生・停止）と <b>EXIT</b>（戻る）が右上に出ます。端末の「戻る」でも全画面をやめます。</li>
+  <li>優先の順は「動かしている最中のつまみ ＞ ロック ＞ 線 ＞ 元の値」です（メインフェーダーの USER は、その結果に足し引きします）。</li>
+  <li>↶（元に戻す）で取り消せます。CLEAR（ヘッダー）はステップと一緒にロックも消し、線は残します。</li>
+</ul>
+<div class="tip">再生中は、オートメーションで動いている値が SOUND・FILTER・FX のつまみ、ミキサーの pan・EQ・フェーダー、全体フィルターのフェーダーにも表示されます。性能の低い端末で画面が重いときは、ロゴのメニューの Settings…（スマートフォンは ≡ → Settings…）の <b>Animate automation</b> を OFF にすると表示だけを止められます（音は変わりません。端末ごとの設定）。<br>ロックは Elektron のパラメーターロックに近い動きです。トラックごとの長さ（ポリリズム）を設定したトラックでは、DRAW の線の位置もそのトラックのステップで数えます。</div>
+</section>
+
+<!-- ============================================================ -->
+<section id="synth">
+<h2>9. シンセトラック（SYN）</h2>
+<p>リズムの 16 トラックとは別に、メロディー・ベース・和音を弾くシンセのパートが <b>4 つ（S1〜S4）</b>あります。タブレットはヘッダーの <b>SYN</b>、スマートフォンは左のタブの <b>SYNTH</b> で開きます。上の段で S1〜S4 を選び、<b>NOTES</b>（打ち込み）と <b>SOUND</b>（音作り）を切り替えます。ほかの画面から戻ると、最後に開いていた所（SOUND のページなど）が開きます。音色とミキサーはプロジェクト全体で 1 パートに 1 つ、ノートはパターンごとに持ちます（パターンを切り替えるとノートも切り替わります）。</p>
+
+<h3 id="synthnotes">ノートを打ち込む（NOTES）</h3>
+<figure><img src="img/synth_piano.webp" alt="シンセトラックのピアノロール"><figcaption>SYN の画面。上の段でパートとページ、左が鍵盤・横が時間のピアノロール、右が道具</figcaption></figure>
+<figure><img src="img/synth_step.webp" alt="ステップ入力"><figcaption>STEP（ステップ入力）。上のマスに入った音、その下に STEP の長さ・TIE / REST / CHORD など、鍵盤で入れます</figcaption></figure>
+<ul>
+  <li><b>PIANO</b>（ピアノロール）: 左が鍵盤（押すと鳴ります）、横が時間（1 ページ = 1 小節、上の目盛りが 小節.拍）。マスをタップで置く / 消す（頭は GRID にそろいます）、置いた音を引くと、別の高さ・位置へ<b>移動</b>（左右は GRID ずつ）、音の<b>右の端</b>から引くと長さ、長押しで強さ・SLIDE・ACCENT のメニュー。鍵盤や空いたマスを上下になぞると音域が動き、右の ▲▼ で 1 オクターブずつ（FOLD のときはスケールの音の数ずつ）。2 本の指で横に広げる / 縮めると、時間の向きに拡大・縮小（1〜8 倍。GRID が細かいときに置きやすく）。拡大中は 2 本の指か、空いたマスを横になぞって左右へ。左上の倍率をタップで 1 倍に戻ります。</li>
+  <li>右の列の ▲▼・⋯ の下に道具が 2 つ（もう一度押すといつもの打ち込みに戻ります。選んでいる間はマスの枠がパートの色）: <b>消しゴム</b> = タップした音・なぞって指が通った音を消します（なぞり 1 回を ↶ 1 回で戻せます）。<b>範囲選択</b>（点線の四角と矢印）= 空いた所をなぞって四角で囲んだ音を選び、音のタップで 1 つずつ足す / 外す、空いた所のタップで選択を解きます。選んだ音を引くとまとめて移動（左右は GRID ずつ、高さは行ずつ）、右下に出るボタンで <b>◀ ▶</b> = GRID 1 つ分ずらす、<b>▲ ▼</b> = 半音、<b>COPY</b> = コピー、<b>DUP</b> = 選んだ範囲のすぐ後ろに同じ音をもう 1 回、<b>PASTE</b> = 押してから置きたい所に指を置くと、コピーした音の形が半透明でついてきて、離した所（GRID にそろう）を頭に貼ります（高さは元のまま。ほかのページ・パート・パターンにも貼れます。貼った音は選んだ状態になるので、そのまま動かせます）、<b>DEL</b> = 消す。選んでいる間は右の道具の VEL・QUANTIZE・TRANSPOSE も選んだ音だけに効きます。この 2 つの道具のときは、空いた所のなぞりで音域は動かないので、鍵盤のなぞりか ▲▼ で動かします。</li>
+  <li>右の道具（スマートフォンは右の列の ⋯ で開きます）: <b>GRID</b>（1/64〜1/2）・<b>LENGTH</b>（置く音の長さ 1/64〜1 BAR）・<b>VEL</b>・<b>QUANTIZE</b>（音の頭を GRID にそろえる）・<b>SCALE</b>（キーとスケール。スケールの外の行を暗く、<b>FOLD</b> でスケールの音だけを並べる。音そのものは変えません。<b>SHARED</b> = 全パターンで共通、<b>PATTERN</b> = このパターンだけのスケール。転調するパターンに）・<b>TRANSPOSE</b>。位置と長さは 1/64 まで置けます。</li>
+  <li><b>STEP</b>（ステップ入力）: 鍵盤を押すとカーソルの位置に音を入れて、STEP の長さ（1/64〜1/2）だけ進みます。押さえたまま別の鍵を押すと和音。<b>CHORD</b> を点けると、押しても進まずに同じマスへ鍵を 1 つずつ足せます（同じ鍵をもう一度押すと消す）。<b>NEXT ▶</b> で次へ。<b>TIE</b> = 前の音を伸ばす、<b>REST</b> = 休符、<b>DEL</b> = カーソルの音を消す、SLIDE / ACC。上のマスの行はパートの長さ全部が横に並び、左右にスクロールして先の小節も見られます（見えるのは 16 マス。カーソルが外れると自動で送ります。小節の頭に小節の番号、上に今見ている範囲・カーソル・パートの長さ）。</li>
+  <li><b>REC</b> を点けて再生中に鍵盤・MIDI キーボードで弾くと、1/64 の位置で記録します（聞こえの遅れの分を補正）。↶ で戻せます。</li>
+  <li>上の段の <b>LEN</b> と<b>ページ番号</b>: LEN はパターンの長さ（64 ステップまで。ドラムと共通）。<b>ページの長押し</b>で ▶ Play from here・↻ Loop this page（ドラムとシンセが一緒にくり返します）と、<b>このパートのそのページだけ</b>の Copy / Cut / Paste / Clear。別のページ・パート・パターンに貼れます。LEN のメニューにも同じボタンがあります。幅の狭いスマホでは、この段を横になぞると LEN が出ます。</li>
+  <li>上の段の <b>⋯</b>: <b>Copy part / Paste part</b>（ノート・長さ・オートメーションの線。音色は含みません）、<b>Repeat steps…</b>（範囲をくり返して写す。→ <a href="#track">3</a> と同じ画面。NOTES を外すと線だけ）、<b>STEPS</b>（1/16 / 1/16T / 1/8T。3 連符にすると 1 小節が 24 / 12 マスになり、打ち込んだ音は時間の近い位置へ移ります）、<b>PART LENGTH</b>（パートだけの長さ = ポリリズム。PAT = パターンに合わせる。3 連符のときはパターンに合わせます）、<b>Rename…</b>（パートの名前）、<b>Clear</b>。</li>
+</ul>
+
+<h3 id="synthsound">音を作る（SOUND）</h3>
+<figure><img src="img/synth_preset.webp" alt="プリセットの一覧"><figcaption>PRESET ▾ の一覧。種類で絞り込み、タップで入れて試し弾き</figcaption></figure>
+<p><b>PRESET ▾</b>（左の列の一番上）: 内蔵の音色 137 種類（BASS / LEAD / BRASS / STRINGS / PAD / CHOIR / KEYS / METAL = ベル・金属音 / PLUCK / MORPH = ウェーブテーブルで形が移り変わる音 / ARP / FX）から選びます。タップで入れて試し弾きし、開いたまま次を試せます（↶ で戻せます。ミキサー・MIDI・パートの名前は変わりません）。下の欄に名前を付けて <b>SAVE</b> すると、今の音色を <b>USER</b> に残せます（端末に保存。× で消す）。ボタンの下に最後に入れたプリセットの名前が出ます。一覧では今の音色に <b>✓</b> が付き（上にも「今の音」）、開くとその音の所まで送ります。右上の <b>🔍 名前で探す</b> に文字を入れると、名前で絞り込めます（× で消す）。</p>
+<p><b>🎲 RANDOM</b>（PRESET ▾ の下）: 音を作る部分（OSC / FM・FILTER・AMP・LFO）を、音楽で使える範囲ででたらめに変えて試し弾きします。押すたびに別の音になります（↶ で戻せます）。音源の方式（ANALOG / FM / SAMPLE）・VOICE・ARP・FX・ミキサーはそのままです。気に入った音は PRESET ▾ の SAVE で残せます。</p>
+<p>左の番号の順に進むと、シンセの音作りの基本どおりに音ができます（上の流れの図からも選べます。<b>NEXT ▶</b> で次へ、<b>KEYS</b> で下の鍵盤を出して試し弾き。鍵盤の左の <b>VEL</b> のタップで弾く強さを 30 → 64 → 100 → 127 と変えられるので、強さでフィルターが開く VEL→FLT なども確かめられます）。どのページも、左に絵（波形・フィルターの形・エンベロープなど）、右に設定です。</p>
+<table>
+<tr><th>ページ</th><th>内容</th></tr>
+<tr><td>1 OSC / FM / SAMPLE</td><td><b>ENGINE</b> で音源の方式を選びます。<b>ANALOG</b> = 波形 2 つ（SAW / SQR / TRI / SIN / PULSE / SUPER = 7 本重ねたのこぎり波 / WT = ウェーブテーブル）+ ノイズを混ぜる（2 つ目は半音・微調整でずらせる、PW = パルスの幅、SUPER の DETUNE / SPREAD）。<b>SUB</b> = OSC 1 の 1 オクターブ下（<b>SUB OCT</b> で 2 オクターブ下）の矩形波を足して太く。<b>DRIFT</b> = 音ごとに高さとフィルターを少しずつずらして揺らす（アナログらしい太さ）。<b>OSC MOD</b>: <b>SYNC</b>（OSC 2 を OSC 1 の周期で頭に戻す。OSC 2 の SEMI や PITCH ENV を上げると定番のシンクのリード）・<b>RING</b>（OSC 1 × OSC 2 を混ぜる。金属的・鐘のような音）・<b>PITCH ENV</b>（フィルターのエンベロープで音程を動かす、±24 半音。<b>ENV TO</b> = OSC 2 だけか BOTH = 両方）。SYNC は OSC 2 が、RING は OSC 1・2 とも SAW / SQR / TRI / SIN / PULSE のときに効きます。<b>WT</b> は少しずつ形の違う波形を並べた表（ウェーブテーブル）を読み、<b>POSITION</b> で表のどこを鳴らすかを選びます。表は内蔵の 12 種（BASIC / PWM / HARMONIC / VOWEL / SYNC / FM / FOLD / ORGAN / GROWL / COMB / DIGITAL / SPECTRAL）か、<b>LOAD WAV…</b> で自分の WAV（1 周期 2048 サンプルを並べた形。clm の情報があればその長さで区切る、最大 64 周期）。表は 1 つのパートに 1 つで、OSC 2 を WT にしたときも OSC 1 と同じ表を読みます。OSC 2 の <b>LINK</b> が ON（最初）なら POSITION も OSC 1 と同じ、OFF にすると OSC 2 だけの <b>POSITION</b> を決められます（表の絵に細い線で出ます。ENV→POS と LFO は両方を同じだけ動かし、オートメーションの線 WT POS は OSC 1 を動かします）。POSITION は <b>ENV→POS</b>（専用のエンベロープ）・LFO の行き先 <b>WT POS</b>・オートメーションの線 <b>WT POS</b>・<b>KEY &gt; POS</b>（鍵盤の高さ。+ なら高い音ほど表の後ろへ、C4 から 2 オクターブで最大）・<b>VEL &gt; POS</b>（強さ。+ なら弱い音ほど前へ、127 はそのまま）で動かせます。<b>READ</b> = 表の読み方: <b>SMOOTH</b>（隣の周期を混ぜてなめらかに）/ <b>STEP</b>（混ぜずに近い周期へ切り替える。POSITION を動かすと段々でザラッとした昔のウェーブテーブルらしい変わり方）/ <b>LO-FI</b>（STEP に加えて波形を粗く。<b>BITS</b> = 8 / 6 / 4 / 3 / 2 ビット、下げるほど荒れた音）。POSITION のエンベロープは <b>ADSR</b> か <b>STEPS</b>: STEPS は段（<b>STEPS</b> = 1〜8 個）ごとに時間（<b>TIME</b>）と高さ（<b>LEVEL</b>）を決め、0 から順に直線で動きます。絵の点をタップで段を選び、上下になぞると高さ。<b>LOOP</b> = <b>OFF</b>（最後の段の高さで止まる）/ <b>HOLD</b>（<b>FROM</b>〜<b>TO</b> の段を押している間くり返し、離すとその後の段へ）/ <b>FREE</b>（離してもくり返す）。くり返す所は絵に色が付きます。<b>FM</b> = 4 つのオペレーターが揺らし合う（アルゴリズム 8 種、各 RATIO・FINE・LEVEL・ATTACK・DECAY・SUSTAIN、FEEDBACK、VEL &gt; MOD、CAR ENV）。<b>RATIO</b> は段（1 以下は 1/4、上は 1/2 ごと）、<b>FINE</b> は段の間（真ん中ほど細かく動きます。少しずらすとうなり、大きくずらすと鐘のような金属的な響き）。<b>VEL &gt; MOD</b> = 強さで揺らす深さを変える量（上げるほど、弱い音は丸く・強い音は明るく。<b>DEPTH</b> = オペレーターどうしで揺らす深さの倍率（×1〜×4。×1 = 標準、上げるほど金属的でギラッとした倍音になります。FEEDBACK には掛かりません）。0 = 強さで変えない）。<b>ATTACK</b> = オペレーターの立ち上がり（左端の AMP = AMP の A と同じ）。揺らす側を遅くすると、鳴り始めは丸く・後から明るくなります。<b>CAR ENV</b> を ON にすると、聞こえる側（キャリア）も自分の ATTACK・DECAY・SUSTAIN で鳴ります（AMP はその上から全体に掛かります）。OFF なら今までどおり AMP だけ。キャリアごとに減り方を変えられるので、ベルの短いアタックと長い余韻を別々に作れます。アルゴリズムのボタンにはつながりの小さな絵。図では、聞こえる音（キャリア）が塗りの箱で下の OUT へ、揺らす側（モジュレーター）が枠の箱で、矢印の先の音を揺らします。線が太く明るいほど強く揺らします（レベル）。箱をタップするとそのオペレーターを選びます。<b>SAMPLE</b> = 録った音・ファイルを鍵盤の高さで鳴らす（→ 下の「SAMPLE」）</td></tr>
+<tr><td>2 FILTER</td><td>フィルター（LP / HP / BP など）・CUTOFF・RESO、エンベロープ（ADSR）とその量（ENV AMT、マイナスも）、KEY TRACK（高い音ほど開く）、VEL（強いほど開く）、<b>DRIVE</b>（フィルターの手前で歪ませる。フィルターが OFF でも効きます）</td></tr>
+<tr><td>3 AMP</td><td>音量のエンベロープ（ATTACK / DECAY / SUSTAIN / RELEASE）</td></tr>
+<tr><td>4 LFO</td><td>ゆっくり揺らす: 波形（SINE / TRI / SAW = 上がる / RAMP = 下がる / SQR / S&amp;H = 1 周ごとにでたらめな値）・RATE・DEPTH と揺らす先（PITCH = ビブラート / CUTOFF = ワウ / AMP = トレモロ / PW / WT POS = ウェーブテーブルの位置）。PW は波形に PULSE、WT POS は WT を使っているときだけ選べます。MIDI キーボードのモジュレーションホイールは LFO 1 の DEPTH に足されます（揺らす先が OFF ならビブラート）。LFO は <b>LFO 1</b> と <b>LFO 2</b> の 2 つ（同じ揺らす先なら揺れが重なります）。<b>SYNC</b> = <b>HZ</b>（RATE で速さ）か <b>TEMPO</b>（<b>LENGTH</b> = 1/32〜4 小節の 1 周。BPM に合い、再生中は小節にそろいます）。LFO 1 だけ <b>DELAY</b>（鳴らし始めからだんだん深く、0〜5 秒）と <b>KEY SYNC</b>（ノートごとに頭から）</td></tr>
+<tr><td>5 VOICE</td><td>POLY（同時に鳴らす音の数）/ MONO（1 音。GLIDE = 音から音へすべらせる、ノートの SLIDE でつなぐ）、<b>BEND</b>（MIDI キーボードのピッチベンドで動く幅、0〜±24 半音）、<b>ARP</b>（アルペジエーター: 押さえた和音を UP / DOWN / UP-DN / RAND / ORDER / CHORD で、1/4〜1/32 の速さ・1〜4 オクターブ・音の長さ GATE・HOLD = 離しても続ける。再生中はテンポに合わせて刻みます。打ち込んだ音を HOLD で残したアルペジオは、別のパターンに切り替わると止まります。鍵盤で残したものは続きます）</td></tr>
+<tr><td>6 FX</td><td>エフェクトのスロット 4 つ。EFFECTS（COMP / CHORUS / PHASER / WAH / SWEEP / CRUSH / FLANGE / <b>DIST</b> = 歪み / <b>EQ</b> = LOW・MID・HIGH を ±12dB / <b>WIDTH</b> = 左右の広がり / <b>ENSEMBLE</b> = ストリングマシンのような厚み / <b>DRIVE</b> = アシッドのベース向けの荒い歪み。低音はきれいに残し、フィルターの RESO の山を強く歪ませるので、カットオフを回すと表情が大きく変わります。MODE で荒さを A（素直）〜 B（硬くつぶす）〜 C（中域が噛みつく）〜 D（一番暴れる）と回して選べ、間の位置は 2 つを混ぜた音。DIST はなめらかで均一な歪み / <b>VOCODER</b> = オーディオトラックの声でこのパートの音をしゃべらせ・歌わせるボコーダー。和音を弾くと声が帯域ごとに音の形を決めます。声が鳴っていない間は無音。FORMANT で声の太さ（±12 半音）、CONSONANT で子音（言葉の聞き取りやすさ）。オーディオトラックの音量を MIX で下げてもボコーダーには届くので、ボコーダーの音だけを聞けます）と、遊びで使える FUN 9 種: <b>GATE</b>（16 ステップのパターンで音量を刻む）・<b>AUTO PAN</b>（テンポに合わせて左右）・<b>STUTTER</b>（拍の頭でときどき短くくり返す）・<b>TAPE STOP</b>（小節の終わりでテープが止まるように）・<b>REVERSE</b>（ときどき直前を逆向きに）・<b>VOWEL</b>（母音のフィルター）・<b>RESONATOR</b>（決めた音で響く）・<b>RING MOD</b>（金属的な音）・<b>LO-FI</b>（テープの揺れ・こもり）。<b>MOVE</b> で順番を入れ替え（つなぐ順で音が変わります）、BYPASS で一時的に外す。選んだエフェクトの絵・説明・使い方のこつも出ます</td></tr>
+<tr><td>7 OUTPUT</td><td>音量・PAN・EQ（3 バンド）・REVERB / DELAY へのセンド（リズムのトラックと同じマスターの FX。6 FX のページの右上にも同じつまみ。FX タブで REVERB / DELAY が OFF のままセンドを上げると、そう知らせて ON にするボタンが出ます）、出力先 <b>OUTPUT</b>（出力が 3 チャンネル以上の USB の機器をつないでいるとき。→ <a href="#multiout">マルチアウト</a>）と、MIDI（→ 下の「MIDI」）</td></tr>
+</table>
+
+<figure><img src="img/synth_sound.webp" alt="音作りの 1 OSC"><figcaption>SOUND の 1 OSC。左の番号の順・上の流れの図で進み、下の鍵盤で試し弾き</figcaption></figure>
+<figure><img src="img/synth_fx.webp" alt="エフェクトのスロット"><figcaption>6 FX。スロット 4 つに EFFECTS と FUN（GATE など）を入れます（例: Bounce Sequence の S2 = GATE → CHORUS）</figcaption></figure>
+
+<h3 id="synthsample">SAMPLE（録った音・マルチサンプル）</h3>
+<ul>
+  <li><b>CHOOSE… / CHANGE…</b>: 音の管理画面（→ <a href="#soundbrowser">5</a>）が「→ S1 SAMPLE」で開き、名前のタップでその音が入ります。元の高さ（<b>ROOT</b>）は、決めた KEY・内蔵の音の音名・推定した高さから自動で入ります（違っていれば −12 / − / + / +12 で直します）。そこから <b>● Record…</b> や <b>✦ Generate…</b> へ進むと、録った音・作った音を「Use on S1 SAMPLE」でこのパートに入れられます。</li>
+  <li><b>START</b>（鳴らし始める位置）と <b>LOOP</b>（ON なら LOOP IN〜OUT をくり返して、鍵を押している間鳴り続ける）。波形の上に線が出ます。</li>
+  <li><b>MULTI: FILE… / FOLDER…</b>: 鍵盤の範囲ごとに音の違う楽器（マルチサンプル）を読み込みます。SFZ・Decent Sampler・MPC のキーグループ（.xpm）（フォルダか ZIP）・SoundFont（.sf2）のほか、<b>名前に音名の付いた音のファイル</b>（「Piano C3.wav」「Piano F#3.wav」など）のフォルダか ZIP も読めます（中央のド = C4 と数え、鍵盤の範囲は自動で分けます）。楽器が 2 つ以上あれば一覧から選びます。音ごとに鍵盤の範囲・元の高さ・強さの範囲を持つ「ゾーン」になり（1 パート 128 まで）、上の帯に範囲が出ます。</li>
+  <li><b>EDIT ZONES…</b>: ゾーンを 1 つずつ直します。ROOT（元の高さ）・LOW KEY / HIGH KEY（鍵盤の範囲）・VEL MIN / VEL MAX（強さの範囲）・LEVEL・FINE、▶ で試し聴き、Remove で外す。<b>AUTO RANGE</b> は、全部のゾーンの ROOT の間で鍵盤を分け直し、強さの範囲のすき間も埋めます（強さの段は残ります）。</li>
+  <li><b>メモリの上限</b>: 1 パートの音は合わせて 64MB まで（EDIT ZONES… の横に使っている量）。超えるときは、鍵盤全体が鳴るようにゾーンを減らして読み込み、減らした数を知らせます。音はプロジェクトのファイルにも入るので、大きな楽器を入れると保存に時間がかかります。</li>
+</ul>
+
+<h3 id="synthmidi">MIDI・オートメーション・書き出し</h3>
+<ul>
+  <li><b>MIDI IN</b>（7 OUTPUT の MIDI）: パートごとに受けるチャンネル（既定 S1〜S4 = ch 2〜5。ドラムの ch 10 とは別。MIDI… の IN CH に 2〜5 のどれかを選んでいるときは、そのチャンネルはリズムのトラック用になり、そのパートの IN は OFF が既定です）。そのチャンネルの MIDI キーボードの音でパートが鳴り、REC 中は記録します。ピッチベンドとモジュレーションホイールも効きます（この 2 つは記録しません）。</li>
+  <li><b>MIDI OUT</b>: パートごとに送るチャンネルと、送り先 <b>SEND TO</b>（MIDI OUTPUT = MIDI… の OUT の機器 / つないでいる機器のポート。端末に保存。選んだ機器をつないでいない間は送りません）。シーケンスの音は長さどおり、鍵盤の音は離したときにノートオフ。ARP が ON なら刻んだアルペジオの音を送ります。<b>MIDI ONLY</b> = DBR-1 の中では鳴らさず、外のシンセだけを鳴らします（アルペジエーターも動きます）。</li>
+  <li><b>CC</b>: 外のつまみでパートの音を動かせます（番号は MIDI… の CC MAP… の SYNTH の列。LEARN でも）。TARGET が SELECTED TRACK のときは、パートの IN のチャンネルに来た CC と、SYN の画面を開いている間に MIDI… の IN の CH に来た CC が、そのパートに効きます。CH 1-16 = TRACKS のときは、SYNTH の列の項目だけが、パートの IN のチャンネルで効きます。CC の SEND が ON なら、動かしたつまみをパートの MIDI OUT へ送ります。</li>
+  <li><b>パフォーマンス画面</b>（→ <a href="#performscreen">7</a>）: ボタンの MUTE / SOLO と <b>SYNTH FX</b>（スロットの ON / OFF）・<b>SYNTH SOUND</b>（発音方式・波形・ウェーブテーブル・FM ALGO の切り替え）、フェーダー・ノブの PARAMETER で S1〜S4 を選べます。メインフェーダーの <a href="#macro">USER</a> にも、パートのつまみを割り当てられます。</li>
+  <li><b>ミキサー</b>: MIX の右上の切り替え <b>BANK A / B</b> | <b>SYNTH + AUDIO</b>（スマートフォンは SYN + AUD。今見ている方が塗られます）で S1〜S4 のストリップ（音量・パン・EQ・メーター・S / M。7 OUTPUT と同じ値）。</li>
+  <li><b>オートメーション</b>: AUTO の画面の対象に S1〜S4（→ <a href="#automation">8</a>）。音量・PAN・フィルター・センドのほか、ENV AMT・エンベロープ・FM の RATIO / LEVEL・LFO・GLIDE・スロットのエフェクトのつまみなどの線を描けます（FREE / LINE / WAVE）。<b>LOCK</b> ではノートごとに値を決められます: ノートの頭（1/64 の位置でも）に細い棒が出て、近いノートをタップ・なぞると、その高さの値になります（和音は同じ頭のノートがまとめて）。値はそのノートが鳴る時に入り、次のノートまで続きます（ロックのないノートは元の値に戻ります）。ノートを動かす・写すとロックも一緒に動きます。長押し → なぞると消えます。一覧には今の音色で使っているものが並びます。<b>REC</b> を点けて再生中に、音作り・ミキサーのこれらのつまみを動かすと、その動きを線に記録します。再生中は、線のあるつまみが線に合わせて動きます。</li>
+  <li><b>書き出し</b>（→ <a href="#save">11</a>）: WAV・M4A・MP4 にシンセも入ります。STEMS ではパートごとに 1 本、MIDI ファイルではパートの音を音の高さ・長さのとおりに（Type 1 はパートごとのトラック）。ARP が ON のパートは、刻んだアルペジオの音を書きます。</li>
+</ul>
+<div class="tip">同時に鳴らせる音の数は、パートの POLY（ノートの数）と端末全体の上限があります。上限は Settings… の <b>Max synth voices</b>（AUTO = 端末の性能から。省電力のコアだけの端末は 24 / 16 / 24 / 32 / 48 / 64）で変えられます。SUPER（のこぎり波 7 本）や FM、マルチサンプルの重ねは重くなるので、性能の低い端末で音が途切れるときは、この上限か POLY を下げてください。</div>
+</section>
+
+<!-- ============================================================ -->
+<section id="tempo">
+<h2>10. テンポ</h2>
+<figure><img src="img/bpm_slider.webp" alt="BPM スライダー"><figcaption>BPM をタップするとスライダーが出ます</figcaption></figure>
+<ul>
+  <li><b>BPM をタップ</b>: スライダー（20〜300）。細かい調整は −1 / +1。</li>
+  <li><b>BPM を長押し</b>: 数字を直接入力。</li>
+  <li><b>TAP</b>: リズムに合わせて何回か叩くと、その間隔からテンポを設定します（2 秒叩かないとリセット）。</li>
+</ul>
+<h3>パターンごとのテンポ（TEMPO: PATTERN / GLOBAL）</h3>
+<p>スライダーの下の <span class="key">TEMPO</span> で、テンポの持ち方を選びます。</p>
+<ul>
+  <li><b>PATTERN</b>（既定）: テンポはパターンごとです。BPM を変えると今のパターンのテンポになり、パターンを切り替えるとテンポも変わります（再生中はパターンが切り替わる所で = メニューの Pattern switch のとおり、SONG でも行ごとに）。↶ でテンポも戻せます。</li>
+  <li>まだ何も入っていないパターンは、その前のテンポを引き継ぎ、音を入れた時点のテンポを覚えます。</li>
+  <li><b>GLOBAL</b>: 全パターンで 1 つのテンポです。ライブでパターンを切り替えてもテンポを変えたくないときに。PATTERN に戻すと、各パターンのテンポに戻ります。</li>
+  <li>MIDI クロックを受けている（RECEIVE）間は、つないだ機器のテンポに従います。</li>
+</ul>
+</section>
+
+<!-- ============================================================ -->
+<section id="save">
+<h2>11. 保存・読み込み・共有</h2>
+<div class="tip">作業中の内容は自動で端末に保存され（編集の約 3 秒後と、アプリを閉じたとき）、次に起動したときに元に戻ります。SAVE は、作品を別のファイルとして残したり、ほかの端末に渡したりするときに使います。</div>
+<table>
+<tr><th>種類</th><th>中身</th><th>拡張子</th></tr>
+<tr><td>Project</td><td>100 パターン・キット・BPM・ソング（読み込んだ音も含む）</td><td>.dbrproj</td></tr>
+<tr><td>Pattern</td><td>今のパターン（キットは含まない）</td><td>.dbrpatt</td></tr>
+<tr><td>Kit</td><td>16 トラックの音と設定</td><td>.dbrkit</td></tr>
+</table>
+<h3>初めて保存するとき</h3>
+<p>保存先のフォルダを一度だけ選びます。選んだフォルダの中に <b>DBR-1</b> フォルダ（Projects / Patterns / Kits / Samples、音を保存すると Sounds）が作られます。</p>
+<div class="cols">
+<figure><img src="img/folder_intro.webp" alt="フォルダの説明"><figcaption>① Choose folder を押す</figcaption></figure>
+<figure><img src="img/folder_picker.webp" alt="フォルダの選択"><figcaption>② Documents などを開いて「このフォルダを使用」</figcaption></figure>
+<figure><img src="img/folder_allow.webp" alt="アクセスの許可"><figcaption>③「許可」を押す</figcaption></figure>
+</div>
+<h3>保存する</h3>
+<figure><img src="img/save_dialog.webp" alt="保存の画面"></figure>
+<p>SAVE → 種類を選ぶと名前の入力画面が出ます。そのまま <span class="key">Save</span> で保存できます。同じ名前のファイルがあるときは上書きしてよいか確認します。<span class="key">Other location…</span> を選ぶと Android の保存画面から Google ドライブなどのクラウドにも保存できます。<span class="key">Save &amp; Share</span> は保存してから、そのまま Android の共有画面を開きます（メール・Google ドライブ・Quick Share などで友だちにプロジェクトやキットを渡せます）。受け取った人は、ファイルアプリ・チャット・Google ドライブなどでファイルをタップして DBR-1 を選ぶ（または DBR-1 に共有する）と開けます（プロジェクト・パターン・キット・音・演奏画面の配置。上書きの前にいつもの確認が出ます）。端末に保存してから LOAD → 種類 → <span class="key">Other location…</span> で開くこともできます。</p>
+<p>名前には日本語・絵文字も使えます。ファイル名に使えない記号（<b>\ / : * ? " &lt; &gt; |</b>）は「_」に、前後の空白とドットは除いて保存します（大文字・小文字だけが違う名前は同じファイルとして上書きの確認が出ます）。</p>
+<h3>読み込む・共有する</h3>
+<figure><img src="img/load_list.webp" alt="読み込みの一覧"></figure>
+<ul>
+  <li>LOAD → 種類を選ぶと、フォルダの中のファイルが新しい順に並びます。各行の <span class="key">Load</span>（または名前のタップ）で開きます。確認の画面で <span class="key">Load</span> を押すと、アプリの中の今の内容がそのファイルの内容に入れ替わります（ファイルそのものは変わりません）。</li>
+  <li><span class="key">Share</span>: メール・Google ドライブ・メッセージなどで送ります。<span class="key">✕</span>: 削除（確認あり）。</li>
+  <li><span class="key">Change folder</span>: 保存先を変更。<span class="key">Other location…</span>: クラウドなどほかの場所から開く。保存先を変えるとき、前の DBR-1 フォルダにファイルがあれば移すか尋ねます。<b>Move</b> = 中のフォルダごと新しい保存先の DBR-1 へ移す、<b>Don't move</b> = 前の場所に残す、<b>Cancel</b> = 保存先を変えない。新しい保存先に同じ名前のファイルがあれば上書きせず、前のフォルダに残します。選ぶのは DBR-1 フォルダか、その上のフォルダです（中の Projects などを選ぶと選び直しを求めます）。</li>
+  <li>ファイルの管理アプリで中にフォルダを作って整理したファイルも一覧に出ます（名前の下にフォルダを表示。4 段まで、名前が「.」で始まるフォルダは見ません）。新しく保存するファイルは、いつも各フォルダの直下に入ります。</li>
+  <li>パソコンから <b>DBR-1/Samples</b> に WAV などを入れておくと、SOUND の SOUNDS… の USER タブから読み込めます。</li>
+</ul>
+<h3>書き出し（音声・動画・MIDI。SNS・メールで共有）</h3>
+<p>SAVE（スマートフォンは ≡）→ <b>Export / record video…</b> で、作った曲を音声・動画・MIDI のファイルにします。</p>
+<figure class="small"><img src="img/export_dialog.webp" alt="AUDIO EXPORT の画面"><figcaption>WHAT・FORMAT を選び、ファイル名を決めて書き出す（RECORD は Start recording）</figcaption></figure>
+<table>
+<tr><th>WHAT</th><th>内容</th></tr>
+<tr><td>PATTERN</td><td>今のパターンを 1〜16 回くり返し。再生よりずっと速く作ります</td></tr>
+<tr><td>SONG</td><td>SONG タブの並びを最初から最後まで</td></tr>
+<tr><td>RECORD</td><td>今鳴っている音をそのまま録音（パッド・ROLL・REV・フィルターも入る）。録音中は画面の左上（スマートフォンは ≡ の位置）の <span class="key">■ STOP</span> で止めます。最大 10 分。<b>MP4 VIDEO を選ぶと画面録画</b>になり、DBR-1 の画面と指で触れた場所（丸）が映ります（幅 1280・30fps）。STOP のバーやダイアログは映りません。録り終えた後の画面の <b>Discard</b> で保存したファイルを消し、<b>↻ Retake</b> で消してから同じ設定で録り直します（PATTERN / SONG の画面の録画も同じ）</td></tr>
+<tr><td>PLAY（RECORD のとき）</td><td><b>FREE</b>（既定）= ● Start recording から STOP まで（シーケンスは自分で始める）/ <b>PATTERN</b> = 録り始めと同時に今のパターンを頭から鳴らし、LOOPS 回で止まって 3 秒の余韻を録る / <b>SONG</b> = ソングを頭から最後まで鳴らして止まり、3 秒の余韻を録る。書き出しと違って実際の時間で鳴らすので、DBR-1 の MIDI で鳴らす外部の機材も一緒に録れます（INPUT）。最後の音は切らずに余韻まで残ります</td></tr>
+<tr><td>INPUT（RECORD のとき）</td><td>オーディオインターフェースなどの入力も一緒に録ります（OFF / 入力の機器、CH = 録るチャンネル）。外部の音源を DBR-1 の MIDI で鳴らすとき、その音を DBR-1 の音と時刻をそろえて録ります（DBR-1 の出力の遅れと MIDI… の OFFSET に合わせる）。ALIGN = 入力の合わせ（−100〜+100 ms、+ で入力を前へ。外部音源そのものの反応の遅れで遅れて録れるとき、耳で合わせます）。LEVEL = 足すときの入力の大きさ（AUTO（既定）= 入力の平均の大きさを DBR-1 の音にそろえる / 0〜+24 dB）。足して割れそうなら全体を下げます。保存は 2 つ: 足した音（選んだ形式）と、別々の WAV の ZIP（<b>名前_parts.zip</b> = dbr1.wav・input.wav、同じ長さ・同じ頭）。DAW で後からバランスを変えられます。入力の音は DBR-1 からは出さないので、インターフェースのダイレクトモニターで聞いてください。入力を足すときは、開いた直後の入力の立ち上がりを避けるため、REC を押してから約 0.6 秒後に録り始めます（PATTERN / SONG の再生もそこから）</td></tr>
+</table>
+<div class="note">書き出した音は頭の音から始まります。スマートフォンやタブレットの再生アプリは、再生の始まりを短くフェードインすることがあり、最初の音だけ少し小さく聞こえる場合があります（ファイルには最初の音もそのまま入っています。DAW などで開くと確かめられます）。</div>
+<table>
+<tr><th>FORMAT</th><th>向いている使い方</th></tr>
+<tr><td>WAV</td><td>圧縮なし（16bit ステレオ）。DAW などで編集するとき。PATTERN / SONG は <b>RATE</b> で 48kHz / 44.1kHz を選べます（DAW のプロジェクトに合わせる。STEMS も同じ）</td></tr>
+<tr><td>M4A</td><td>AAC 256kbps。小さいので LINE・Discord・メール・クラウドに</td></tr>
+<tr><td>MP4 VIDEO</td><td>PATTERN / SONG は <b>VIEW</b> で映す画面を選びます: <b>SEQ / SYNTH / AUTO / MIX / PERF / SONG</b> を選ぶと、その画面に切り替えて頭から実時間で再生しながら画面を録画し、最後（+ 余韻 3 秒）で自動で止めます（10 分まで。長い曲は STILL で。録画中も画面を触れます。DBR-1 の MIDI で鳴らす外部の機材も一緒に鳴ります）。<b>STILL</b> はパターンの画像付きの動画（720×720、実時間より速く作る）。RECORD は画面録画。X・Instagram・TikTok など、動画で投稿する SNS に</td></tr>
+<tr><td>MIDI</td><td>スタンダード MIDI ファイル（PATTERN / SONG のみ）。DAW やほかのリズムマシンで続きを作るときに。ノート番号は MIDI… の NOTES の設定（PADS 36–51 / GM DRUMS）。swing・トラックごとの長さも入り、ミュート中（ソロのときはソロ以外）のトラックは入りません。拍子はパターンの長さから書きます（16 の倍数 = 4/4、12 = 3/4、14 = 7/8、20・40 = 5/4 など。パターンが変わって拍子が変わる所にも入ります）。<br><b>pitch で音の高さを変えているトラック</b>（ロック・線）があると、書き出しの前に尋ねます。MIDI ファイルでは各トラックは NOTES の 1 つのノートになり、メロディーは残りません（サンプルの元のキーが分からないため）。<b>MIDI only</b> = MIDI ファイルだけ / <b>MIDI + WAV</b> = MIDI ファイルと、そのトラックの WAV（ステムと同じ作り方・同じ長さ）をまとめた ZIP。DAW で MIDI のドラムとメロディーの音を並べて使えます。パッドに MIDI を割り当てたトラックは pitch で移したノートを書くので、尋ねる対象になりません。<br><b>TYPE</b>: 1 · TRACKS = 音ごとに 1 トラック（名前はトラック名）/ 0 · SINGLE = 全部を 1 トラックに（Type 1 を読めない機器向け）。<br><b>CH</b>: CH 10 = すべて ch 10 / CH 1–16 = TRACKS = A01〜B08 を ch 1〜16（MIDI… の CC の「CH = TRACK」と同じ並び）。シンセのパートはパートの MIDI OUT のチャンネル（決めていなければ S1〜S4 = ch 2〜5）。それがドラムのトラックと重なるときは、書き出しの前にチャンネルの案を見せて尋ねます: 音のないドラムのトラックのチャンネルを使い、空きがなければドラムのトラックをいくつか ch 10 にまとめて、シンセのパートに 1 つずつチャンネルを空けます（ドラムのノートは DAW で後から分けやすいため）。<br><b>AUTO</b>: CC = オートメーション（ロック・描いた線）を CC で書く（番号は MIDI… の CC の割り当て。割り当てのないパラメーターは書きません）。トラックの値はそのトラックのチャンネル、FX / MASTER は MIDI… の OUT の CH（Type 1 では最後の「FX / MASTER」トラック）。ch 10 のままだと音ごとの CC が同じチャンネルで混ざるので、オートメーションを使うときは CH 1–16 がおすすめです</td></tr>
+<tr><td>STEMS</td><td>ZIP（PATTERN / SONG のみ）。まとめた音（00_mix.wav）と、ステップのあるトラックを 1 つずつ（01_A01_kick.wav …）の WAV（16bit ステレオ、48kHz / 44.1kHz）。各トラックは自分のリバーブ・ディレイ・FX も入った音で、全部同じ長さ・0:00 から始まるので、DAW に並べるだけでそろいます。シンセのパートとオーディオトラック（SONG のとき）も 1 本ずつ入ります。ミュート中のトラックは入りません。トラックの数だけ書き出すので、少し時間がかかります</td></tr>
+</table>
+<figure class="small"><img src="img/recording_bar.webp" alt="録音中のバー"><figcaption>録音・録画中は左上に経過時間と <span class="key">■ STOP</span>（このバーは動画に映りません）</figcaption></figure>
+<p>PATTERN と SONG は、最後にリバーブ・ディレイの余韻が入ります。ファイルは <b>DBR-1/Exports</b> に保存され、終わったら <span class="key">Share</span> でそのまま SNS やメールに送れます。</p>
+<ul>
+  <li>書き出しの途中でほかのアプリに切り替えても、最後まで作って保存します（その間は通知に「Exporting…」などが出ます）。Android 13 以降では、最初の書き出しのときに通知の許可を求められます。許可しなくても書き出しはできます（通知が出ないだけです）。</li>
+  <li>録音中にアプリを閉じたり、ほかのアプリに切り替えたりすると、そこで録音を止めて保存します。</li>
+  <li>録音中にイヤホンや USB オーディオをつなぎ替えて音の出力先が変わると、そこで録音を止めて保存します。</li>
+  <li>端末が画面録画に対応していない場合は、パターンの画像付きの動画になります。</li>
+</ul>
+
+<div class="note">読み込めるファイルは 100MB まで、使うのは 1 つにつき最初の 60 秒までです。プロジェクトの読み込みはすべてのパターンを置き換えます。読み込みの直後なら ↶ で元に戻せます。</div>
+</section>
+
+<!-- ============================================================ -->
+<section id="midi">
+<h2>12. MIDI と USB オーディオ</h2>
+<p>USB-MIDI の機器（パッドコントローラー・キーボード・オーディオインターフェースの MIDI 端子など）を USB でつなぐと、自動で使えるようになります。設定はロゴのメニューの Settings…（スマートフォンは ≡ → Settings…）の <b>MIDI…</b>。画面では <b>INPUT</b>（受ける）/ <b>OUTPUT</b>（送る）/ <b>CLOCK &amp; TIMING</b>（テンポを合わせる）/ CC の区分に分かれています。</p>
+<figure class="small"><img src="img/midi_dialog.webp" alt="MIDI の設定"></figure>
+<figure class="small"><img src="img/notes_edit.webp" alt="NOTES の EDIT"><figcaption>NOTES の EDIT…: パッドごとのノート番号（LEARN で MIDI の機器から）</figcaption></figure>
+<table>
+<tr><th>項目</th><th>はたらき</th></tr>
+<tr><td>IN（ON / OFF・CH）</td><td>受けたノートでトラックを鳴らします。REC 中なら記録（ベロシティもそのまま）。CH = 受けるチャンネル（ALL / 1〜16）</td></tr>
+<tr><td>NOTES</td><td>ノート番号とトラックの対応。PADS 36–51 = 36〜51 を A01〜B08 に順に。GM DRUMS = 一般的なドラムの番号（kick 36・snare 38・hat 42 …）。<b>EDIT…</b> で 1 つずつ変えられます（CUSTOM）: マスをタップで選び −OCT / −1 / +1 / +OCT、<b>LEARN</b> = MIDI の機器で弾いたノートを選んだマスへ入れて次のマスへ進む。Copy の PADS / GM で元にする並びを写し、ALL で全体をずらせます。前のマスと同じ番号は赤（入力では前のマスが鳴ります）。入力・出力・MIDI の書き出し・パッドの番号の表示に使います（端末ごとの設定）</td></tr>
+<tr><td>SEND</td><td>OUT を選んでいるときに表示。<b>☑ NOTES</b> = シーケンス・パッドの手打ち・ROLL・パッドの MIDI の割り当てのノートを送る / <b>☑ CC</b> = パッドの MIDI のつまみ・オートメーションの CC とピッチベンド、CC の SEND（つまみの CC）を送る。チェックを外すと送りません（例: 外部の機器をクロックだけで動かし、ノートは送らない）。クロックと Start / Stop は CLOCK の設定のまま。パフォーマンス画面の MIDI のボタン・フェーダーと THRU は、このチェックに関係なく送ります</td></tr>
+<tr><td>PROGRAM</td><td>プログラムチェンジ（どちらも既定 OFF）。<b>☑ IN → pattern</b> = 受けた番号のパターン（0〜99）に切り替えます（IN CH に従う。再生中は Pattern switch の設定どおり小節の終わりなどで切り替わり、ソングの再生中は切り替えません）。<b>☑ OUT on pattern change</b> = パターンが変わったら、その番号を OUT CH へ送ります（止まっているときに選んだとき・再生中に切り替わったとき・ソングで次の行へ進んだとき。新しいパターンの最初の音より先に送ります）。例: Elektron の機器などと、パターンを一緒に切り替える</td></tr>
+<tr><td>THRU（ON / OFF）</td><td>MIDI スルー。つないだ機器で弾いたもの（ノート・CC・ピッチベンドなど）を、そのまま OUT の機器へ送ります（チャンネルは元のまま）。OUT と同じ機器から来たものは、ふだんは送り返しません。クロックと SysEx は送りません。受けたノートで DBR-1 のトラックが鳴るのはそのままです。<br><b>☐ ALSO FROM OUT DEVICE</b>（THRU が ON のとき）: チェックすると、OUT と同じ機器から来たものも送ります。1 台の MIDI インターフェースの IN に鍵盤、OUT に音源をつないでいるときはチェックしてください（しないと何も送られません）。<br><small>※ チェックしたまま、OUT にシンセを直接（インターフェースを通さずに）つなぐと、シンセの演奏がシンセ自身に戻り、二重に鳴ったり音が止まらなくなったりします。そのときはチェックを外すか、シンセのローカルコントロールを OFF に<br>※ 機器どうしをケーブルで輪のようにつなぐと、同じ音が繰り返し送られることがあります</small></td></tr>
+<tr><td>OUT / OUT PORT / OUT CH</td><td>送り先の機器とチャンネル（既定 ch 10）。出力が 2 つ以上ある機器（MIDI インターフェースなど）は OUT PORT で使うポートも選べます。シーケンス・ROLL・パッドの音を送ります。DBR-1 の音とずれないよう、音の遅れの分だけ遅らせて送ります。<b>OUT CH は、自分の MIDI を持たないパッドのためのものです</b>。パッドごとに別のチャンネル（複数も）・ノート・和音で送りたいときは、SOUND タブの <a href="#padmidi">MIDI</a> で割り当てます</td></tr>
+<tr><td>CLOCK</td><td>OFF / SEND（DBR-1 がマスター（親）になり、テンポと Start / Stop を送る）/ RECEIVE（つないだ機器に合わせて再生・停止。BPM も追従。親の <b>Start</b> で頭から、<b>Continue</b> で親の位置（Song Position Pointer）から再生します。位置が来なければ止めた所の続きから。ソングモードではソングの頭から数えた位置で、行もたどります）</td></tr>
+<tr><td>ABLETON LINK</td><td>DISABLED（既定）/ ENABLED。同じ Wi-Fi（同じネットワーク）にある Ableton Link に対応したアプリ・機器と、テンポと拍をそろえます。設定はいりません。相手は自動で見つかり、つながっている数が「1 Link」のように出ます。だれかがテンポを変えると、ほかも合わせます。ほかのアプリがいるときは、PLAY で次の小節の頭から始まります（4 拍 = 1 小節で数えます）。<b>START/STOP SYNC</b> を有効にすると、再生と停止もそろえます（相手も有効にしているとき）。有効にしている間は CLOCK の RECEIVE は使えません（どちらか一方）。端末の設定として覚え、次に起動したときもつながります。<b>通信</b>: 有効にしている間だけ、同じネットワークの中でテンポ・拍・再生 / 停止をやり取りします。インターネットへは何も送りません。無効のときは通信しません</td></tr>
+<tr><td>LINK OFFSET</td><td>ABLETON LINK を有効にしているときに出ます。ほかの Link のアプリと比べて、この端末の音が早い・遅いときにずらします（−100〜+100 ms、+ = 遅く、− = 早く、既定 0）。DBR-1 は端末が知らせる出力の遅れの分だけ先に鳴らしてそろえますが、スピーカーの中の遅れは知らされないので、端末によって数 ms ずれることがあります。端末の設定として覚えます</td></tr>
+<tr><td>SENDER</td><td>MIDI を送り出す仕組み。<b>NEW</b>（既定）= 画面の処理に止められない専用の仕組みで、複数のコアから時刻どおりに送ります（クロックが揺れにくい。Android 10 以上）/ <b>OLD</b> = これまでの仕組み。NEW で問題があるときだけ OLD に</td></tr>
+<tr><td>USB DIRECT</td><td><b>MIDI クロックを送るときのおすすめ</b>。SENDER が NEW のときだけ表示。ON にすると、OUT が <b>MIDI だけの USB の機器</b>（シンセ・MIDI インターフェース・コントローラーなど）のとき、Android の MIDI の仕組みを通さずに直接送ります。音声も扱う機器（オーディオインターフェースなど）には使いません（音声の出力が不安定になるため。自動で見分けて、ふつうの送り方になります）。初回に Android が機器へのアクセスの許可を求めます。ON の間、その機器からの MIDI の入力（IN）は使えません。OFF に戻した後は、機器を一度抜いて挿し直してください（ハブを使っているときは、戻らなければハブごと）。USB でない機器・開けなかったときは、自動でふつうの送り方になります（下に状態が出ます）</td></tr>
+<tr><td>TIMING</td><td>SENDER が OLD のときだけ表示（NEW はいつも DBR-1 が時刻ぴったりに送ります）。MIDI を送るタイミングの取り方。APP（既定）= DBR-1 が時刻どおりに送る / SYSTEM = 送る時刻を付けて Android に任せる。どちらが揺れにくいかは端末によって違います（例: Lenovo Tab K11 は SYSTEM、REDMAGIC 9 Pro は APP のほうが安定）。相手の機器のテンポ表示が揺れるときは両方試してください。端末の設定として覚えます</td></tr>
+<tr><td>OFFSET</td><td>DBR-1 が送るもの（クロック・ノート）全体の時刻の微調整（−100〜+100 ms）。+ = 遅く / − = 早く。DBR-1 は、音が実際に聞こえる時刻に合わせて MIDI を送ります（音の出力の遅れの分だけ遅らせる）。それでも相手の機器が早い・遅いと感じるときに、耳で合わせてください</td></tr>
+<tr><td>PLAY</td><td>RECEIVE のときだけ表示。FOLLOW（既定）= 相手の Start / Stop で再生・停止する / IGNORE = 再生・停止は DBR-1 の PLAY で行い、クロックとテンポだけ相手に合わせる</td></tr>
+<tr><td>SYNC</td><td>RECEIVE のときだけ表示。<b>AUTO</b>（既定 ON）= DBR-1 の音の出力の遅れの分だけ先に刻み、DBR-1 の音が相手の機器の音とそろって聞こえるようにします（OFF にすると、DBR-1 の音は遅れの分だけ後ろにずれます）。数字（−100〜+100 ms）は微調整で、+ = DBR-1 を遅く / − = 早く。再生を始めた直後は、最初の数ステップをかけて少しずつ合わせます</td></tr>
+<tr><td>CC</td><td>SEND（既定 OFF）= 画面のつまみを動かすと CC を送る（OUT の機器へ）。CC MAP… = CC とパラメーターの対応の一覧。LEARN = 割り当てを覚えさせる</td></tr>
+<tr><td>TARGET</td><td>トラックのパラメーターの CC がどのトラックを動かすか。SELECTED TRACK（既定）= 選択中のトラック（IN の CH で受け、OUT CH で送る）/ CH 1-16 = TRACKS: MIDI チャンネル 1〜16 がそれぞれトラック A01〜B08 に対応</td></tr>
+<tr><td>Last input</td><td>最後に受けたノートと、鳴らしたトラック。割り当ての確認に</td></tr>
+</table>
+<div class="tip"><b>つなぎ方</b>: USB の MIDI 機器（キーボード・コントローラー・MIDI インターフェース）は、USB On-The-Go（OTG）のケーブルやハブで端末につなぐと自動で認識されます。<br><b>PC / Mac の DAW とつなぐ</b>ときは、端末を USB ケーブルで PC につなぎ、端末の USB の設定で「MIDI」を選びます。PC には MIDI 機器（Windows では「MIDI function」など）として現れ、DBR-1 の MIDI… には「Android USB 周辺機器ポート」と出ます（OUT にも選べます）。DAW からノート・クロックを送って DBR-1 を鳴らす / 同期する、DBR-1 のノート・クロックを DAW に送る、の両方ができます。音は USB では送られないので、端末のヘッドホン出力やオーディオインターフェースから取ってください。</div>
+<div class="note"><b>RECEIVE のしくみ</b>: DBR-1 は自分の時計でステップを刻み、受けたクロックで「位置」と「テンポ」を合わせ続けます。クロックの届く時刻が少し揺れても、リズムはよれません。つないだ機器が余分なクロックをまとめて送ってくる・1 個だけ早く / 遅く届く、といった乱れは、位置に響かないように扱います。テンポを急に大きく変えた瞬間（タップテンポなど）は、最初の 1 ステップだけ数十 ms ずれることがあります。クロックが来なくなると止まって待ち、戻ると続きから進みます。</div>
+<div class="note"><b>マスター（CLOCK: SEND）として使うときの注意</b>:<ul><li><b>クロックを最優先で送ります</b>。ノートや CC が次のクロックまでに送り終わらないときは、そのクロックの直後に回します（MIDI 端子は 1 メッセージに約 1ms かかります。ノートが遅れても数 ms です）。オートメーションの線で動く CC は約 12ms おきに間引きます。</li><li><b>正確さの目安</b>: ふだんのクロックは専用の機器と変わらない正確さで出ます。ただし Android の中の処理で、まれに（50 個に 1 個ほど）1ms 以上遅れるクロックがあり、相手の機器のテンポ表示がときどき 0.1〜0.2 動くことがあります。</li><li><b>聴いて分かる差ではありません</b>: 相手の表示が 0.1〜0.3 ほど動くのは、時間にすると 1ms 前後のずれです。パソコンから USB で送るクロックや、機材どうしをつないだときにも 1ms 前後の揺れはふつうにあり、DBR-1 の揺れもその範囲に収まっています。平均のテンポはずれないので、曲がだんだん速く・遅くなることもありません。聴いたうえでも、リズムとしてはほぼ問題のない水準です。</li><li><b>テンポが速いほど、相手の表示は動きやすくなります</b>。DBR-1 が速いテンポで乱れるのではなく、同じ揺れが大きく見えるためです（多くの機器は、決まった個数のクロックの間隔からテンポを求めます）。</li><li><b>つなぎ方</b>（揺れの少ない順）: ① <b>おすすめ</b>: MIDI だけの USB の機器（USB の MIDI インターフェース、MIDI 端子のあるキーボードなど）を用意し、USB DIRECT を ON にして送る。キーボードを通すときは、OUT PORT を本体の MIDI 端子へ出るポートにし（M-Audio Oxygen Pro Mini は OUT 2）、キーボードが自分のテンポでクロックを送る設定なら切ります（DBR-1 のクロックと混ざります） ② ふつうの送り方（オーディオインターフェースの MIDI OUT、音声も扱うシンセなど）。Bluetooth の MIDI はクロックに向きません。</li><li>MIDI 端子へ出すとき、和音を複数のチャンネルへ送る・たくさんのパッドを MIDI に割り当てる・CC をたくさん動かす、を重ねると線が混み、ノートや CC が数 ms 遅れて届きます（クロックは待たせません）。</li><li>再生中に USB の音声の機器を抜き挿しすると、その瞬間はテンポがよれます。</li><li><b>揺れが気になる場合</b>は、親（マスター）になる機器（MIDI クロックの専用機・パソコンの DAW・リズムマシンなど）を別に用意し、DBR-1 も外部の機器もその親のクロックで動かす（DBR-1 は CLOCK: RECEIVE）ことをおすすめします。相手の機器をマスターにして DBR-1 を RECEIVE にするのも同じ考え方です。DBR-1 の中の音のタイミングは音声の処理で刻んでいるので、この揺れの影響を受けません。</li></ul></div>
+<h3>CC（つまみの割り当て）</h3>
+<p>コントローラーのつまみ（コントロールチェンジ）で、トラックの音量・パン・ピッチ・ディケイ・start / end・フィルター・EQ・センド量と、FX・MASTER・全体フィルターを動かせます。最初から次の番号が割り当ててあります。</p>
+<table>
+<tr><th>トラック</th><th>CC</th><th>FX / MASTER</th><th>CC</th></tr>
+<tr><td>Volume / Pan / Pitch</td><td>7 / 10 / 16</td><td>Master volume / Master filter</td><td>102 / 103</td></tr>
+<tr><td>Decay / Start / End</td><td>72 / 17 / 18</td><td>Reverb size / damp / mix / pre-delay</td><td>104 / 105 / 106 / 107</td></tr>
+<tr><td>Filter cutoff / reso</td><td>74 / 71</td><td>Delay time / feedback / mix</td><td>108 / 109 / 110</td></tr>
+<tr><td>EQ low / mid / high</td><td>20 / 21 / 22</td><td>Dist drive / tone / level</td><td>111 / 112 / 113</td></tr>
+<tr><td>Reverb / Delay / Dist send</td><td>91 / 92 / 94</td><td>Sidechain depth / Glue comp</td><td>114 / 115</td></tr>
+<tr><td>Insert A / B / mix</td><td>76 / 77 / 78</td><td></td><td></td></tr>
+</table>
+<ul>
+  <li><b>LEARN</b>: 押すと上に案内が出ます。画面のつまみを動かしてから、コントローラーのつまみを回すと、その CC が割り当てられます（続けて何個でも）。終わったら DONE。</li>
+  <li><b>CC MAP…</b>: 番号のタップで直接入力、× で外す、Default で最初の割り当てに戻します。1 つの CC は 1 つのパラメーターだけを動かします。</li>
+  <li>SEND（既定 OFF）を ON にすると、画面で動かしたつまみを CC で送ります（受けた CC は送り返しません）。送るのはつまみを動かしたときだけです。<b>ご注意</b>: CC は OUT CH（ノートと同じチャンネル）へ送ります。既定の割り当ては一般的な番号（7 = 音量、10 = パン、91 = リバーブなど）なので、OUT にシンセや音源モジュールをつないでいると、その音源の音量やパンも変わります。外部の音源を鳴らすだけなら SEND は OFF のままにしてください。</li>
+  <li>REC を点けて再生しているときに CC を受けると、オートメーションとして記録します（→ <a href="#automation">オートメーション</a>）。</li>
+</ul>
+<h3>USB オーディオ</h3>
+<p>USB オーディオインターフェースや USB-C ヘッドホンは、挿すと自動でそちらから音が出ます。今の出力先は About（ロゴのメニュー）で確認できます。</p>
+<h3 id="multiout">マルチアウト（Audio I/O…）</h3>
+<p>出力が 3 チャンネル以上のオーディオインターフェース（例: Scarlett 6i6 は 6 チャンネル）なら、トラックごとに別の出力へ出して、ミキサーの別々のチャンネルで受けられます。ロゴのメニューの Settings…（スマートフォンは ≡ → Settings…）の <b>Audio I/O…</b> で設定します。</p>
+<figure class="small"><img src="img/audio_dialog.webp" alt="Audio I/O"><figcaption>Audio I/O。MULTI OUT: ON で、トラックごとに出力先を選べます</figcaption></figure>
+<table>
+<tr><th>項目</th><th>内容</th></tr>
+<tr><td>SOUND OUT</td><td>USB の機器をつないでいるときに出ます。<b>USB</b>（既定）= 音を USB の機器から出す / <b>THIS DEVICE</b> = 音は本体（有線のヘッドホン → Bluetooth → スピーカーの順）から出し、USB の機器は MIDI・録音の入力だけに使う（例: オーディオインターフェースの MIDI 端子で外部の機材を鳴らしながら、音はタブレットで聞く）。THIS DEVICE のときはマルチアウトは使えません。端末の設定として覚えます</td></tr>
+<tr><td>LATENCY</td><td><b>LOW</b>（既定）= 遅れが最も少ない / <b>STABLE</b> = 音をためる量を増やして（約 0.1 秒分）、音切れやプチッというノイズを出にくくします。その分、パッドを叩いてから音が出るまでが遅くなります。MIDI の送信とパッドの録音の位置は自動で合わせます。端末の設定として覚えます</td></tr>
+<tr><td>MULTI OUT</td><td>ON にすると、機器の全チャンネルで出力します（OFF = いつものステレオ 1-2）。端末の設定として覚えます</td></tr>
+<tr><td>MAIN OUT</td><td>MAIN（全体の音・FX・メトロノーム）を出すペア。1-2（既定）/ 3-4 / 5-6 / …</td></tr>
+<tr><td>TRACK OUTPUTS</td><td>16 トラック・シンセのパート S1〜S4・オーディオトラックそれぞれの出力先（出力が 3 チャンネル以上の USB の機器をつないでいるときだけ出ます）。タップして一覧から選びます: MAIN / ペア（3-4・5-6 …、ステレオ）/ 1 チャンネル（3・4・5・6 …、モノラル）。同じ出力に複数のトラックを出すと足されます。ミキサーでも、チャンネル名の下の出力先をタップして選べます（MAIN 以外を選ぶと MULTI OUT も自動で ON になります。MASTER の下では MAIN を出すペアを選べ、「Stereo only」を選ぶと MULTI OUT が OFF になります）</td></tr>
+<tr><td>TEST TONE</td><td>押した番号の出力だけに短い音（1kHz）を出します。違う出力から聞こえたら、オーディオインターフェースの中の振り分け（Scarlett なら Focusrite Control の Routing で、各出力が同じ番号の Playback を受けているか）を確かめてください</td></tr>
+</table>
+<ul>
+  <li>別の出力へ出したトラックは、トラックのフィルター・ディストーション・EQ・音量・パン（1 チャンネルのときはパンなし）までかかり、MASTER（全体フィルター・MASTER の音量・リミッター）は通りません。リバーブ・ディレイのセンドは MAIN の FX へ送られます。</li>
+  <li><b>ご注意</b>: マルチアウトを使うと、音が遅れることがあります。端末によっては OS の低遅延の経路を通らず、大きく遅れます（例: REDMAGIC 9 Pro + Scarlett 6i6 で約 0.3 秒。ステレオなら約 0.02 秒）。パッドで演奏するときはステレオ（MULTI OUT OFF）、マルチアウトはミキサーへ別々に出す・録るときに、と使い分けてください。また端末とオーディオインターフェースの組み合わせによっては、<b>音が出ない・ノイズが乗る</b>ことがあります。DBR-1 は Android 14 以降では機器を 48kHz で開くよう OS に頼みますが、それより前の Android では OS が機器の最高のサンプルレート（192kHz など）で開き、音が出ないことがあります（例: Lenovo Tab M10 3rd Gen + Scarlett 6i6。この端末はステレオでも同じで、DBR-1 以外のアプリでも音が出ません）。その場合は MULTI OUT を OFF（ステレオ）にしてください。</li>
+  <li><b>出力の振り分けが機器に記録されている場合</b>: Focusrite（Scarlett など）をはじめ一部のメーカーのオーディオインターフェースは、PC の専用ソフトで設定したルーティング（どの出力からどの音を出すか）を本体に記録しています。そのため、DBR-1 で選んだ出力と違う所から音が出ることがあります（例: どのチャンネルに出しても OUT 3-4 から聞こえる、OUT 1-2 から音が出ない）。Audio I/O の <b>TEST TONE</b> で 1 チャンネルずつ鳴らして確かめ、違っていたら PC の専用ソフト（Focusrite Control など）で、各出力の元を「DAW 1 → 出力 1、DAW 2 → 出力 2 …」のようにそのまま出す設定にしてください。</li>
+  <li>ジリジリというノイズや、音が少し遅く聞こえるときは、電源から来るノイズのこともあります。端末やインターフェースにつないでいる USB の給電（充電）ケーブルを外すと直ることがあります（Lenovo Tab K11 + Scarlett 6i6 で確認）。</li>
+  <li>書き出し・録音（RECORD）は MAIN の音だけです。</li>
+  <li>機器を外すと自動でステレオに戻り、もう一度つなぐとマルチアウトに戻ります。</li>
+</ul>
+</section>
+
+<!-- ============================================================ -->
+<section id="trouble">
+<h2>13. 困ったとき</h2>
+<table>
+<tr><th>こんなとき</th><th>確かめること</th></tr>
+<tr><td>叩いてから音が出るまで遅れる</td><td>Bluetooth のイヤホン・スピーカーは大きく遅れます。有線のヘッドホンか本体のスピーカー、USB オーディオを使ってください。遅れの目安は About の「Output latency」に出ます（端末によって 20〜60ms 程度）</td></tr>
+<tr><td>音が途切れる</td><td>About の「underruns」が増えていないか。ほかのアプリを閉じると改善することがあります</td></tr>
+<tr><td>USB のオーディオインターフェースからプチッというノイズが出る</td><td>Audio I/O の LATENCY を STABLE にしてみてください。それでも出るときは、端末とインターフェースの組み合わせによるものかもしれません（DBR-1 で録音した WAV を別のアプリで再生しても同じように鳴るなら、DBR-1 では直せません。例: Lenovo Tab M10 3rd Gen は Android がインターフェースを 96kHz で開き、ノイズが乗りました）。ハブを使わず直接つなぐ、別のケーブルを試す、音は本体から出す（Audio I/O の SOUND OUT: THIS DEVICE）、を試してください</td></tr>
+<tr><td>保存したファイルが一覧に出ない</td><td>LOAD の一覧の上に表示されているフォルダが保存先と同じか。Change folder で選び直せます</td></tr>
+<tr><td>MIDI 機器が反応しない</td><td>MIDI… の Connected に機器名が出ているか、IN が ON か、CH が合っているか。Last input で受けた内容を確認できます</td></tr>
+<tr><td>複数の指で叩くと音が抜ける・スクリーンショットが撮れる・ホーム画面に戻る</td><td>同時に触れる指の数は端末で決まっています（多くの端末は 10 本、5 本までの端末もあります）。DBR-1 はその数まで受け付けます。3 本指のスクリーンショットなどの端末のジェスチャーはアプリより先に指を取るので、演奏に使う端末では端末の設定でオフにしてください。端末のゲームモード（メーカーによって名前が違います）に DBR-1 を登録すると、開いている間だけ通知やジェスチャーを止められる端末もあります。画面の下の端からのスワイプ（ホーム）はアプリからは止められないので、下の端から少し離して触ってください</td></tr>
+<tr><td>操作を間違えた</td><td>↶（元に戻す）で最大 100 回まで戻せます。TEMPO が GLOBAL のときの BPM・再生・パターン番号の移動・端末の設定は対象外です</td></tr>
+</table>
+<p style="color:var(--sub);font-size:14px">アプリのバージョン・オープンソースライセンスは、ロゴ（スマートフォンは ≡）のメニューの About で確認できます。</p>
+</section>
+
+<!-- ============================================================ -->
+<section id="spec">
+<h2>14. 仕様</h2>
+
+<h3>シーケンサ</h3>
+<table>
+<tr><th>項目</th><th>仕様</th></tr>
+<tr><td>トラック</td><td>16（バンク A / B × 8）</td></tr>
+<tr><td>パターン</td><td>100（00〜99）。1 パターン 1〜64 ステップ（16 分音符）。トラックごとに 1/16 / 1/16T / 1/8T</td></tr>
+<tr><td>トラックごとの長さ</td><td>1〜パターンの長さ（最大 64）ステップ（AUTO = パターンに合わせる）</td></tr>
+<tr><td>ベロシティ</td><td>0〜127（ステップごと）</td></tr>
+<tr><td>確率・ラチェット</td><td>確率 0〜100%（5% 刻み）、ラチェット 1〜4 回（ステップごと）</td></tr>
+<tr><td>スウィング</td><td>0〜100（パターンごと。100 で裏の 16 分音符が半ステップ遅れる）</td></tr>
+<tr><td>テンポ</td><td>20〜300 BPM</td></tr>
+<tr><td>ソング</td><td>99 行まで。1 行 = パターン × くり返し 1〜99 回</td></tr>
+<tr><td>パターンの切り替え</td><td>再生中はパターンの終わり / 次の拍 / 次の 16 分（Pattern switch・PERF のボタンごと）、停止中はすぐ</td></tr>
+<tr><td>録音</td><td>いちばん近いステップに記録。REC で再生を始めると 1 小節のカウントイン</td></tr>
+<tr><td>ロール</td><td>1/4・1/8・1/16・1/32、SLIP あり / なし</td></tr>
+<tr><td>パフォーマンス画面</td><td>18×10 のマス目 × 8 ページ（端末に保存。タブレット・スマートフォン別）。ボタン 22 種類（押している間 / 押すたびに切替。MIDI の NOTE / CC / PROGRAM を含む）、フェーダー・ノブ（FLT / USER / パラメーター 1 つ / MIDI の CC・CC PAN・PITCH BEND・AFTERTOUCH。チャンネルは 1〜16 から複数 / ALL、送り先も複数）</td></tr>
+<tr><td>元に戻す</td><td>100 回まで（ステップ・キット・ソング・パターンのテンポ）</td></tr>
+<tr><td>オートメーション</td><td>パターンごと。ステップごとのロック、または 1 ステップ 8 点の線。トラック 17・FX / MASTER 14 のパラメーター（シンセのパートは線とノートごとのロック・52 パラメーター）</td></tr>
+<tr><td>オーディオトラック</td><td>1。ソングの行ごとに音声を 1 つ（WAV・AIFF・MP3・M4A・OGG・FLAC、または録音）。16bit のステレオかモノラルで持ち、1 つ 96MB まで（48kHz のステレオで約 8 分、モノラルで約 17 分）、1 つのプロジェクトで合計 128MB まで。始まりの調整 ±60 秒（1ms 単位）。エフェクトのスロット 4。オートメーション・サイドチェインの対象外</td></tr>
+<tr><td>シンセのパート</td><td>4（S1〜S4）。ノートはパターンごとに 1 パート 512 まで、位置・長さは 1/64。1/16 / 1/16T / 1/8T、パートごとの長さ 1〜64。音源 ANALOG（波形 7 種 × 2 + ノイズ）/ FM（4 オペレーター・8 アルゴリズム）/ SAMPLE（マルチサンプル 128 ゾーン・64MB まで）。POLY 1〜16 / MONO（GLIDE）、アルペジエーター、エフェクトのスロット 4（順番を入れ替え可）。同時発音数は全体で 16〜64（Max synth voices）。MIDI IN / OUT はパートごとのチャンネル・送り先、ピッチベンド（0〜±24 半音）・モジュレーションホイール</td></tr>
+</table>
+
+<h3>サンプルと音</h3>
+<table>
+<tr><th>項目</th><th>仕様</th></tr>
+<tr><td>形式</td><td>WAV（PCM 8/16/24/32bit・32bit float）、AIFF / AIFC、MP3、M4A（AAC）、OGG、FLAC</td></tr>
+<tr><td>サンプルレート</td><td>8〜192kHz（出力のレートに合わせて再生）</td></tr>
+<tr><td>長さ</td><td>1 つにつき 60 秒まで（長いファイルは最初の 60 秒を使用）。Settings… の Max sample length で 3 分・5 分まで（録音は 60 秒まで）</td></tr>
+<tr><td>ファイルの大きさ</td><td>100MB まで</td></tr>
+<tr><td>GENERATE</td><td>波形 2 つまで（BASIC 5・SYNTH 5・INST 10・DRUM 8・NOISE 3・SAMPLE）、AMP（ADSR）・FILTER（LP / HP / BP、エンベロープ付き）・DRIVE、キー C1〜B6 × 単音 / コード 13 種。48kHz・モノラル・最長 8 秒で計算し、サンプリングの画面で整えて使う</td></tr>
+<tr><td>サンプリング</td><td>内蔵マイク / USB の入力機器 / DBR-1 自身の出力（リサンプリング、BARS 1〜8 小節・PAD の単音は最長 10 秒）から 60 秒まで（48kHz。2 チャンネル（L+R・1+2 など）とリサンプリングはステレオ、L / R・1 チャンネルはモノラル。左右が同じならモノラル）。編集・スライス・STRETCH は左右そろえて行う。スライス最大 16、タイムストレッチ 50〜200%（音の高さはそのまま）。WAV（16bit、ステレオなら 2ch、RATE で 8〜32kHz にも）で保存。BIT 12 / 8 も選べる</td></tr>
+<tr><td>チャンネル</td><td>モノラル / ステレオ（ステレオの音はトラックのフィルター・INSERT・DIST・EQ も左右に。pan は左右のバランス）</td></tr>
+<tr><td>メモリ</td><td>16bit で保持。メモリにあるのは今のキットの音だけ（16 音）</td></tr>
+<tr><td>内蔵の音</td><td>351 音（キット 16 音 + 追加 4 音（44.1kHz / 24bit）、PRESET の種類ごとの音 130 音・POP・TRANCE 32 音・ENKAI 10 音・デモソングの音 159 音（44.1kHz / 16bit））。音程のある 117 音に音名・コード名を表示（A4 = 440Hz）。VOX の声はオープンソースの読み上げソフト eSpeak NG で作ったもの</td></tr>
+<tr><td>デモソング</td><td>15 曲（Sequence Yard / Let's Play Sequence / Yard Lights / Haze Yard / Candy Yard / Velvet Sequence / Abyss Yard / Driving Sequence / Container Yard / Sequence Orbit / Midnight Yard / Rush Sequence / Two Step Yard / Bounce Sequence / Lagoon Yard、各 約 2 分）</td></tr>
+<tr><td>同時発音</td><td>トラックごとに 1 音（レイヤーの STACK なら 4 音まで同時に。次の音で前の音を短くフェードして止める）</td></tr>
+<tr><td>レイヤー</td><td>1 トラックに 4 枚まで（VELOCITY / CYCLE / RANDOM / STACK）。level 0〜200%・pitch ±24 半音・fine ±100 セント・pan・強さの範囲 1〜127</td></tr>
+<tr><td>キットの読み込み</td><td>フォルダ・ZIP・.xpn・.dslibrary・.sf2。プログラム: MPC の .xpm・MPC 500 / 1000 の .pgm・SFZ・Decent Sampler・SoundFont。音 4000 個・プログラム 200 個まで</td></tr>
+<tr><td>鳴り方</td><td>ONE SHOT / GATE（1 ステップ）/ BAR（パターンの終わりまで）/ TOGGLE（もう一度叩くと止まる）。STOP で全音停止</td></tr>
+<tr><td>チョークグループ</td><td>4 つ（同じグループの音が鳴ると約 5ms で止める）</td></tr>
+<tr><td>start / end</td><td>0〜127（再生する範囲）</td></tr>
+<tr><td>pitch</td><td>−12〜+12 半音（再生速度を変える方式）</td></tr>
+<tr><td>decay</td><td>約 10ms〜2 秒、127 = 減衰なし</td></tr>
+<tr><td>pan</td><td>L64〜C〜R63（モノラルの音は等パワー、ステレオの音は左右のバランス。MIDI の 0〜127 で 64 が中央）</td></tr>
+<tr><td>数値の表示</td><td>音量・センド・エフェクトなど割合の値は MIDI と同じ 0〜127（CC で送受信する値と一致）。pitch は半音、EQ は dB、cutoff は Hz</td></tr>
+<tr><td>ミキサー</td><td>トラックの EQ（LO シェルフ 30〜500Hz（既定 100Hz）/ MID ピーク 200Hz〜8kHz（既定 1kHz、Q 0.7）/ HI シェルフ 2k〜16kHz（既定 8kHz）、各 ±12dB。周波数はオートメーション・CC の対象外）・volume 0〜127・pan・S / M、MASTER 0〜127（保存する）、メーター −48〜0dB</td></tr>
+<tr><td>逆再生</td><td>REV SEQ（ステップの順番）/ REV SND（サンプル）</td></tr>
+</table>
+
+<h3>フィルターとエフェクト</h3>
+<table>
+<tr><th>項目</th><th>仕様</th></tr>
+<tr><td>トラックのフィルター</td><td>LP12・LP24・HP12・HP24・BP・NOTCH。cutoff 20Hz〜20kHz、reso</td></tr>
+<tr><td>全体フィルター（FLT）</td><td>LP / HP（フェーダーの上下）または BP、12dB / 24dB、reso、AUTO RETURN</td></tr>
+<tr><td>USER（メインフェーダー）</td><td>USER1〜USER8（名前は 5 文字まで）、1 つに割り当て 16 まで（16 トラック × 17 / シンセのパート 4 × 52 / FX・MASTER 14 パラメーター）、量 −100〜+100%（5% 刻み）。今の値に足し引きし 0〜最大で止める</td></tr>
+<tr><td>リバーブ</td><td>size・damp・mix・pre-delay（0〜200ms）。全体に 1 系統、トラックごとに送る量</td></tr>
+<tr><td>ディレイ</td><td>time・feedback・mix・sync（1/4・1/8・1/16・1/32・3/8・付点 8 分・FREE 10ms〜1s）。ステレオ、全体に 1 系統</td></tr>
+<tr><td>ディストーション</td><td>drive・tone・level。トラックごと</td></tr>
+<tr><td>INSERT</td><td>トラックごとに 1 つ: COMP・CHORUS・PHASER・WAH・SWEEP（テンポ同期）・CRUSH・FLANGE。つまみ 2 つ + mix。フィルターの後・DIST の前</td></tr>
+<tr><td>SC / GLUE</td><td>サイドチェイン（きっかけ 1 つ = トラックかシンセのパート S1〜S4、depth、release 30〜630ms）・グルーコンプ（しきい値 0〜−24dB、2:1〜4:1）。ミキサーの MASTER に FX 3 つ（INSERT と同じ種類）と EQ（トラックの EQ と同じ範囲）</td></tr>
+<tr><td>リミッター</td><td>出力の直前（約 −1dBFS から。遅延なし、書き出しにもかかる）</td></tr>
+<tr><td>シーン</td><td>エフェクトの設定をパターンごとに A / B の 2 つ</td></tr>
+</table>
+
+<h3>保存</h3>
+<table>
+<tr><th>項目</th><th>仕様</th></tr>
+<tr><td>自動保存</td><td>編集の 3 秒後とアプリを閉じたとき（直前の版を予備として保存）</td></tr>
+<tr><td>ファイル</td><td>.dbrproj（プロジェクト。読み込んだ音を含む）/ .dbrpatt（パターン）/ .dbrkit（キット。読み込んだ音を含む）/ .dbrsnd（1 トラック分の音。読み込んだ音を含む）</td></tr>
+<tr><td>保存先</td><td>選んだフォルダの中の DBR-1/Projects・Patterns・Kits・Samples・Sounds・Performance（パフォーマンス画面の配置 .dbrperf）。クラウドは Android の保存・共有から</td></tr>
+<tr><td>書き出し</td><td>パターン（×1〜16）/ ソング / 演奏の録音（最大 10 分）。MIDI（SMF Type 0 / 1・96 PPQ・ch 10 か ch 1〜16、オートメーションは CC（1 ステップ 8 点）、パターンとソングのみ）。STEMS（ZIP: mix + トラックごとの WAV、パターンとソングのみ）。WAV（16bit ステレオ。PATTERN / SONG と STEMS は 48kHz / 44.1kHz、録音は端末の出力レート）/ M4A（AAC 256kbps）/ MP4（H.264 720×720 30fps + AAC。演奏の録画は画面と同じ縦横比で幅 1280）。DBR-1/Exports に保存</td></tr>
+</table>
+
+<h3>MIDI・オーディオ</h3>
+<table>
+<tr><th>項目</th><th>仕様</th></tr>
+<tr><td>MIDI 入力</td><td>USB-MIDI。ノートオンでトラックを鳴らす・録音（ベロシティ付き）。チャンネル ALL / 1〜16</td></tr>
+<tr><td>MIDI 出力</td><td>USB-MIDI 1 台。シーケンス・ロール・パッドをノートで送る（既定 10ch）。ノートの長さはトラックの鳴り方に合わせる: ONE SHOT = 80ms / GATE = 1 ステップ（3 連符・ラチェット・ROLL はその長さ）/ BAR = パターンの終わりまで</td></tr>
+<tr><td>ノートの割り当て</td><td>PADS 36–51 / GM DRUMS。パッドごとの MIDI の割り当て（SOUND の MIDI）: チャンネル 1〜16 の 1 つか複数・ノート 0〜127 の単音か和音（14 種、最大 5 音）・長さ 1/32〜全音符・サンプルを鳴らすか</td></tr>
+<tr><td>MIDI クロック</td><td>送信（24 PPQN = 4 分音符あたり 24 個、Start / Stop）/ 受信（Start / Stop / テンポに追従。Start / Stop に従わない設定も可）</td></tr>
+<tr><td>Ableton Link</td><td>同じネットワークの Link に対応したアプリ・機器とテンポ・拍をそろえる。START/STOP SYNC で再生・停止も</td></tr>
+<tr><td>MIDI CC</td><td>受信・送信。73 パラメーター（トラック 17・FX / MASTER 14・シンセ 42）、割り当ての編集と LEARN。動かす先は選択中のトラック / MIDI チャンネル = トラック（TARGET）。既定の番号は下の「<a href="#ccmap">MIDI CC の割り当て</a>」</td></tr>
+<tr><td>マルチアウト</td><td>USB の機器の出力が 3ch 以上のとき、トラック・シンセのパートごとに出力のペアか 1 チャンネル（モノラル）を選べる（最大 16ch）。MAIN のペアも選べる。チャンネルごとのテスト音</td></tr>
+<tr><td>音声出力</td><td>ステレオ、端末の出力レート（多くは 48kHz）。低遅延の経路で再生。USB オーディオに対応（挿すと自動で切り替え）</td></tr>
+</table>
+
+<h3 id="ccmap">MIDI CC の割り当て（既定）</h3>
+<p>MIDI… の CC MAP… で変えられます（0〜119、LEARN でも）。<b>トラック</b>の CC は TARGET で動かす先が決まります（SELECTED TRACK = 選択中のトラック・IN CH で受けて OUT CH で送る / CH 1-16 = TRACKS = チャンネル 1〜16 が A01〜B08）。<b>全体</b>の CC はどのチャンネルでも受け、OUT CH で送ります。送るのは CC: SEND が ON のときに、画面のつまみを動かしたときだけです。右の列は MIDI の規格での一般的な意味です。同じチャンネルのシンセ・音源モジュールはその意味で反応するので（例: 7 = 音量）、外部の音源をつなぐときは SEND を OFF にするか、割り当てを外してください。120〜127（チャンネルモード: All Sound Off・Reset All Controllers など）は使いません。既定の割り当てに 0 / 32（バンク）・1（モジュレーション）・6 / 38（データエントリー）・64（サステイン）・96〜101（RPN / NRPN）は使っていません。</p>
+<table>
+<tr><th>CC</th><th>パラメーター</th><th>対象</th><th>値</th><th>MIDI での一般的な意味</th></tr>
+<tr><td>7</td><td>volume</td><td>トラック</td><td>0〜127</td><td>チャンネルボリューム</td></tr>
+<tr><td>10</td><td>pan</td><td>トラック</td><td>64 = 中央</td><td>パン</td></tr>
+<tr><td>16</td><td>pitch</td><td>トラック</td><td>64 = 中央</td><td>汎用 1</td></tr>
+<tr><td>72</td><td>decay</td><td>トラック</td><td>0〜127</td><td>サウンドコントローラー 3（リリース）</td></tr>
+<tr><td>17</td><td>start</td><td>トラック</td><td>0〜127</td><td>汎用 2</td></tr>
+<tr><td>18</td><td>end</td><td>トラック</td><td>0〜127</td><td>汎用 3</td></tr>
+<tr><td>74</td><td>フィルターの cutoff</td><td>トラック</td><td>0〜127</td><td>サウンドコントローラー 5（明るさ）</td></tr>
+<tr><td>71</td><td>フィルターの reso</td><td>トラック</td><td>0〜127</td><td>サウンドコントローラー 2（レゾナンス）</td></tr>
+<tr><td>20</td><td>EQ LO</td><td>トラック</td><td>64 = 中央</td><td>未定義</td></tr>
+<tr><td>21</td><td>EQ MID</td><td>トラック</td><td>64 = 中央</td><td>未定義</td></tr>
+<tr><td>22</td><td>EQ HI</td><td>トラック</td><td>64 = 中央</td><td>未定義</td></tr>
+<tr><td>91</td><td>リバーブのセンド</td><td>トラック</td><td>0〜127</td><td>エフェクト 1（リバーブ）</td></tr>
+<tr><td>92</td><td>ディレイのセンド</td><td>トラック</td><td>0〜127</td><td>エフェクト 2（トレモロ）</td></tr>
+<tr><td>94</td><td>ディストーション</td><td>トラック</td><td>0〜127</td><td>エフェクト 4（セレステ）</td></tr>
+<tr><td>76</td><td>INSERT A</td><td>トラック</td><td>0〜127</td><td>サウンドコントローラー 7（ビブラートの速さ）</td></tr>
+<tr><td>77</td><td>INSERT B</td><td>トラック</td><td>0〜127</td><td>サウンドコントローラー 8（ビブラートの深さ）</td></tr>
+<tr><td>78</td><td>INSERT の mix</td><td>トラック</td><td>0〜127</td><td>サウンドコントローラー 9（ビブラートの遅れ）</td></tr>
+<tr><td>79</td><td>シンセの ENV AMT</td><td>シンセのパート</td><td>64 = 中央</td><td>サウンドコントローラー 10</td></tr>
+<tr><td>73</td><td>シンセの AMP の ATTACK</td><td>シンセのパート</td><td>0〜127</td><td>サウンドコントローラー 4（アタック）</td></tr>
+<tr><td>75</td><td>シンセの AMP の DECAY</td><td>シンセのパート</td><td>0〜127</td><td>サウンドコントローラー 6</td></tr>
+<tr><td>70</td><td>シンセの AMP の SUSTAIN</td><td>シンセのパート</td><td>0〜127</td><td>サウンドコントローラー 1</td></tr>
+<tr><td>82</td><td>シンセの AMP の RELEASE</td><td>シンセのパート</td><td>0〜127</td><td>汎用 7</td></tr>
+<tr><td>83</td><td>シンセの LFO の RATE</td><td>シンセのパート</td><td>0〜127</td><td>汎用 8</td></tr>
+<tr><td>85</td><td>シンセの LFO の DEPTH</td><td>シンセのパート</td><td>0〜127</td><td>未定義</td></tr>
+<tr><td>5</td><td>シンセの GLIDE（ほかのシンセの項目は LEARN で割り当て）</td><td>シンセのパート</td><td>0〜127</td><td>ポルタメントタイム</td></tr>
+<tr><td>102</td><td>MASTER の音量</td><td>全体</td><td>0〜127</td><td>未定義</td></tr>
+<tr><td>103</td><td>全体フィルター</td><td>全体</td><td>64 = 中央</td><td>未定義</td></tr>
+<tr><td>104</td><td>リバーブ size</td><td>全体</td><td>0〜127</td><td>未定義</td></tr>
+<tr><td>105</td><td>リバーブ damp</td><td>全体</td><td>0〜127</td><td>未定義</td></tr>
+<tr><td>106</td><td>リバーブ mix</td><td>全体</td><td>0〜127</td><td>未定義</td></tr>
+<tr><td>107</td><td>リバーブ pre-dly</td><td>全体</td><td>0〜127</td><td>未定義</td></tr>
+<tr><td>108</td><td>ディレイ time</td><td>全体</td><td>0〜127</td><td>未定義</td></tr>
+<tr><td>109</td><td>ディレイ fdbk</td><td>全体</td><td>0〜127</td><td>未定義</td></tr>
+<tr><td>110</td><td>ディレイ mix</td><td>全体</td><td>0〜127</td><td>未定義</td></tr>
+<tr><td>111</td><td>ディストーション drive</td><td>全体</td><td>0〜127</td><td>未定義</td></tr>
+<tr><td>112</td><td>ディストーション tone</td><td>全体</td><td>0〜127</td><td>未定義</td></tr>
+<tr><td>113</td><td>ディストーション level</td><td>全体</td><td>0〜127</td><td>未定義</td></tr>
+<tr><td>114</td><td>サイドチェインの深さ</td><td>全体</td><td>0〜127</td><td>未定義</td></tr>
+<tr><td>115</td><td>グルーコンプ</td><td>全体</td><td>0〜127</td><td>未定義</td></tr>
+</table>
+
+<h3>動作環境</h3>
+<table>
+<tr><th>項目</th><th>仕様</th></tr>
+<tr><td>OS</td><td>Android 9 以降</td></tr>
+<tr><td>メモリ</td><td>3GB 以上を推奨（アプリの使用量は再生中に約 200MB）</td></tr>
+<tr><td>画面</td><td>横向き。タブレットは幅 1280dp 以上・高さ 600dp 以上、それ以外はスマートフォン用の画面。表示の密度が高く dp では足りなくても、画面が物理的に大きいタブレット（12 型級など）はタブレット用の画面を画面に合わせて縮めて表示します</td></tr>
+<tr><td>文字の大きさ</td><td>端末の文字サイズの設定は、アプリの画面では 115% まで反映します（それより大きくしても、ボタンや表示が欠けないよう 115% で止めます）。説明書は端末の設定どおりの大きさで表示します</td></tr>
+<tr><td>権限</td><td>位置情報は使いません。インターネットの権限は、Ableton Link を有効にしたときに同じネットワークの機器とテンポを合わせるためだけに使います（外部のサーバーへは何も送りません）。マイクはサンプリング画面でだけ使います。通知は書き出し・録音の間だけ出します。ファイルは選んだフォルダだけを使います</td></tr>
+</table>
+<p style="color:var(--sub);font-size:14px">音の遅れは端末によって違います（確認した端末で約 20〜60ms）。Bluetooth の機器では大きく遅れます。</p>
+
+<h3 id="trademarks">商標について</h3>
+<p>Android・Google Play は Google LLC の商標です。Ableton・Ableton Link は Ableton AG の商標で、Ableton Link は Ableton AG からライセンスを受けて使っています。本書やアプリに出てくるそのほかの会社名・製品名・規格名（Akai・MPC・SoundFont・Decent Sampler・SFZ・General MIDI、確認した端末やオーディオインターフェースの名前など）は、それぞれの権利者の商標または登録商標です。DBR-1 と Sequence Yard はこれらの会社とは関係がなく、承認・後援を受けたものではありません。名前は、読み込める形式や確認した環境を説明するためだけに使っています。808・909 などは音の種類の呼び名で、内蔵の音はすべてこのアプリのために作ったオリジナルです。</p>
+</section>
+
+<nav class="pagenav"><a href="../">← DBR-1 トップ</a> · <a href="quick_ja.html">クイックスタート</a> · <a class="cur" href="ja.html">取扱説明書</a> · <a href="release-notes_ja.html">リリースノート</a> · <a href="midi-clock_ja.html">MIDI クロックの正確さ</a> · <a href="#">↑ このページの先頭へ</a></nav>
+
+</div>
+<a class="totop" href="#" title="ページの先頭へ" aria-label="ページの先頭へ">↑</a>
+</body>
+</html>

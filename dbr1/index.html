@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DBR-1 Sampling Rhythm Machine for Android | サンプリング・リズムマシン</title>
+<meta name="description" content="DBR-1 は Android のスマホ・タブレットで動くサンプリング・リズムマシン（ドラムマシン・ビートメイカー）です。16 トラックのステップシーケンサー、パッド演奏、サンプリング、FX、オートメーション、MIDI。無料・広告なし・課金なし。 / DBR-1 is a sampling rhythm machine (drum machine and beat maker) for Android phones and tablets: 16-track step sequencer, pads, sampling, FX, automation and MIDI. Free, no ads, no in-app purchases.">
+<link rel="canonical" href="https://sequence-yard.github.io/dbr1/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Sequence Yard">
+<meta property="og:title" content="DBR-1 Sampling Rhythm Machine for Android | サンプリング・リズムマシン">
+<meta property="og:description" content="DBR-1 は Android のスマホ・タブレットで動くサンプリング・リズムマシン（ドラムマシン・ビートメイカー）です。16 トラックのステップシーケンサー、パッド演奏、サンプリング、FX、オートメーション、MIDI。無料・広告なし・課金なし。 / DBR-1 is a sampling rhythm machine (drum machine and beat maker) for Android phones and tablets: 16-track step sequencer, pads, sampling, FX, automation and MIDI. Free, no ads, no in-app purchases.">
+<meta property="og:url" content="https://sequence-yard.github.io/dbr1/">
+<meta property="og:image" content="https://sequence-yard.github.io/dbr1/og.png">
+<meta property="og:locale" content="ja_JP">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "DBR-1 Sampling Rhythm Machine", "alternateName": "DBR-1", "operatingSystem": "Android", "applicationCategory": "MultimediaApplication", "description": "DBR-1 is a sampling rhythm machine (drum machine and beat maker) for Android phones and tablets: 16-track step sequencer, pads, sampling, FX, automation and MIDI. Free, no ads, no in-app purchases.", "url": "https://sequence-yard.github.io/dbr1/", "image": "https://sequence-yard.github.io/dbr1/icon.png", "screenshot": "https://sequence-yard.github.io/dbr1/img/tablet_1_sequencer.webp", "inLanguage": ["ja", "en"], "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "installUrl": "https://play.google.com/store/apps/details?id=com.sy.dbr1.app", "downloadUrl": "https://play.google.com/store/apps/details?id=com.sy.dbr1.app", "author": {"@type": "Organization", "name": "Sequence Yard", "url": "https://sequence-yard.github.io/", "sameAs": ["https://www.youtube.com/@sequence_yard"]}}</script>
+<style>
+  :root { --bg:#f6f5f1; --card:#fff; --text:#2c2c2a; --sub:#5f5e5a; --line:#e2e0d8; --accent:#1d9e75; --chip:#e6f4ee; --yt:#d93a39; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#161616; --card:#1f1f1e; --text:#e8e7e2; --sub:#a3a29c; --line:#333; --accent:#5dcaa5; --chip:#1d3029; --yt:#f07a79; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--text);
+         font: 16px/1.7 "Roboto","Noto Sans JP","Hiragino Sans",sans-serif; }
+  main { max-width: 980px; margin: 0 auto; padding: 32px 16px 64px; }
+  a { color: var(--accent); }
+  img { max-width:100%; height:auto; display:block; }
+  .hero { display:flex; gap:18px; align-items:center; }
+  .hero img { width:88px; height:88px; border-radius:20px; flex:none; }
+  h1 { margin:0; font-size:2.1em; letter-spacing:2px; line-height:1.2; }
+  h2 { font-size:1.35em; margin:44px 0 4px; }
+  h2 small { font-size:.62em; color:var(--sub); font-weight:normal; margin-left:.5em; }
+  p { margin:.4em 0; }
+  .sub { color:var(--sub); }
+  .lead { font-size:1.12em; margin:22px 0 6px; }
+  .chips { display:flex; flex-wrap:wrap; gap:8px; margin:16px 0; padding:0; list-style:none; }
+  .chips li { background:var(--chip); color:var(--accent); border-radius:999px; padding:3px 12px; font-size:.88em; font-weight:bold; }
+  .btns { display:flex; flex-wrap:wrap; gap:10px; margin:16px 0 8px; }
+  .btn { display:inline-flex; align-items:center; gap:8px; border-radius:12px; padding:9px 16px; font-weight:bold; text-decoration:none; border:2px solid var(--accent); }
+  .btn.main { background:var(--accent); color:#fff; }
+  .btn.play { background:#1f1f1e; border-color:#1f1f1e; color:#fff; padding:10px 20px; font-size:1.08em; }
+  .btn.play small { display:block; font-weight:normal; font-size:.72em; opacity:.85; }
+  @media (prefers-color-scheme: dark) { .btn.play { background:#fff; border-color:#fff; color:#161616; } }
+  .btn.yt { border-color:var(--yt); color:var(--yt); }
+  .shot { margin:22px 0 0; border-radius:14px; overflow:hidden; border:1px solid var(--line); box-shadow:0 6px 24px rgba(0,0,0,.08); }
+  .grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(min(210px,100%),1fr)); gap:14px; margin-top:14px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:16px 18px; }
+  .card h3 { margin:0 0 4px; font-size:1.05em; }
+  .card p { font-size:.93em; }
+  .card .en { color:var(--sub); font-size:.86em; margin-top:6px; }
+  .gallery { display:grid; grid-template-columns:repeat(auto-fill,minmax(min(280px,100%),1fr)); gap:12px; margin-top:14px; }
+  .gallery figure { margin:0; }
+  .gallery img { border-radius:10px; border:1px solid var(--line); }
+  .gallery figcaption { font-size:.85em; color:var(--sub); margin-top:4px; }
+  ul.links { list-style:none; padding:0; margin:14px 0 0; display:grid; grid-template-columns:repeat(auto-fill,minmax(min(280px,100%),1fr)); gap:10px; }
+  ul.links a { display:block; background:var(--card); border:1px solid var(--line); border-radius:12px; padding:12px 16px; text-decoration:none; color:var(--text); }
+  ul.links a b { color:var(--accent); }
+  ul.links a span { display:block; color:var(--sub); font-size:.86em; }
+  .video { position:relative; aspect-ratio:16/9; margin:14px 0 6px; border-radius:14px; overflow:hidden; border:1px solid var(--line); background:#000; }
+  .video iframe { position:absolute; inset:0; width:100%; height:100%; border:0; }
+  .vgrid { display:grid; grid-template-columns:repeat(auto-fill,minmax(min(340px,100%),1fr)); gap:8px 16px; margin-top:6px; }
+  .vgrid figure { margin:0; }
+  .vgrid figcaption { font-size:.88em; color:var(--sub); }
+  .vgrid figcaption b { color:var(--text); display:block; }
+  footer { margin-top:48px; padding-top:16px; border-top:1px solid var(--line); color:var(--sub); font-size:.88em; }
+</style>
+</head>
+<body>
+<main>
+
+<div class="hero">
+  <img src="icon.png" alt="DBR-1">
+  <div>
+    <h1>DBR-1</h1>
+    <p class="sub">Sampling Rhythm Machine for Android<br>Android スマホ・タブレットのサンプリング・リズムマシン</p>
+  </div>
+</div>
+
+<p class="lead">なぞって打ち込み、パッドを叩き、自分で録った音で演奏。作ったビートは画面ごと動画にして、そのままシェアできます。</p>
+<p class="sub">Swipe in beats, play the pads, sample your own sounds and perform live. Record the screen with its sound and share it in a tap.</p>
+
+<ul class="chips">
+  <li>無料 / Free</li><li>広告なし / No ads</li><li>アプリ内課金なし / No in-app purchases</li><li>アカウント不要 / No account</li><li>データ収集なし / No data collection</li>
+</ul>
+
+<div class="btns">
+  <a class="btn play" href="https://play.google.com/store/apps/details?id=com.sy.dbr1.app" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M5 3.5v17a1 1 0 0 0 1.5.86l14.5-8.5a1 1 0 0 0 0-1.72L6.5 2.64A1 1 0 0 0 5 3.5z"/></svg><span>Google Play で配信中<small>Get it on Google Play</small></span></a>
+</div>
+<div class="btns">
+  <a class="btn main" href="manual/quick_ja.html">クイックスタート</a>
+  <a class="btn" href="manual/quick_en.html">Quick Start</a>
+  <a class="btn yt" href="https://www.youtube.com/@sequence_yard" target="_blank" rel="noopener">▶ YouTube</a>
+</div>
+<p style="text-align:center;margin:6px 0 0;font-size:14px">Quick Start: <a href="manual/quick_es.html">Español</a> · <a href="manual/quick_pt.html">Português</a> · <a href="manual/quick_fr.html">Français</a> · <a href="manual/quick_de.html">Deutsch</a> · <a href="manual/quick_ru.html">Русский</a></p>
+
+<div class="shot"><img src="img/tablet_1_sequencer.webp" width="1600" height="1000" alt="DBR-1 のシーケンサーの画面（タブレット） / DBR-1 sequencer on a tablet"></div>
+
+<h2>できること<small>Features</small></h2>
+<div class="grid">
+  <div class="card">
+    <h3>ステップシーケンサー</h3>
+    <p>16 トラック × 100 パターン、1〜64 ステップ（変拍子も）。なぞって一括入力、ベロシティ・確率・ラチェット、トラックごとの長さ（ポリリズム）と 3 連符、スウィング、ソングモード。</p>
+    <p class="en">16 tracks × 100 patterns of 1–64 steps. Swipe to fill, velocity, probability and ratchets, per-track lengths and triplets, swing, song mode.</p>
+  </div>
+  <div class="card">
+    <h3>シンセトラック</h3>
+    <p>リズムとは別にシンセのパート 4 つ。ANALOG・FM・SAMPLE の 3 つの方式、内蔵の音色 100 種、ピアノロール・ステップ入力・リアルタイム録音、アルペジエーター、GATE などのエフェクト。MIDI キーボードでも弾けます。</p>
+    <p class="en">Four synth parts alongside the drums. Analog, FM and sample engines, 100 presets, piano roll, step input and live recording, an arpeggiator, GATE and other effects. Play them from a MIDI keyboard too.</p>
+  </div>
+  <div class="card">
+    <h3>パッドと演奏</h3>
+    <p>16 パッドでリアルタイム録音（カウントイン・メトロノーム）。ROLL・逆再生、ボタン・フェーダー・ノブを自由に並べる PERF 画面。</p>
+    <p class="en">16 pads with live recording, count-in and metronome. Rolls, reverse, and a PERF screen you lay out yourself.</p>
+  </div>
+  <div class="card">
+    <h3>音とサンプリング</h3>
+    <p>オリジナルの内蔵音 341 音。WAV・MP3 などの読み込み（ステレオのまま）、マイク・オーディオインターフェース・自分の出力から録音、スライス、タイムストレッチ。GENERATE で新しい音も作れます。</p>
+    <p class="en">341 original built-in sounds. Load your own files (stereo stays stereo), sample from a mic, an interface or DBR-1 itself, slice, time-stretch, and make new sounds with GENERATE.</p>
+  </div>
+  <div class="card">
+    <h3>エフェクトとミキサー</h3>
+    <p>音ごとのフィルターと INSERT、リバーブ・ディレイ・ディストーション、マスターのサイドチェイン・コンプ・EQ、DJ 風の全体フィルター。3 バンド EQ のミキサーとマルチアウト。</p>
+    <p class="en">Per-sound filter and insert FX, reverb, delay, distortion, master sidechain, comp and EQ, a DJ-style master filter, a mixer with EQ, and multi-out.</p>
+  </div>
+  <div class="card">
+    <h3>オートメーション</h3>
+    <p>ステップごとのパラメーターロック、指で描く線・直線・波形、REC 中のつまみや MIDI CC の記録。</p>
+    <p class="en">Parameter locks, freehand lines, ramps and waveforms drawn with a finger, and knob / CC recording.</p>
+  </div>
+  <div class="card">
+    <h3>MIDI（USB）</h3>
+    <p>キーボード・パッドで演奏、外部の音源へ送信、MIDI クロックのマスター / スレーブ、CC と LEARN、プログラムチェンジ、MIDI ファイルの書き出し。Ableton Link で同じ Wi-Fi のアプリとテンポを合わせられます。<a href="manual/midi-clock_ja.html">クロックの正確さ</a>も測って公開しています。</p>
+    <p class="en">Play from controllers, drive external gear, clock master or slave, CC with LEARN, program change, MIDI file export. Ableton Link keeps tempo with apps on the same Wi-Fi. <a href="manual/midi-clock_en.html">See how we measured the clock.</a></p>
+  </div>
+  <div class="card">
+    <h3>録画・書き出し・保存</h3>
+    <p>演奏を画面ごと MP4 に録画（許可不要・指の位置も映る）。WAV / M4A / MP4 / トラックごとのステムで書き出し。プロジェクトは音ごとファイルに保存、自動保存も。</p>
+    <p class="en">Record the screen with its sound (no permission needed, touches shown). Export WAV, M4A, MP4 or stems. Projects are saved as files with their samples, plus autosave.</p>
+  </div>
+  <div class="card">
+    <h3>タブレットにもスマホにも</h3>
+    <p>タブレットは全体を 1 画面で、スマホは画面を切り替えて同じ操作感で。デモソング 15 曲とテンプレートですぐ始められます。</p>
+    <p class="en">Everything on one screen on tablets, switchable views on phones. Fifteen demo songs and genre templates to start from.</p>
+  </div>
+</div>
+
+<h2>画面<small>Screens</small></h2>
+<div class="gallery">
+  <figure><img src="img/tablet_8_synth.webp" loading="lazy" width="960" height="600" alt="シンセトラック / Synth tracks"><figcaption>シンセトラック / Synth tracks</figcaption></figure>
+  <figure><img src="img/tablet_2_mixer.webp" loading="lazy" width="960" height="600" alt="ミキサー / Mixer"><figcaption>ミキサー / Mixer</figcaption></figure>
+  <figure><img src="img/tablet_3_automation.webp" loading="lazy" width="960" height="600" alt="オートメーション / Automation"><figcaption>オートメーション / Automation</figcaption></figure>
+  <figure><img src="img/tablet_5_fx.webp" loading="lazy" width="960" height="600" alt="エフェクト / Effects"><figcaption>エフェクト / Effects</figcaption></figure>
+  <figure><img src="img/tablet_4_sampler.webp" loading="lazy" width="960" height="600" alt="サンプリング / Sampler"><figcaption>サンプリング / Sampler</figcaption></figure>
+  <figure><img src="img/tablet_7_generate.webp" loading="lazy" width="960" height="600" alt="音を作る GENERATE / Sound generator"><figcaption>音を作る GENERATE / Sound generator</figcaption></figure>
+  <figure><img src="img/phone_2_pads.webp" loading="lazy" width="960" height="480" alt="スマホのパッド / Pads on a phone"><figcaption>スマホのパッド / Pads on a phone</figcaption></figure>
+</div>
+
+<h2>動画<small>Videos</small></h2>
+<p>使い方の動画（タブレット・スマホ）、ジャンル別の打ち込み、デモソングの演奏を YouTube で公開しています。<br><span class="sub">How-to videos (tablet and phone), beat-making by genre, and demo song performances on YouTube.</span></p>
+<div class="vgrid">
+  <figure>
+    <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/videoseries?list=PLSx_kr9O_YZ0" title="DBR-1 使い方（タブレット） / How to use DBR-1 (tablet)" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+    <figcaption><b>使い方（タブレット） / How to use (tablet)</b>1 本 1〜2 分 × 6 本。はじめに・音を変える・パターンとソング・演奏・サンプリング・保存と書き出し / Six 1–2 minute videos, from your first beat to exporting.</figcaption>
+  </figure>
+  <figure>
+    <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/videoseries?list=PLLqSBPtJowA8" title="DBR-1 使い方（スマホ） / How to use DBR-1 (phone)" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+    <figcaption><b>使い方（スマホ） / How to use (phone)</b>タブレット版と同じ 6 本を、スマホの画面で / The same six topics on the phone layout.</figcaption>
+  </figure>
+  <figure>
+    <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/videoseries?list=PLHKmZyR0xdRw" title="DBR-1 ビギナーズガイド：10 ジャンルの打ち込み / Beginner's guide: beat-making in 10 genres" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+    <figcaption><b>ビギナーズガイド：10 ジャンルの打ち込み / Beginner's guide: 10 genres</b>Hip-Hop から Afrobeats まで、各 2 分で一から打ち込み（基本形はアプリの Templates… にも） / Build each genre from scratch in about two minutes. The basic beats are also in the app's Templates….</figcaption>
+  </figure>
+  <figure>
+    <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/videoseries?list=PLN99t_O-VNWo" title="DBR-1 Demo Songs（デモソングのプレイリスト / demo song playlist）" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+    <figcaption><b>デモソング / Demo songs</b>デモソングの演奏。アプリの LOAD → Demo songs… で同じ曲を開いて、中身を見たり鳴らしたりできます / The demo songs. Open them in the app from LOAD → Demo songs… to see how they are made.</figcaption>
+  </figure>
+</div>
+<div class="btns"><a class="btn yt" href="https://www.youtube.com/@sequence_yard" target="_blank" rel="noopener">▶ youtube.com/@sequence_yard</a></div>
+
+<h2>説明書<small>Manuals</small></h2>
+<ul class="links">
+  <li><a href="manual/quick_ja.html"><b>クイックスタート</b><span>はじめての方へ: 1 曲できるまで</span></a></li>
+  <li><a href="manual/quick_en.html"><b>Quick Start</b><span>From your first sound to a finished song</span></a></li>
+  <li><a href="manual/ja.html"><b>取扱説明書</b><span>すべての機能（日本語）</span></a></li>
+  <li><a href="manual/en.html"><b>User manual</b><span>Every feature (English)</span></a></li>
+  <li><a href="manual/release-notes_ja.html"><b>リリースノート</b><span>バージョンごとの変更</span></a></li>
+  <li><a href="manual/release-notes_en.html"><b>Release notes</b><span>What changed in each version</span></a></li>
+  <li><a href="manual/midi-clock_ja.html"><b>MIDI クロックの正確さ</b><span>しくみ・測った結果・同期のしかた</span></a></li>
+  <li><a href="manual/midi-clock_en.html"><b>MIDI clock timing</b><span>How it works, what we measured, how to sync</span></a></li>
+  <li><a href="templates/"><b>テンプレート / Templates</b><span>PERF の背景・ノブ・ボタン・フェーダーを作る PNG / PNGs for your own PERF backgrounds, knobs, buttons and faders</span></a></li>
+</ul>
+
+<footer>
+  <p>Android 9 以降・横向き専用 / Android 9 or later, landscape only</p>
+  <p>ネットワークの権限は Ableton Link（有効にしたときだけ、同じネットワークの機器とテンポを合わせる）にだけ使い、外部のサーバーへは何も送りません。Ableton Link は Ableton AG の商標です。 / The network permission is used only for Ableton Link (tempo sync with devices on the same network, only while enabled); nothing is sent to any server. Ableton Link is a trademark of Ableton AG.</p>
+  <p><a href="https://sequence-yard.github.io/dbr1-privacy/">プライバシーポリシー / Privacy policy</a> · <a href="https://www.youtube.com/@sequence_yard" target="_blank" rel="noopener">YouTube</a> · <a href="../">Sequence Yard</a></p>
+</footer>
+</main>
+</body>
+</html>

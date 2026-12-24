@@ -1,0 +1,1051 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DBR-1 User Manual | Sampling Rhythm Machine for Android</title>
+<meta name="description" content="User manual for DBR-1, a sampling rhythm machine for Android: step input, pads, sampling, FX, automation, song mode, MIDI and export.">
+<link rel="canonical" href="https://sequence-yard.github.io/dbr1/manual/en.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Sequence Yard">
+<meta property="og:title" content="DBR-1 User Manual | Sampling Rhythm Machine for Android">
+<meta property="og:description" content="User manual for DBR-1, a sampling rhythm machine for Android: step input, pads, sampling, FX, automation, song mode, MIDI and export.">
+<meta property="og:url" content="https://sequence-yard.github.io/dbr1/manual/en.html">
+<meta property="og:image" content="https://sequence-yard.github.io/dbr1/og.png">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" hreflang="ja" href="https://sequence-yard.github.io/dbr1/manual/ja.html">
+<link rel="alternate" hreflang="en" href="https://sequence-yard.github.io/dbr1/manual/en.html">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+
+<p class="sitenav"><a href="../">← DBR-1 home</a></p>
+<header class="cover">
+  <span class="lang"><a href="ja.html">日本語</a></span>
+  <h1>DBR-1</h1>
+  <p>Sampling Rhythm Machine — User Manual</p>
+  <p class="qs-link"><a href="quick_en.html">New to DBR-1? Quick Start →</a></p>
+  <p class="qs-link"><a href="release-notes_en.html">Release notes (what changed in each version) →</a></p>
+  <p class="qs-langs">Quick Start in: <a href="quick_es.html">Español</a> · <a href="quick_pt.html">Português</a> · <a href="quick_fr.html">Français</a> · <a href="quick_de.html">Deutsch</a> · <a href="quick_ru.html">Русский</a></p>
+</header>
+
+<nav class="toc">
+  <strong>Contents</strong>
+  <ol>
+    <li><a href="#overview">The screen</a></li>
+    <li><a href="#beat">Making a beat</a></li>
+    <li><a href="#track">Track options</a></li>
+    <li><a href="#rec">Pads and live recording</a></li>
+    <li><a href="#sound">Shaping sounds (SOUND / FILTER)</a></li>
+    <li><a href="#fx">Effects (FX)</a></li>
+    <li><a href="#perform">Performance (ROLL / REV / filter)</a></li>
+    <li><a href="#pattern">Patterns and songs</a></li>
+    <li><a href="#synth">Synth tracks (SYN)</a></li>
+    <li><a href="#tempo">Tempo</a></li>
+    <li><a href="#save">Saving, loading and sharing</a></li>
+    <li><a href="#midi">MIDI and USB audio</a></li>
+    <li><a href="#trouble">Troubleshooting</a></li>
+    <li><a href="#spec">Specifications</a></li>
+  </ol>
+</nav>
+
+<!-- ============================================================ -->
+<section id="overview">
+<h2>1. The screen</h2>
+
+<h3>Tablet</h3>
+<figure><img src="img/tablet_overview.webp" alt="Tablet screen"></figure>
+<table>
+<tr><th class="n">#</th><th>Name</th><th>What it does</th></tr>
+<tr><td class="n"><span class="num">1</span></td><td>Logo</td><td>Tap for the menu: this <b>Manual</b>, a 1-minute <b>Quick tour</b>, <b>Demo songs…</b>, genre <b>Templates…</b>, <b>Settings…</b> and <b>About</b>. <b>Settings…</b> gathers the language of explanations, warnings and confirmations (<b>LANGUAGE</b>: AUTO = the device language / EN / 日本語 / ES = Español / PT = Português / FR = Français / DE = Deutsch / RU = Русский; button names stay in English. With ES–RU the manual opens at the Quick Start in that language), MIDI settings (MIDI…), audio inputs and outputs (Audio I/O…), whether PLAY after STOP starts over or continues (After STOP), when a pattern change happens while playing (Pattern switch), whether a pattern change stops the sounds still ringing (Cut sounds on switch), whether tapping a track name or entering a step plays the sound (Sound on track tap / Sound on step input), keeping the screen on (<b>Keep screen on</b>: OFF = as the device is set / WHILE PLAYING (default) / ALWAYS, so the screen does not turn off and lock during a live set), playing on when the screen turns off or locks (<b>Play in background</b>: ON by default. While playing, a notification with <b>STOP</b> is shown; recording, sampling and exporting still stop), moving knobs with automation (Animate automation), the longest sound you can load (Max sample length), how many synth notes can sound at once (Max synth voices) and the phone-style screen (Phone layout), each with a short explanation. The first time you open DBR-1, a card lets you choose: listen to a demo song, take the 1-minute tour, start from a template, or start right away. A demo song starts playing as soon as you pick it. The <b>1-minute tour</b> points to PLAY, the steps, the pads and SAVE in turn with a frame and a bubble, and moves on when you actually use each one (NEXT also moves on, SKIP ends it). You can run it again from Quick tour in the menu (the ≡ menu on phones). The name of the open project is shown just below the logo (long names end in “…”; the full name is at the top of the menu, PROJECT: …). Nothing is shown until you save the project</td></tr>
+<tr><td class="n"><span class="num">2</span></td><td>SAVE / LOAD</td><td>Save and load projects, patterns and kits (→ <a href="#save">11</a>). LOAD → Templates… for classic genre beats (→ <a href="#templates">2</a>), Demo songs… for the demo songs (→ <a href="#demosongs">2</a>), Built-in kits… for ready-made kits (→ <a href="#builtinkits">2</a>). <b>New project…</b> at the top of LOAD starts an empty project (all patterns and the song cleared, the built-in kit, 120 BPM; you can save first, and ↶ brings the old one back). SAVE → Project starts with the name of the open project (the file you loaded or saved, or the demo song's title), so OK overwrites it</td></tr>
+<tr><td class="n"><span class="num">3</span></td><td>Pattern number</td><td>◀ ▶ to change (00–99). Tap for the <b>pattern list</b> (10 × 10; numbers with content are tinted, the current one is green; tap to switch. Phones show the same list in the middle of the screen). The list closes when you pick a number; turn on <b>KEEP OPEN</b> at its bottom to keep it open (also after Copy, Paste, Clear and Duplicate at the top) and switch pattern after pattern while playing live (close it with <b>Close</b> or by tapping outside). Long-press for the menu: <b>Duplicate to next empty</b> (copies the current pattern to the next empty number and moves there — handy for variations), copy / paste / clear, and copy / paste FX only. The list has Duplicate to next empty too. <b>Rename…</b> in the menu names a pattern (“Intro”, “Drop”…, up to 12 characters); the name shows in the pattern list. <b>Color…</b> gives the pattern a color (NONE to remove it); it tints the pattern lists and song rows and shows as a line under the pattern number</td></tr>
+<tr><td class="n"><span class="num">4</span></td><td>SEQ / SYN / AUTO / MIX / PERF / SONG</td><td>Chooses what the large area on the left shows (the current one lights up). SYN = synth tracks (→ <a href="#synth">9</a>). SEQ = steps, MIX = mixer (→ <a href="#mixer">Mixer</a>), AUTO = automation (→ <a href="#automation">Automation</a>), PERF = performance screen (→ <a href="#performscreen">7</a>), SONG = song screen (→ <a href="#songscreen">8</a>). On any screen other than SEQ, the device Back button closes that screen</td></tr>
+<tr><td class="n"><span class="num">5</span></td><td>BANK A / B</td><td>Shows tracks A01–A08 or B01–B08. The current bank also shows as the tint behind the tracks (A = green, B = purple) and the stripe on their left. Hitting a pad of the other bank switches the bank too, and the switch and stripe flash briefly</td></tr>
+<tr><td class="n"><span class="num">6</span></td><td>REC</td><td>Arms recording. Pads you hit while playing are recorded (→ <a href="#rec">4</a>)</td></tr>
+<tr><td class="n"><span class="num">7</span></td><td>METRO</td><td>Metronome on / off</td></tr>
+<tr><td class="n"><span class="num">8</span></td><td>PLAY / STOP</td><td>Start and stop. When the PLAY mode is SONG, the button reads <b>▶ SONG</b> (purple) and plays the whole song (to hear only the pattern you are editing, set PLAY to PATTERN in the SONG tab). By default PLAY after STOP starts from the top. Set <b>After STOP</b> in the menu to <b>continue</b> to carry on from where you stopped (while the pattern / song row is unchanged; choosing a pattern while stopped, or playing a song to its end, starts over. When sending MIDI clock, DBR-1 sends the position (Song Position Pointer) and Continue)</td></tr>
+<tr><td class="n"><span class="num">9</span></td><td>CLEAR</td><td>Clears the steps of the bank on screen (asks first; ↶ brings them back)</td></tr>
+<tr><td class="n"><span class="num">10</span></td><td>↶ ↷</td><td>Undo / redo (up to 100 steps)</td></tr>
+<tr><td class="n"><span class="num">11</span></td><td>TAP</td><td>Tap along with the beat to set the tempo</td></tr>
+<tr><td class="n"><span class="num">12</span></td><td>BPM</td><td>Tempo. Tap for a slider, long-press to type a number (→ <a href="#tempo">10</a>)</td></tr>
+<tr><td class="n"><span class="num">13</span></td><td>SWING / ALL S / ALL M</td><td>Swing (tap for a slider, or drag sideways), and solo / mute for the whole bank</td></tr>
+<tr><td class="n"><span class="num">14</span></td><td>Position</td><td>The step that is playing. Lights red during the recording count-in. The step buttons that play also flash, like the pads</td></tr>
+<tr><td class="n"><span class="num">15</span></td><td>Track name, S, M</td><td>Tap to select (it plays the sound), long-press for the menu (→ <a href="#track">3</a>). The <b>⋯</b> under a name marks that a long-press opens a menu (the pattern number has it too). S = solo, M = mute</td></tr>
+<tr><td class="n"><span class="num">16</span></td><td>Steps</td><td>Tap to turn on / off. The bar inside shows the velocity. <b>Hold a step and turn a knob</b> on the SOUND, FILTER or FX tab to set a value for that step only (a lock; the base value stays. Global knobs lock at that step's position). Steps with locks show a small white square at the bottom left</td></tr>
+<tr><td class="n"><span class="num">17</span></td><td>LEN, pages, FOLLOW</td><td>Pattern length (1–64 steps), the page on screen (1–4), and whether the page follows the playhead. <b>A+B</b> shows all 16 tracks of A and B (the stripe on the left shows the bank; touching a B row selects that track)</td></tr>
+<tr><td class="n"><span class="num">18</span></td><td>SWIPE</td><td>The spacing used when you swipe across steps (1/16 = every step, 1/8 = every 2nd, 3/16 = every 3rd, 1/4 = every 4th, 1/2 = every 8th) and GAPS (also clears the steps in between). Each is a single tap (→ <a href="#beat">2</a>)</td></tr>
+<tr><td class="n"><span class="num">19</span></td><td>FLT (master filter) / USER</td><td>Up = high-pass, down = low-pass. Tap the name above it to switch to USER1, USER2 … (adds to / subtracts from assigned parameters); long-press to assign (→ <a href="#macro">7</a>)</td></tr>
+<tr><td class="n"><span class="num">20</span></td><td>ROLL, SLIP, REV</td><td>Performance buttons (→ <a href="#perform">7</a>). <b>ERASE</b>: hold it and hold a pad to erase that track's notes as the playhead passes (while playing it only erases while you hold the pad, so a short tap may erase nothing — it tells you how many it erased when you let go; when stopped, it erases all of that track's notes in this pattern; ↶ undoes it)</td></tr>
+<tr><td class="n"><span class="num">21</span></td><td>Pads</td><td>Hit to play the sound and select that track (a pad of the other bank switches the bank too). While playing, the pad of each track that plays lights up. With a MIDI device connected, the bottom right shows the note number (MIDI… NOTES mapping: the note that plays the pad from a MIDI device and that is sent out). On a pad with MIDI assigned it reads like “MIDI 60”, the note it sends (the root for a chord). When stopped, <b>long-press</b> a pad for a menu: Sounds… / ● Record into this pad… / ✦ Generate… / MIDI… / Rename… / Color… / Swap with…</td></tr>
+<tr><td class="n"><span class="num">22</span></td><td>Tabs</td><td>Switch between SOUND, FILTER, VELOCITY, FX and SONG. The name and colour of the track you are editing show just below the tabs</td></tr>
+</table>
+
+<h3>Phone</h3>
+<figure><img src="img/phone_overview.webp" alt="Phone screen"></figure>
+<table>
+<tr><th class="n">#</th><th>Name</th><th>What it does</th></tr>
+<tr><td class="n"><span class="num">1</span></td><td>≡ menu</td><td>The name of the open project at the top (PROJECT: …). The name also appears at the top of the screen for a few seconds when you open the app and right after you load a project. Save / load, Metronome, Manual, <b>Settings…</b> (LANGUAGE, MIDI…, Audio I/O…, After STOP, Pattern switch, Cut sounds on switch, Sound on track tap / step input, Animate automation, Max sample length, Max synth voices, resetting the tab order — the same screen as on tablets), About. On a tablet set to Phone layout, <b>Tablet layout</b> at the top switches back</td></tr>
+<tr><td class="n"><span class="num">2</span></td><td>Pattern number</td><td>Same as on the tablet</td></tr>
+<tr><td class="n"><span class="num">3</span></td><td>ROLL, ⋯, REV</td><td>ROLL shows the current length below it (“S” when SLIP is on). <span class="key">⋯</span> picks the roll length (1/4–1/32) and SLIP</td></tr>
+<tr><td class="n"><span class="num">4–10</span></td><td>BANK, REC, ▶, CLR, ↶↷, TAP, BPM</td><td>Same as on the tablet</td></tr>
+<tr><td class="n"><span class="num">11</span></td><td>Views</td><td>SEQ (steps) / SYNTH (synth tracks, → <a href="#synth">9</a>) / VEL / PADS / PERF (performance screen, → <a href="#performscreen">7</a>) / SOUND / FILTER / FX / AUTO (automation) / MIX (mixer) / SONG. <b>Long-press a tab (it vibrates) and drag up or down</b> to reorder them to suit your genre or workflow (saved on the device; Reset under Tab order in ≡ → Settings… restores the default). The device Back button returns to SEQ from any other view, and closes the app from SEQ</td></tr>
+<tr><td class="n"><span class="num">12</span></td><td>FLT</td><td>Master filter / USER (available on every view except PERF)</td></tr>
+</table>
+<div class="cols">
+<figure><img src="img/phone_pads.webp" alt="PADS view"><figcaption>PADS: the 16 pads. When stopped, long-press a pad for its sound menu (Sounds… / Record / Generate… and more); hold ERASE below and hold a pad to erase that track’s notes as they play</figcaption></figure>
+<figure><img src="img/phone_sound.webp" alt="SOUND view"><figcaption>SOUND and others: pick a track from the list on the left</figcaption></figure>
+<figure><img src="img/phone_mix.webp" alt="MIX view"><figcaption>MIX: the mixer (the EQ button swaps the faders for the EQ)</figcaption></figure>
+</div>
+<div class="tip">Tablets can use this layout too: <b>Phone layout</b> in Settings… (logo menu) shows one screen at a time with larger buttons and text (the PADS screen gets big pads for playing). It is saved per device; <b>Tablet layout</b> in the ≡ menu switches back.</div>
+<div class="tip">On narrow phones, REV SEQ / REV SND also move into the <span class="key">⋯</span> button next to ROLL, and the pattern ◀ ▶ buttons are hidden — tap the number to pick from the list.</div>
+<h3 id="gestures">Long-press and two-finger actions</h3>
+<p>Some things open only by long-pressing. A small <b>⋯</b> mark in the bottom-right corner means a long-press opens a menu or direct entry. A framed <span class="key">⋯</span> button opens a menu with a tap.</p>
+<table>
+<tr><th>Where</th><th>Gesture</th><th>What it does</th></tr>
+<tr><td>Track name</td><td>Long-press (or <b>⋯</b> next to the name in SOUND)</td><td>Swap, rename, color, copy / cut / paste, repeat steps, clear, triplets, track length (→ <a href="#track">3</a>)</td></tr>
+<tr><td>Pattern number</td><td>Long-press (Copy / Paste / Clear / Color are also in the list you get by tapping)</td><td>Duplicate, rename, color, copy / paste, copy FX only, clear (→ <a href="#pattern">8</a>)</td></tr>
+<tr><td>Page numbers 1–4</td><td>Long-press (also in the LEN menu)</td><td>Copy / cut / paste / clear that page (all A / B tracks). <b>▶ Play from here</b> = play from the start of that page (in SONG mode, from that page of the first row that uses the current pattern). <b>↻ Loop this page</b> = repeat just that page. On the SYN screen, copy / cut / paste / clear work on that page of the selected synth part only</td></tr>
+<tr><td>Step</td><td>Long-press, then slide up/down</td><td>How hard it hits (velocity)</td></tr>
+<tr><td>Step</td><td>Hold it and turn a knob on the right</td><td>A value for that step only (lock)</td></tr>
+<tr><td>Pad (while stopped; PADS tab on phones)</td><td>Long-press</td><td>Sounds, record, generate, MIDI, rename, color, swap</td></tr>
+<tr><td>FLT label</td><td>Long-press</td><td>Assign USER (→ <a href="#macro">7</a>)</td></tr>
+<tr><td>BPM</td><td>Long-press</td><td>Type the number</td></tr>
+<tr id="sliders"><td>Horizontal sliders (SOUND, FX, synth sound pages and more)</td><td>Drag slowly / tap the number on the right</td><td>Grab the knob: slow drags are fine, fast drags follow your finger. Tap the number for <b>−1 / +1</b> buttons (hold to repeat). A small slip as you lift your finger does not change the value</td></tr>
+<tr><td>Faders and knobs in the mixer and the performance screen</td><td>Double-tap</td><td>Reset. Long-press an EQ knob for its frequency</td></tr>
+<tr><td>Piano roll</td><td>Drag a note's right edge / long-press a note / spread two fingers</td><td>Length / velocity, SLIDE, ACCENT / zoom in time</td></tr>
+<tr><td>AUTO drawing area</td><td>Long-press, then swipe / spread two fingers</td><td>Erase / zoom in time</td></tr>
+<tr><td>Sampler waveform</td><td>Two fingers</td><td>Zoom and scroll</td></tr>
+<tr><td>Phone tabs on the left</td><td>Long-press, then slide up/down</td><td>Reorder</td></tr>
+</table>
+<div class="tip">You can start recording (sampling) from <b>● REC</b> at the top right of the waveform in the SOUND tab. At first, a short "Tip" appears once when you do something related.</div>
+</section>
+
+<!-- ============================================================ -->
+<section id="beat">
+<h2>2. Making a beat</h2>
+<ol class="steps">
+  <li>Press <span class="key">PLAY</span>.</li>
+  <li>Tap steps to turn them on or off (they change when you lift your finger).</li>
+  <li>To use another sound, tap its track name or pad to select it.</li>
+</ol>
+<h3 id="templates">Start from a genre template</h3>
+<p>LOAD → “<b>Templates…</b>” puts a classic beat from one of 10 genres (Hip-Hop, Trap, Lo-Fi, House, Techno, Drum &amp; Bass, Funk, Rock, Reggaeton, Afrobeats) into the current pattern number. The BPM and SWING change to suit the genre.</p>
+<ul>
+  <li><b>BASIC</b> = the main groove, <b>VARI</b> (VARIATION) = a variation, <b>FILL</b> = a fill for the end of a section.</li>
+  <li><b>ALL 3</b> puts all three into the current number and the next two. Chain them in SONG (e.g. BASIC ×3 → FILL ×1) for an instant arrangement.</li>
+  <li>Templates use the 8 tracks of BANK A (kick to tom lo). You are asked before anything is overwritten. Undo (↶) brings them back (with TEMPO set to GLOBAL, the BPM is not undone).</li>
+</ul>
+<h3 id="demosongs">Listen to the demo songs</h3>
+<p>LOAD → “<b>Demo songs…</b>” loads fifteen songs made only with DBR-1's own features. Press PLAY to hear them all the way through (PLAY mode is SONG). You can watch how they are built while they play: automation (AUTO), FX scenes, per-pattern tempo, basslines made with pitch locks and more.</p>
+<figure class="small"><img src="img/demo_songs.webp" alt="Demo songs dialog"><figcaption>Demo songs…</figcaption></figure>
+<table>
+<tr><th>Song</th><th>What it is</th></tr>
+<tr><td>Sequence Yard</td><td>Techno (134 BPM). Mechanical sequences of different lengths (12, 10, 9, 7 and 5 steps) drift against the four-on-the-floor, with an acid line and dub chords (per-track length → <a href="#track">3</a>)</td></tr>
+<tr><td>Let's Play Sequence</td><td>Digital funk (108 BPM). Starts from a lone hi-hat and builds up part by part: kick and snare → slap bass → clav and brass → wah chords and a lead. Heavy SWING makes it bounce, with triplet conga, snare and brass (→ <a href="#triplet">3</a>) and a cowbell and zap looping every 6 and 5 steps</td></tr>
+<tr><td>Yard Lights</td><td>Heavy industrial (120 BPM). Like a stopped factory starting up: from a furnace drone and steam, distorted kicks, rumble, metal being crushed and torn, and a grinding bass pile up. A drop that starts with a hammer blow, a half-time stomp section, a machine and a chain looping every 12 and 7 steps (per-track length), and build-ups that tighten into 1/16T</td></tr>
+<tr><td>Haze Yard</td><td>Ambient (100 BPM) → dream pop (112 BPM). Minimal, poppy sequences of different lengths (an arpeggio, stars and blips looping every 12, 7 and 5 steps) scattered across a vast, ocean- or space-like reverb, with a tape-like wobbling delay</td></tr>
+<tr><td>Candy Yard</td><td>Uptempo chiptune (150 BPM). Every sound is made like an old game console's sound chip: only pulse waves, a triangle wave and noise, with 16 volume levels and pitch that moves in 1/60-second steps. Fast arpeggios play the chords, moved with pitch locks. The lead has an echo 3 steps behind, a "pickup" blip loops every 5 steps (per-track length), a tom rolls in 1/16T, and the final chorus jumps up a whole step</td></tr>
+<tr><td>Velvet Sequence</td><td>R&amp;B / neo soul (84 BPM). Opens with vinyl crackle and a muffled electric piano, then a lazy, swung groove (SWING 28), an 808 bass whose pitch glides along a drawn line (AUTO), a tremolo electric piano (a pan line), an "ooh" choir and a smooth lead. The second verse rolls its hi-hats in 1/16T</td></tr>
+<tr><td>Abyss Yard</td><td>Deep trance inspired by the deep sea (126 BPM). It dives in from a low, pressure-like rumble and sonar pings. A low, round kick, dark hi-hats and a rolling bass deep down are joined by a stab looping every 6 steps and water drips every 7, drifting against each other in a hypnotic groove, with bubbles and a distant whale. The breakdown opens up a progression of dark pads, a swell rising toward the surface and a 1/16T clap roll lift it into the full mix, and at the end it sinks away behind the low-pass filter. A sidechain from the kick (FX → SC / GLUE) makes it pump slowly</td></tr>
+<tr><td>Driving Sequence</td><td>Breakbeat / big beat (135 BPM). A fat break built hit by hit (ghost snares with probability, choked hi-hats) under a gritty FM bass riff that opens up along a cutoff line. A supersaw power chord on the left, an organ on the right, brass stabs, orchestra hits, scratches and shouts ride a bright E D A E progression</td></tr>
+<tr><td>Container Yard</td><td>Lo-fi house (120 BPM). Gritty sounds made like an old sampler, with lowered sample rate and bit depth: Dm7 B♭add9 Fadd9 Cadd9 synth chords (with a cutoff line) and a chopped vocal hook over four-on-the-floor, with a shaker on probability, ratcheted clap rolls and a tape stop. A sidechain from the kick (FX → SC / GLUE) makes it pump</td></tr>
+<tr><td>Sequence Orbit</td><td>Math rock in 5/8 (138 BPM). The pattern length is 40 (bars of 10 steps = 3 + 2 eighths, × 4), with a sparkling tapped guitar (Amaj9 E F#m11 Dmaj9) that flies between left and right on a sine-wave pan line (AUTO), circling faster and wider as the song builds, a bouncing bass and ratcheted tom fills. It opens up by switching to a 4/4 pattern of length 64, and in the breakdown a glockenspiel of length 16 orbits over the 5/8, lining up again every 5 bars (pattern and per-track length → <a href="#track">3</a>)</td></tr>
+<tr><td>Midnight Yard</td><td>Future bass (150 BPM, half-time), B♭maj9 Cadd9 Am7 Dm9. The <b>synth parts</b> lead: S1 = a sliding 808, S2 = supersaw chords (stuttering in the drops, with a wobble from a cutoff line in the later drops), S3 = an arpeggiated pluck, S4 = the lead playing the drop hook. The chords pump on every beat from the MASTER SC (beats 2 and 4 use an inaudible velocity-1 kick just to duck, and a line (AUTO) deepens it in the drops). Vocal chops from the female "you" and "are" tuned to chord tones with pitch locks, and trap hi-hat rolls. The build tightens the chord rhythm, with a snare roll and a master-filter line into the drop (synth → <a href="#synth">9</a>)</td></tr>
+<tr><td>Rush Sequence</td><td>Drum &amp; bass (174 BPM), a rush down the night highway. Two-step kick and snare, busier in the second drop. S1 = a reese bass of two detuned saws that churns with a cutoff line (AUTO), S2 = a chorused pad, S3 = a short FM bell riff, S4 = short supersaw lead calls (Fm D♭ A♭ E♭). The words “you / are / human” are chopped and echoed by the delay, and the build uses snare ratchets, the master filter and a long riser (synth → <a href="#synth">9</a>)</td></tr>
+<tr><td>Two Step Yard</td><td>UK garage 2-step (140 BPM, swing 30). Kick on beat 1 and the offbeat of 3, shuffled hats and rims. S1 = a talking bass through VOWEL (with slides), S2 = four-note 7th / 9th chord stabs, S3 = an FM bell arpeggiator in sixteenth triplets, S4 = a pluck sequence bouncing over the chord tones (chorus only) (Dm9 B♭maj7 Gm9 A7). In the break (song row 9), a synthesized voice on the audio track sings a robotic opera aria (synth → <a href="#synth">9</a>, audio track → <a href="#audiotrack">8</a>)</td></tr>
+<tr><td>Bounce Sequence</td><td>Future house (124 BPM), bright and bouncy. S1 = a metallic FM slap bass in sixteenths, S2 = strings chopped by the GATE effect, S3 = a pluck (usually a part length of 12 that drifts against the four-on-the-floor, triplets in the build), S4 = an arpeggiator running over the chords where the melody would be (A♭maj7 B♭ Gm7 Cm). Electronic sequences (pitch locks) and sidechain from the kick (synth → <a href="#synth">9</a>)</td></tr>
+<tr><td>Lagoon Yard</td><td>Chillout (88 BPM, swing 15), drifting by a lagoon at dusk. S1 = a round sub bass, S2 = a soft pad, S3 = tremolo electric-piano chords, S4 = a kalimba sequence (a repeating C major pentatonic figure) (Fmaj9 Em7 Dm9 Cmaj7). Soft kick, rim and brushes, with waves, rain, birds and vinyl crackle (synth → <a href="#synth">9</a>)</td></tr>
+</table>
+<ul>
+  <li>A demo song loads as a project, so it replaces all patterns, the kit and the BPM (you are asked first, and ↶ brings them back). Save your work first if you want to keep it.</li>
+  <li>To use only a song's kit (its 16 sounds) with your own patterns, pick it in Built-in kits… below.</li>
+  <li>The 159 sounds of the songs are also in the SOUND tab's SOUNDS… list (DEMO · song name), ready for your own tracks. The demo songs stop at the end (→ ONCE in the SONG tab).</li>
+</ul>
+<h3 id="builtinkits">Swap in a built-in kit (Built-in kits…)</h3>
+<p>LOAD → “<b>Built-in kits…</b>” replaces the sounds of all 16 tracks at once. <b>Your patterns are kept</b>, so the beat you programmed plays with new sounds (you are asked first, and ↶ brings the old kit back).</p>
+<table>
+<tr><th>Kit</th><th>What's in it</th></tr>
+<tr><td>DBR-1</td><td>The original kit (what “Built-in kit” used to do; the colors go back too)</td></tr>
+<tr><td>808</td><td>Classic drum machine: 808 kick, snare and three toms, clap, claves, maracas, conga, cowbell and 808 bass</td></tr>
+<tr><td>ACOUSTIC</td><td>Real-drum style: kick, snare, rimshot, three toms, brushes, tambourine, shaker, cajon and upright bass</td></tr>
+<tr><td>CHIPTUNE</td><td>Game console style: pulse (12.5, 25, 50%), triangle and arpeggio synths and bass, with 8-bit drums</td></tr>
+<tr><td>LATIN</td><td>Congas, bongos, timbales, cowbell, agogo, claves, guiro, maracas, cabasa and whistle</td></tr>
+<tr><td>SYNTH</td><td>Sequence synths, basses and pads (all in C) with kick, snare and a riser</td></tr>
+<tr><td>COMPUTER</td><td>Talking words (hello, world, i, am, a, human, computer, you, are, who) with a 909 kick and snare and an acid bass</td></tr>
+<tr><td>POP / TRANCE</td><td>The 16 sounds of PRESET → POP / TRANCE</td></tr>
+<tr><td>ENKAI</td><td>Cue sounds for parties and stage shows: 10 sound effects (drum roll, crash end, correct, wrong, rin, gong, slide down / up, whistle, kirakira) and 6 empty pads (B03–B08) for your own sounds or BGM (play mode TOGGLE = hit again to stop). Goes with the ENKAI page of the performance screen (→ <a href="#enkai">7</a>)</td></tr>
+<tr><td>The 12 demo songs</td><td>That song's kit, with the same sound settings (pitch, filter, INSERT, EQ, CHOKE and so on). FX sends belong to the patterns, so they stay as they are</td></tr>
+</table>
+<h3 id="kitimport">Importing your own sample packs (Import kit…)</h3>
+<p>LOAD → <b>Import kit…</b> fills the 16 tracks from a folder of samples or a sample pack you already have.</p>
+<figure><img src="img/kit_import.webp" alt="IMPORT KIT start"><figcaption>Start: pick with FOLDER… or FILE…</figcaption></figure>
+<ul>
+  <li><b>FOLDER…</b>: a folder of WAV, AIFF, MP3, M4A, OGG or FLAC files (subfolders up to 5 levels). <b>FILE…</b>: a ZIP, an MPC expansion (.xpn), a Decent Sampler library (.dslibrary) or a SoundFont (.sf2). You can preview the sounds inside a ZIP with ▶.</li>
+  <li>If there is a program inside, its layout can be used: Akai MPC (.xpm, MPC 500 / 1000 .pgm), SFZ (.sfz), Decent Sampler (.dspreset) and SoundFont. Pick the program, or <b>FILES</b> (the sound files only), with the buttons at the top. Drum kits go to the DBR-1 layout (A01 = kick, A02 = snare …) by their General MIDI note numbers; other instruments get one track per sound. Velocity layers and round robins become up to 4 track <a href="#layers">layers</a>.</li>
+  <li>With FILES, sounds are placed by name (kick → A01, snare → A02, hat → A03, clap → A04, open → A05 …). Folder names (Kicks, Snares …) count too, and the remaining tracks are filled by taking turns between the folders.</li>
+  <li>Tap a track in the list to pick a different sound (▶ to preview, or keep the current sound). <b>UNUSED</b> shows only the sounds not on any track yet; a folder button shows only that folder. <b>NAME</b> sets the track name to import (instead of a long file name).</li>
+  <li><b>IMPORT</b> asks first, then replaces the sound, name and settings of the tracks that got a sound. Other tracks and the patterns stay as they are, and ↶ brings everything back. The sounds are copied into the app, so they keep playing if you delete the original files.</li>
+  <li>Protected (encrypted) libraries can't be read.</li>
+  <li>Import brings in the sounds and their layout, velocity layers and so on. Not every setting of the original software or hardware (envelopes, filters, effects, playback details) carries over, so the result is not a 100% reproduction of the original sound.</li>
+  <li>How you may use imported sounds (in your songs, sharing and so on) is set by the license of each sample pack or library.</li>
+</ul>
+<figure><img src="img/kit_import_assign.webp" alt="IMPORT KIT assignment list"><figcaption>The assignment list: DBR-1 tracks on the left, the sounds going in on the right (with the number of velocity layers). NAME sets the name, ▶ previews</figcaption></figure>
+<h3>Swiping</h3>
+<ul>
+  <li><b>Swipe sideways</b> to set several steps of one track at once, every SWIPE interval (1/16, 1/8, 3/16, 1/4, 1/2). On a triplet track the interval keeps the same time where the cells allow it (1/8 = half a beat, 1/4 = 1 beat, 1/2 = 2 beats) and otherwise uses the nearest triplet length (1/16 → 1/16T, 3/16 → 1/4T). On a 1/16T track, 1/8 lights every third cell. On a 1/8T track half a beat does not fit the cells, so 1/16 and 1/8 both light every cell.</li>
+  <li><b>Swipe up or down</b> to set the same step on several tracks at once.</li>
+  <li>With <b>GAPS</b> on, steps inside the swipe that are off the interval are cleared.</li>
+  <li>If the first step was off, the swipe turns steps on; if it was on, it turns them off. One swipe is one undo.</li>
+</ul>
+<h3>Velocity</h3>
+<p><b>Long-press</b> a step until it vibrates, then drag up or down to set its velocity (0–127). Move slowly for fine steps; faster moves change it more (the mixer's EQ knobs work the same way). The VELOCITY tab edits all 16 steps of the selected track at once. For patterns longer than 16 steps, pick the page with <b>1–4</b> at its top right (on phones, and on tablets while the mixer is open; otherwise use the page buttons under the sequencer).</p>
+<figure class="small"><img src="img/tab_velocity.webp" alt="VELOCITY tab"><figcaption>VELOCITY tab (with PROBABILITY chosen). FIXED / POSITION at the bottom set how hard the pads play (→ <a href="#rec">4</a>)</figcaption></figure>
+<h3 id="probability">Probability and ratchets</h3>
+<p>The three buttons at the top of the VELOCITY tab choose what the bars edit. Each is a per-step value of the selected track, saved with the pattern (↶ undoes it).</p>
+<table>
+<tr><th>Button</th><th>What it does</th></tr>
+<tr><td>VELOCITY</td><td>How hard the step plays (0–127)</td></tr>
+<tr><td>PROBABILITY</td><td>The chance that the step plays (0–100%, in 5% steps). The phrase changes a little every time, so a pattern stays fresh. Steps below 100% get a triangle in the top-right corner</td></tr>
+<tr><td>RATCHET</td><td>Splits one step into 1–4 hits (fast hi-hat runs and rolls). Steps with 2 or more get dots along the top. On swung steps and triplet tracks, the hits divide that step's own length</td></tr>
+</table>
+<div class="tip">Probability is rolled again on every pass. Exports (PATTERN / SONG) follow the probabilities too, and stems play on exactly the same steps as the mix. MIDI files ignore probability and write every note; ratchets are written as separate notes.</div>
+<h3>Length and pages</h3>
+<p>Tap <span class="key">LEN</span> to open a menu and set the pattern length from 1 to 64 steps (1 step = a 16th note): − / + change it by one, and buttons pick common lengths (picking one closes the menu). A longer pattern is filled by repeating what is already there.</p>
+<div class="tip">For time signatures other than 4/4 (including odd meters), change the length to match: 3/4 = 12, 7/8 = 14, 5/4 = 20, 7/4 = 28 steps. Steps past the length on the last page are dimmed and cannot be entered. The metronome restarts its count at the top of the pattern, so the downbeat always lands on the first step.</div>
+<p>Buttons 1–4 choose the page on screen (a dot marks the page that is playing). Long-press a page to copy / paste / clear it (all A/B tracks). <b>▶ Play from here</b> starts playback from the start of that page, to hear the middle of a pattern (no count-in; when following external MIDI clock or Ableton Link it starts from the top; with REV SEQ it plays the page backwards from its last step). <b>↻ Loop this page</b> repeats just that page (16 steps, from 2.0.7), so you can build a part on top of the others. If stopped, it starts playing from that page, and the page number shows ↻. Choose it again (<b>■ Stop loop</b>) or move to another pattern to stop looping. PATTERN mode only (not while following MIDI clock).</p>
+<p>With <span class="key">FOLLOW</span> on, the page on screen follows the playhead during playback (for live play). With it off, the page you chose stays put (for programming).</p>
+<h3>Swing</h3>
+<p>Tap <span class="key">SWING</span> for a slider (with −1 / +1), or drag it sideways (0–100). The off-beat 16th notes are delayed for a shuffled feel. Swing is saved per pattern.</p>
+</section>
+
+<!-- ============================================================ -->
+<section id="track">
+<h2>3. Track options</h2>
+<div class="cols">
+<figure class="small"><img src="img/track_menu.webp" alt="Track menu"><figcaption>Long-press a track name</figcaption></figure>
+<div>
+<table>
+<tr><th>Item</th><th>What it does</th></tr>
+<tr><td>Swap with…</td><td>Pick any of the 16 tracks to swap everything: sound, name, color, settings and the steps of all patterns</td></tr>
+<tr><td>Rename…</td><td>Rename the track (pad), up to 16 characters. <b>SOUND NAME</b> puts back the name of the sound in the track (leaving the name empty does the same). A name you typed stays when you load another sound</td></tr>
+<tr><td>Color…</td><td>Pick the track (pad) color from 20 colors, or make your own with Other…. The pad, steps, name and SOUND tab change color</td></tr>
+<tr><td>Copy / Cut / Paste / Clear</td><td>This track's steps in this pattern. <b>Cut</b> = copy, then clear (to move the steps to another track with Paste; ↶ undoes it)</td></tr>
+<tr><td>Repeat steps…</td><td>Copies part of the steps and repeats it several times in a row. Set <b>FROM</b> (first step of the source) and <b>LENGTH</b> (how many steps), <b>TO</b> (first step to copy to) and <b>TIMES</b> (how many times; <b>FILL</b> = to the end), then Apply. What is already there is replaced. <b>COPY</b> picks what goes along: <b>STEPS</b> (on/off, velocity, probability, ratchet) / <b>LOCKS</b> (parameter locks) / <b>AUTOMATION</b> (drawn lines). Turn STEPS off to copy only the lines onto the same phrase. <b>THIS TRACK</b> = this track only, <b>ALL TRACKS</b> = all 16 tracks plus the FX / master automation (counted in 16ths; triplet tracks only when the range fits their steps). Handy for short repeats after making LEN longer. Undo with ↶</td></tr>
+<tr><td>Steps</td><td>How long one step is: <b>1/16</b> (normal) / <b>1/16T</b> (16th-note triplets, 24 cells per page) / <b>1/8T</b> (8th-note triplets, 12 cells per page). See below</td></tr>
+<tr><td>Length</td><td>A length for this track only (1 up to the pattern length, AUTO = follow the pattern). Mixing lengths makes polyrhythms. Shortening the pattern also shortens longer tracks (only when Steps is 1/16)</td></tr>
+</table>
+</div>
+</div>
+<ul>
+  <li><b>S (solo)</b> plays only what is soloed. Solo works across all 16 drum tracks, the synth parts S1–S4 and the audio track: solo anything and everything not soloed goes quiet. <b>M (mute)</b> silences a track.</li>
+  <li><b>ALL S / ALL M</b> switch the whole bank on screen (if any is on, all go off; otherwise all go on). On a tablet with <b>A+B</b> (16 rows) they switch all 16 tracks.</li>
+  <li>Tapping a track name plays that track's sound. Entering a step while stopped plays it too, at the step's velocity (while playing, the sequencer plays it in time). To keep them silent — for example to select tracks while performing — turn off <b>Sound on track tap</b> and <b>Sound on step input</b> in Settings… (logo menu; ≡ → Settings… on phones).</li>
+  <li>The color belongs to the kit, like the name. It is saved in project and kit files and can be undone with ↶. Swap with… moves the color along, and LOAD → "Built-in kits…" → DBR-1 restores the original colors.</li>
+</ul>
+<h3 id="triplet">Triplets (Steps)</h3>
+<p>Use <b>Steps</b> in the track-name long-press menu to turn a single track into triplets. A triplet track shows 12 cells (1/8T) or 24 cells (1/16T) across one page (one bar), with 3 or 6 cells per beat, so you can line it up by eye with the 16th notes on the other tracks. 1/8T or 1/16T appears under the track name.</p>
+<ul>
+<li>When you switch, existing notes move to the nearest cell in time (locks are cleared; Undo brings them back). Drawn automation is kept, as it is stored in time.</li>
+<li>SWING only delays the off-beat 16ths; triplet timing does not change.</li>
+<li>REC records to the nearest triplet cell. The VELOCITY tab and automation locks also use the triplet cells.</li>
+<li>Works with odd time signatures (e.g. 14 steps of 7/8 in 1/8T is 10.5 cells long, so the 11th cell is cut in half as the pattern loops). Triplet tracks cannot use Length (their own loop length).</li>
+</ul>
+<div class="cols">
+<figure class="small"><img src="img/track_color.webp" alt="Track color"><figcaption>The color picker from Color…; tap a color to apply it</figcaption></figure>
+<figure class="small"><img src="img/track_color_custom.webp" alt="Other…"><figcaption>Other… makes your own color: move hue, saturation and brightness, check the preview on the left, then tap OK</figcaption></figure>
+</div>
+<p>A color you made yourself appears next to Other… in the palette.</p>
+</section>
+
+<!-- ============================================================ -->
+<section id="rec">
+<h2>4. Pads and live recording</h2>
+<p>Hitting a pad plays its sound and selects that track (switching the bank if needed).</p>
+<h3>Recording</h3>
+<ol class="steps">
+  <li>Press <span class="key">REC</span> so it lights up.</li>
+  <li>Press <span class="key">PLAY</span>. After a one-bar count-in (the position dots light red) recording starts. With the metronome on, you also hear clicks.</li>
+  <li>Hit pads. Each hit is placed on the nearest step (the small delay you hear is corrected automatically).</li>
+</ol>
+<figure><img src="img/count_in.webp" alt="Count-in"><figcaption>Count-in: when the red dots reach the end of the bar, recording begins</figcaption></figure>
+<ul>
+  <li>A hit in the last half step of the count-in goes on step 1.</li>
+  <li>A hit at the very end of a bar, aimed at the next downbeat, goes on the first step of the pattern that plays next (a queued pattern or the next song row).</li>
+  <li>Nothing is recorded while stopped, even with REC lit.</li>
+</ul>
+<h3>Pad velocity</h3>
+<p>Touch screens cannot sense how hard you press, so choose at the bottom of the VELOCITY tab: <b>FIXED</b> = always the same velocity (set with the slider), <b>POSITION</b> = louder toward the top of a pad, softer toward the bottom.</p>
+</section>
+
+<!-- ============================================================ -->
+<section id="sound">
+<h2>5. Shaping sounds (SOUND / FILTER)</h2>
+<figure class="small"><img src="img/tab_sound.webp" alt="SOUND tab"><figcaption>SOUND tab. SOUNDS… replaces the sound; the button at the bottom right sets how it plays</figcaption></figure>
+<table>
+<tr><th>Item</th><th>What it does</th></tr>
+<tr><td>SOUNDS…</td><td>Opens the <b>sound browser (SOUNDS)</b> to replace the selected track's sound (→ <a href="#soundbrowser">Sound browser</a> below)</td></tr>
+<tr id="padmidi"><td>MIDI</td><td><b>Assigns MIDI to the pad</b> (makes it a pad that plays an external instrument). When ON, wherever this track plays (steps, pad taps, ROLL, ratchets) it sends the chosen notes to the MIDI… OUT device. <b>CHANNEL</b> = SINGLE (one) / MULTI (tap to add or remove; sends to several channels at once). <b>NOTE</b> = the pitch (−OCT / −1 / +1 / +OCT) and NOTE (single note), OCT, 5, MAJ, m, sus2, sus4, dim, aug, 7, M7, m7, add9 or m9 (chords). <b>LENGTH</b> = how long each note lasts (1/32, 1/16, 1/8, 1/4, 1/2, 1 = whole note, at the current tempo). <b>SAMPLE</b> = MIDI only (the default; this track's sample is silent) / MIDI + sample. Velocity is the step's or pad's. Try it with ▶ TEST. While assigned, the MIDI button turns blue and the waveform shows what is sent. The setting is part of the track's sound, saved in project, kit and sound files, and undoable with ↶. MIDI export (SMF) writes the same notes, channels and lengths. MIDI…'s NOTES / OUT CH mapping is used only for tracks without an assignment.<br><b>KNOBS &amp; AUTOMATION</b>: this pad's <b>pitch</b> (and its locks and lines) transposes the notes sent, so the instrument's pitch changes. With <b>SOUND knobs → CC</b> (on by default), volume, pan, filter, EQ, sends and INSERT go out as CC (numbers from MIDI… CC MAP) on this pad's channels — when you move a knob and when locks or lines change the value while playing; only on change, and nothing is sent right after assigning. AUTO also lists <b>MIDI</b>: <b>BEND</b> (pitch bend), <b>CC A</b> and <b>CC B</b> (numbers set here; default 1 = modulation, 11 = expression) to draw lines and locks for the instrument. MIDI…'s CC SEND (knobs → OUT CH) is not used for this pad</td></tr>
+<tr><td>LAYER</td><td>Up to 4 sounds on one track, switched by velocity, played in turn or stacked (→ <a href="#layers">"Layers" below</a>). The button shows the number of layers</td></tr>
+<tr><td>start / end</td><td>Which part of the sample plays</td></tr>
+<tr><td>volume / pan</td><td>Level and left-right position</td></tr>
+<tr><td>pitch</td><td>−12 to +12 semitones (the length changes too)</td></tr>
+<tr><td>decay</td><td>How the sound fades (127 = play to the end)</td></tr>
+<tr><td>ONE SHOT / GATE / BAR / TOGGLE</td><td>Play mode (tap to change). ONE SHOT = play to the end, GATE = stop after one step, BAR = stop at the end of the pattern (handy for long loops and vocals that should stop with the bar), TOGGLE = a pad or MIDI note starts it and hitting again while it plays stops it (for BGM and long cue sounds; from the sequence it plays like ONE SHOT)</td></tr>
+<tr><td>CHOKE</td><td>Choke group (tap: OFF → 1 → 2 → 3 → 4). When any track in a group plays, the other tracks in that group stop within about 5 ms. Put the closed and open hi-hat in the same group and the closed hat cuts the open hat's ring, like a real hi-hat. Saved with the kit</td></tr>
+</table>
+<div class="note">Pressing STOP during playback silences everything that is playing. Playing the same track again also stops its previous sound.</div>
+<h3 id="layers">Layers (LAYER)</h3>
+<p>Open it with <b>LAYER</b> on the SOUND tab. A track can hold up to <b>4 sounds</b>, and each hit chooses which ones play: change the sound with velocity, vary it a little on every hit, or stack sounds for a thicker hit. Layer 1 is the track's own sound.</p>
+<figure><img src="img/layers.webp" alt="LAYERS screen"><figcaption>LAYERS: the mode at the top (VELOCITY / CYCLE / RANDOM / STACK); each layer has a velocity range, level, pitch, fine and pan. ▶ 30 / 80 / 127 at the bottom play the track at those velocities</figcaption></figure>
+<table>
+<tr><th>Mode</th><th>What plays</th></tr>
+<tr><td>VELOCITY</td><td>The first layer whose range (vel lo – vel hi) holds the hit's velocity. EVEN splits the ranges evenly</td></tr>
+<tr><td>CYCLE</td><td>The layers in turn, one per hit (round robin)</td></tr>
+<tr><td>RANDOM</td><td>A random layer each hit (never the same one twice in a row)</td></tr>
+<tr><td>STACK</td><td>Every layer whose range holds the velocity, all at once. Narrow a range to add that layer only on hard (or soft) hits. FULL sets every range to 1–127. Stacked layers get louder, so lower each level</td></tr>
+</table>
+<ul>
+  <li>Each layer: <b>LOAD…</b> (pick a sound in the sound browser), <b>✕</b> (remove), <b>level</b> (0–200%), <b>pitch</b> (±24 semitones), <b>fine</b> (±100 cents) and <b>pan</b>; vel lo / vel hi in VELOCITY and STACK. <b>+ LAYER</b> adds one.</li>
+  <li><b>▶ 30 / 80 / 127</b> plays the track at that velocity, exactly as it sounds (layer choice, stacking, filter and FX). Hold a button to change its velocity (1–127, with a slider and −1 / +1), for example to reach each range after EVEN with 4 layers.</li>
+  <li>Pads hit at a fixed 100 unless VELOCITY → POSITION; steps and MIDI use their own velocity.</li>
+  <li>Layers are saved with the kit, the project and sound files (Save this sound…), and ↶ undoes changes.</li>
+</ul>
+<h3 id="soundbrowser">Sound browser (SOUNDS…)</h3>
+<p>Opens the <b>sound browser (SOUNDS)</b>, where you find a sound for the selected track (shown at the top left as "→ A01 …").</p>
+<p><b>Top tabs</b>: <b>USER</b> (your own sounds: the audio files in DBR-1/Samples and the sounds in DBR-1/Sounds) / <b>PRESET</b> (the 192 built-in sounds: BANK A / BANK B / EXTRA; by type KICK 10, SNARE 10, TOM 6 (808 and acoustic hi / mid / lo), PERC 27 (maracas, tambourine, cajon, guiro and other GM percussion), BASS 10 (all in C2), SYNTH 12 (chiptune and sequence sounds in C4), PAD 8 (supersaw, metallic, sweep), VOX 32 (a count from five to zero and the words hello, world, i, am, a, human, computer, you, are, who, each in a male (m) and a female (f) voice), FX 15 (GM-style effects and more); POP / TRANCE; ENKAI (10 party sound effects)) / <b>DEMO</b> (the demo songs' sounds, by song).</p>
+<p><b>USER tabs</b>: after ALL and UNSORTED (sounds in no tab) you can make your own tabs and sort sounds into them (<b>+ TAB</b> to add; long-press a tab to rename, move or delete it — deleting a tab keeps its sounds). Choose a sound's tab with <b>TAB ▾</b> on its row.</p>
+<p><b>Each row</b>: ▶ preview (plays the raw sound without loading it; tap again or ■ to stop) / name (<b>tap to load it into the track</b>; the browser stays open so you can compare) / <b>category</b> (KICK, SNARE, HAT, …; tap to choose, or New category… for your own name; a sound without one shows a faint guess from its name) / <b>KEY</b> (the pitch, e.g. E2 or C#5; chords such as Dm9; UNKNOWN for drums, ambience and noise without a clear pitch. Built-in sounds show the note they were made at; your own sounds show, faintly, the key DBR-1 detected by listening to them — they are checked one by one the first time, "…" while in progress. Tap it to open the key picker: a tuner (detected note, offset in cents, frequency) with <b>Use …</b> for the suggested key, OCTAVE and 12 note buttons, UNKNOWN, Chord / other… to type a chord, and Auto to clear your key and go back to the detected one. Keys you set are shown in a strong colour) / format (WAV, MP3, AIFF, …; DBRSND = sample plus settings) / <b>rating ★1–5</b> (tap the same star again for 0) / for USER, ⋯ to share, rename (Rename…: changes the file name and keeps its rating, category and tab; sounds already in tracks keep playing) or delete.</p>
+<p><b>Filters</b>: Search (name, category or group; a key only on an exact match such as C#5) / CATEGORY / FORMAT / ★ (n stars or more) / SORT (list order, name, rating, category, key from low to high, newest).</p>
+<p>Bottom row (⋯ on phones): <b>From file…</b> (a file on the device or in the cloud) / <b>● Record…</b> (from a microphone, an audio interface or DBR-1 itself; slicing and time stretch are here too → <a href="#sampling">below</a>) / <b>✦ Generate…</b> in the bottom row (on tablets it sits with From file… and ● Record… under “NEW SOUND”; ✦ GEN at the top right on phones) (build a sound from waveforms → <a href="#generate">below</a>) / <b>Save this sound…</b> (saves the selected track's sound — sample plus settings such as filter, INSERT and EQ — in DBR-1/Sounds; if a USER tab is open, it goes into that tab) / <b>Change folder</b> (in USER; pick the save folder again). Loading a .dbrsnd asks first. Undoable.</p>
+<p>Pitched built-in sounds show their note (e.g. D5; A4 = 440 Hz, middle C = C4) and chord sounds their chord name (e.g. Dm9); a ~ (cowbell, conga) marks a percussive sound's nearest note.</p>
+<p><small>Preview plays the raw sound (the track's pitch, filter and FX are not applied). Categories, ratings and tabs are also copied to DBR-1/sound_library.json in your save folder, so they come back after reinstalling</small></p>
+<h3>Supported audio files</h3>
+<table>
+<tr><th>Item</th><th>Spec</th></tr>
+<tr><td>Formats</td><td>WAV, AIFF, MP3, M4A (AAC), OGG, FLAC</td></tr>
+<tr><td>Sample rate</td><td>8–192 kHz</td></tr>
+<tr><td>Length</td><td>Up to 60 seconds each (only the first 60 seconds of a longer file are used). <b>Max sample length</b> in Settings… raises this to 3 or 5 minutes (for BGM; longer sounds use more memory; applies to sounds loaded afterwards; recording stays at 60 seconds)</td></tr>
+<tr><td>Stereo</td><td>Played in stereo (files whose left and right are identical are treated as mono; 3 or more channels are mixed to mono). For a stereo sound, pan works as a balance control (it turns down the opposite side)</td></tr>
+</table>
+<div class="tip">When you replace a sound, the track name follows the new sound if you had not renamed it.<br>“Built-in kits…” in the LOAD menu swaps all 16 tracks for a built-in kit or a demo song's kit (patterns are kept → <a href="#builtinkits">2</a>).</div>
+<h3 id="generate">Making your own sounds (GENERATE)</h3>
+<p>Tap <span class="key">✦ Generate…</span> in the bottom row of the SOUND tab's SOUNDS… screen (<span class="key">✦ GEN</span> at the top right on phones) to build a sound from waveforms. The result goes to the sampling screen, and from there into the selected track. Use it when the presets don't have what you need, or to quickly make basses, chords, pads and drums.</p>
+<figure><img src="img/generate.webp" alt="GENERATE screen"><figcaption>GENERATE (picture from an earlier version)</figcaption></figure>
+<p>The screen doesn't scroll: tabs on the left switch pages (tablet = <b>WAVE A · B</b> / <b>KEY · AMP · FILTER</b>; phone = WAVE A / WAVE B / KEY / AMP / FILTER, so your left hand picks the tab and your right hand works the controls). The top row shows the finished sound's waveform, name and length, plus 🎲 RANDOM, ▶ PLAY, <b>HOLD</b> and USE → EDIT…. With <b>HOLD</b> on, the sound keeps repeating; move the filter or anything else and it switches to the new sound at the same position, so you can tweak while listening (tap again or PLAY to stop).<br><b>RESET</b> on WAVE A / B, AMP and FILTER returns that panel to its defaults. KEY is a keyboard (the chord tones light up too) with + / − for the octave on the right, and the chord is written on a grand staff (below on tablets, on the right on phones; root position only, no inversions; notes are spelled by interval, e.g. Cm7 = C, E♭, G, B♭).</p>
+<ol class="steps">
+  <li>Pick the main wave in <b>WAVE A</b>: <b>BASIC</b> (SINE / TRI / SAW / SQUARE / PULSE), <b>SYNTH</b> (SUPERSAW / FM / ORGAN / PLUCK / SYNC), <b>INST</b> (acoustic-style sounds: PIANO / E.PIANO / GUITAR / BASS / STRINGS / MARIMBA / VIBES / BRASS / FLUTE / CHIME), <b>DRUM</b> (KICK / SNARE / CLAP / HAT / TOM / RIM / BELL / ZAP), <b>NOISE</b> (WHITE / PINK / BROWN) or <b>SAMPLE</b> (any of the kit's 16 sounds, or a sound in the Samples folder, including your recordings)</li>
+  <li>Turn on <b>WAVE B</b> to <b>modulate</b> wave A with a second wave, or to <b>layer</b> it (choose at the top right). <b>FM</b> (default) = B wobbles the phase of A (metallic, bell-like, growling tones; B's TUNE changes the character) / <b>RING</b> = A times B (ring modulation) / <b>AM</b> = B moves the volume of A / <b>LAYER</b> = play both (e.g. a SINE an octave below a SAW, or noise on a kick). With FM, RING and AM you don't hear B itself, and its LEVEL becomes the depth (<b>DEPTH</b>). Works with any pair of waves (drums and samples can be modulated too)</li>
+  <li>Set <b>TUNE</b> (±24 semitones), <b>SHAPE</b> (its meaning depends on the wave: FOLD = wavefolding, WIDTH = pulse width, DETUNE = supersaw spread, INDEX = FM depth, DRAWBAR = organ harmonics, DAMP = string damping, SYNC = sync amount, TONE = brightness, BARK = e-piano bite, ENSEMBLE = string spread, HARD = mallet hardness, TREMOLO = vibes tremolo, BRIGHT = brass brightness, BREATH = flute breath, DECAY = drum length, START = sample start) and <b>LEVEL</b> for each (NOISE has no TUNE)</li>
+  <li>Shape it with <b>AMP</b> (ATTACK / LENGTH = how long the note is held / DECAY / SUSTAIN / RELEASE), <b>FILTER</b> (OFF / LP / HP / BP, CUTOFF, RESO, ENV = how far the envelope moves the cutoff, ENV DEC) and <b>DRIVE</b> (distortion)</li>
+  <li>In <b>KEY / CHORD</b>, pick the note (C–B, OCTAVE 1–6) and a single note (NOTE) or chord (OCT / 5 / MAJ / m / sus2 / sus4 / dim / aug / 7 / M7 / m7 / add9 / m9): the sound plays right away. ▶ PLAY plays it again</li>
+  <li>When you like it, tap <span class="key">USE → EDIT…</span>. On the sampling screen check the range, name and KEY (the note or chord name is filled in), then <b>Use on …</b> puts it on the track (also saved as a WAV in Samples)</li>
+</ol>
+<div class="tip">Drums and noise have no key (KEY / CHORD isn't used; set a drum's pitch with TUNE). When a pitched wave and a drum are layered, the key and chord apply to the pitched wave only.<br><b>🎲 RANDOM</b> picks random waves and settings and plays the result (the key and chord stay). A fun way to start from something unexpected.<br>The same settings always give the same sound. Settings are kept until you quit the app, so you can close the screen and carry on later. Samples are tuned to the key from their detected pitch (C4 if it can't be found).</div>
+
+<h3 id="sampling">Recording your own sounds (sampling)</h3>
+<figure><img src="img/sampler.webp" alt="SAMPLING"><figcaption>Record, choose the part, tidy it up, then Use on the track</figcaption></figure>
+<p>SOUNDS… → “● Record…” in the SOUND tab records from a microphone or an audio interface and puts the sound on the selected track. The first time, Android asks for permission to use the microphone (it is used only on this screen, and recordings never leave your device). Recording DBR-1 itself (<a href="#resample">resampling</a>), cutting a rhythm onto separate pads (<a href="#slice">slicing</a>) and changing the length (STRETCH) are also done on this screen.</p>
+<figure><img src="img/sampler_input.webp" alt="IN / CH"><figcaption>Choosing the input: IN picks the device, CH the channels to record (on a Scarlett 6i6: 1+2 / 3+4 / 5+6 / 1–6)</figcaption></figure>
+<ol>
+  <li><b>Choose the input</b>: IN selects the built-in mic or a USB device (audio interface etc.). CH picks the channels to record: L+R (stereo) / L / R (mono) on stereo devices; on devices with 3 or more channels, 1+2 / 3+4 / … (a stereo pair) or 1 / 2 / … (a single channel). Check the level on the meter (red at the right end means the sound is clipping or about to). When the surroundings are loud or the sound is too hot, lower the recording level with <b>LEVEL</b> to the right of the meter (−30 to +12 dB, default 0 dB; quiet sounds can be raised). It applies to the meter, the AUTO trigger and the recording, can be changed while recording, and is kept on the device.<br><small>Android does not let apps change the microphone's own sensitivity, so LEVEL scales the sound after it arrives. A sound loud enough to distort in the microphone itself stays distorted when you lower LEVEL (move away from the mic instead).</small></li>
+  <li><b>Record</b>: ● REC starts and ■ STOP ends the recording (up to 60 seconds). With <b>AUTO</b> (-40 / -30 / -20 dB), ● ARM waits and starts recording when the sound goes over the line on the meter (the 0.1 s before it is kept; the first 0.4 s after ARM is ignored so the tap itself does not start it. If noise alone is over the line, raise the AUTO line (-40 → -30 → -20 dB)). ▶ PATTERN plays the pattern while you record.</li>
+  <li><b>Edit</b>: drag the yellow handles on the waveform to choose the part to use (drag elsewhere to make a new selection; tap to move the nearer handle there).</li>
+</ol>
+<table>
+<tr><th>Button</th><th>What it does</th></tr>
+<tr><td>▶ PLAY</td><td>Plays the selection</td></tr>
+<tr><td>ZOOM</td><td>Zooms in on the selection for fine adjustment (on the start when everything is selected). Pinch the waveform with two fingers to zoom, drag with two fingers to scroll. A seconds ruler along the bottom gets finer as you zoom in (down to 1 ms). While zoomed, a scroll bar under the waveform shows the whole recording and a frame for the part you are viewing: drag the frame to move, or tap elsewhere on the bar to jump there</td></tr>
+<tr><td>TRIM</td><td>Cuts the silence at the start and end</td></tr>
+<tr><td>DENOISE</td><td>Reduces steady background noise (air conditioning, fans, hiss). It learns the noise from the quietest parts of the recording, so leave a little silence before or after the sound. It works gently to keep the decay of the sound; press again for more (the sound thins out too; UNDO goes back)</td></tr>
+<tr><td>CROP</td><td>Keeps only the selection</td></tr>
+<tr><td>NORMALIZE</td><td>Raises the level of the selection so its loudest point is near full scale (if it already is, you see “Already at full level”)</td></tr>
+<tr><td>FADE IN / FADE OUT</td><td>Fades the selection in / out</td></tr>
+<tr><td>REVERSE</td><td>Reverses the selection</td></tr>
+<tr><td>MONO</td><td>Shown only for stereo recordings. Makes the sound mono: <b>L+R</b> (mix both sides) / <b>L</b> (left only) / <b>R</b> (right only). Handy for sounds that don't need width, such as single drum hits. UNDO brings the stereo back. The bottom row changes from STEREO to MONO</td></tr>
+<tr><td>STRETCH</td><td>Changes the length of the selection without changing its pitch (time stretch). <b>FIT TO BARS</b> (1/2 / 1 / 2 / 4 / 8 bars) makes it exactly that many bars at the current tempo; <b>FROM TEMPO</b> converts from the tempo it was recorded at (a guess is filled in) to the current tempo. 50–200%. Large changes make the sound waver. It may take a moment (WAIT…). UNDO goes back</td></tr>
+<tr><td>↶ UNDO</td><td>Undoes the last edit</td></tr>
+<tr><td>RATE / BIT</td><td>(bottom row) Lowers the sample rate (samples per second: as recorded / 32k / 26k / 22k / 12k / 8k) and bit depth (16 / 12 / 8) when the sound goes onto the track, for a gritty vintage-sampler sound. PLAY lets you hear it first; the recording itself is not changed</td></tr>
+<tr><td>● NEW TAKE</td><td>Records again (discards the current take)</td></tr>
+</table>
+<figure class="small"><img src="img/sampler_stretch.webp" alt="TIME STRETCH"><figcaption>STRETCH: set the length by bars or by the original tempo</figcaption></figure>
+<p><b>KEY</b> in the bottom row is a tuner: it checks the pitch of the selection and shows e.g. "KEY E2" or "KEY A3 −12¢" (UNKNOWN if there is no clear pitch). Tap it to choose another key in the key picker. When <b>Use on A01</b> saves the sound to DBR-1/Samples, this key goes into the KEY column of the sound browser.</p>
+<p>Give it a name and press <b>Use on A01</b> (the selected track): the selection becomes that track's sound. If a save folder is set, it is also saved as a WAV in <b>DBR-1/Samples</b> so you can use it in other projects (SOUNDS… → USER). If no save folder is set yet, the first <b>Use on</b> asks whether to choose one (<b>Choose folder</b> = choose it, then save / <b>Not now</b> = keep the sound only inside this project). ✕ closes the screen without using the recording.</p>
+<h3 id="resample">Recording DBR-1 itself (resampling)</h3>
+<p>Choose <b>DBR-1 output (resample)</b> in IN to record what DBR-1 is playing, as you hear it (after the effects, MASTER and the master filter), in stereo. Use it to turn a pattern into a single loop, or to make a new sound from an effected one (no microphone permission needed).</p>
+<figure><img src="img/sampler_resample.webp" alt="Resampling"><figcaption>IN = DBR-1 output, recording one hit of A02 with PAD (with PAD off, BARS / AUTO appear)</figcaption></figure>
+<ul>
+  <li><b>BARS</b> (OFF / 1 / 2 / 4 / 8): choose a number of bars and press <b>● REC N</b>. The pattern starts from the top and exactly that many bars are recorded from its first sound, then it stops (worked out from the current tempo, so the result loops cleanly). A bar counts as 16 steps (4/4). When BARS is on, the length it will record (e.g. "1 BAR = 16 steps (4/4) at 120 BPM → records 2.00 s") is shown below REC. If the pattern length does not fit whole bars (12 steps, for example), or the tempo comes from MIDI clock, the take may not end where a loop ends, and an orange note says so; trim the take afterwards.</li>
+  <li><b>PAD</b> (OFF / A01–B08): choose a pad and press <b>● REC PAD</b>. The pattern stops, that pad plays once (at full velocity) and everything from that moment until the sound dies away (including effect tails) is recorded, then it stops by itself (cut once it stays below −60 dB for 0.3 s; up to 10 s). Use it to turn a sound with its effects, filter and EQ into one new sound. While a PAD is chosen, BARS / AUTO are not used.</li>
+  <li>With BARS off it works like a normal recording: ● REC to ■ STOP (AUTO also works). You can record ▶ PATTERN or your own pad playing.</li>
+  <li>It cannot be used while a live recording (RECORD in Export) is running.</li>
+  <li><b>With an outside input</b>: BARS and PAD also work when IN is a microphone or an audio interface. DBR-1 plays the pattern from the top (or hits the pad) and records the instrument it drives over MIDI, starting at the point that matches DBR-1's output delay (including MIDI… OFFSET). Set MIDI… OUT to that instrument. If the instrument itself responds a little late and the sample starts with a gap, raise <b>ALIGN</b> (ms, in the top row; the same setting as RECORD's ALIGN) to start the cut that much later (lower it to start earlier). You can also trim it in the editor.</li>
+</ul>
+<h3 id="slice">Slicing (cut a recording onto separate pads)</h3>
+<p>Cut a recorded rhythm into its hits and put each one on its own track (pad). Open it with <b>SLICE ▸</b> at the right end of the edit row (the part between the yellow handles is sliced).</p>
+<figure><img src="img/sampler_slice.webp" alt="Slicing"><figcaption>Automatically cut into 5 (orange lines = cuts, numbers = slices)</figcaption></figure>
+<figure class="small"><img src="img/sampler_assign.webp" alt="ASSIGN SLICES"><figcaption>Confirming the assignment: choose where each slice goes</figcaption></figure>
+<ul>
+  <li>When it opens, cuts are placed automatically at the start of each hit (kick, snare, …). Each press of <b>HITS · LOW / MID / HIGH</b> changes the sensitivity (HIGH cuts finer).</li>
+  <li><b>EVEN 4 / 8 / 16</b>: cut into equal parts (to split a loop by beats). <b>CLEAR</b>: remove all cuts.</li>
+  <li><b>Tap</b> the waveform to play that slice (tap the next one straight away and the sound playing fades out quickly), <b>long-press</b> (vibrates) to add a cut (or remove the cut under your finger), <b>drag</b> a cut to move it. Up to 16 slices.</li>
+  <li><b>ASSIGN TO PADS…</b> opens a confirmation screen. For each slice, listen with ▶ and choose the track it goes to (by default, from the selected track onward; "Don't use" skips it). The sound it replaces is shown, and if two slices go to the same track they turn red and you cannot assign.</li>
+  <li>Tick "Also make pattern NN…" to create, in an empty pattern, a pattern that plays the slices in their original rhythm (placed on the nearest steps at the current tempo).</li>
+  <li>Each slice is saved as its own WAV (name-1, name-2, …), also in DBR-1/Samples if a save folder is set. The receiving tracks' sound settings (volume, pan, pitch, filter, INSERT, EQ…) go back to their defaults (track colour, mute and solo stay). ↶ (UNDO in the header) undoes the whole assignment.</li>
+</ul>
+<div class="note">There is no input monitoring while recording; use your audio interface's direct monitor. Switching to another app while recording stops the recording (what was recorded is kept). Once you have a recording, Back closes the screen only when done twice in a row, so a slip while dragging a handle does not lose it (✕ closes at once).</div>
+<div class="note">You are responsible for the rights (such as copyright) in the sounds you record or load, including songs, broadcasts and other people's work. Check the rights before you publish or distribute music made with them.</div>
+<h3>FILTER tab</h3>
+<figure class="small"><img src="img/tab_filter.webp" alt="FILTER tab"></figure>
+<ul>
+  <li><b>Filter</b> (selected track): OFF / LP12 / LP24 / HP12 / HP24 / BP / NOTCH, cutoff and reso.</li>
+  <li><b>vel</b> (selected track): opens and closes the filter with velocity. 0 = off. The higher it is, the lower the cutoff on soft hits (at velocity 127 the cutoff stays where it is set; the softest hit goes down by up to about 6 octaves). For snares and the like that get brighter the harder you hit. It does nothing while the filter is OFF (choose LP12 or another type).</li>
+  <li><b>Master</b> (the FLT fader): LP/HP or BP, 12 dB / 24 dB, reso, AUTO RETURN (the fader springs back to the center when you let go).</li>
+</ul>
+
+<h3 id="mixer">Mixer (final levels and panning)</h3>
+<p>Shows the 8 tracks of the current bank plus MASTER so you can balance the whole mix in one place. On a tablet, <span class="key">MIX</span> in the header switches between the step view and the mixer; on a phone, open <span class="key">MIX</span> on the left. Use BANK A / B for the other bank. <span class="key">SYNTH</span> at the top right shows the synth parts S1–S4 (→ <a href="#synth">9</a>) instead of the 8 tracks (volume, pan, EQ, S / M; the EQ bands are fixed).</p>
+<figure><img src="img/mixer.webp" alt="Mixer"><figcaption>The mixer. With an audio interface connected, choose each output under the name; MASTER has an EQ and FX (shows how many are on)</figcaption></figure>
+<table>
+<tr><th>Part</th><th>Action</th><th>What it does</th></tr>
+<tr><td>Track name</td><td>Tap</td><td>Select the track and play its sound (select only when Sound on track tap is OFF)</td></tr>
+<tr><td>EQ (HI / MID / LO)</td><td>Drag up/down / double-tap / long-press</td><td>Boost or cut highs (8 kHz and up by default), mids (around 1 kHz) and lows (100 Hz and below) by up to ±12 dB. Drag up to boost; double-tap for 0. <b>Long-press</b> (vibrates) for a slider that sets the band's frequency (LO 30–500 Hz, MID 200 Hz–8 kHz, HI 2–16 kHz; Reset for the default). The frequency is shown at the knob's bottom left, in the track's color once changed. The ⋯ at the bottom right marks the long-press. For example: LO at 60 Hz on the kick to add weight only, or MID around 3 kHz on the snare to bring out the attack. On a phone, tap <span class="key">EQ</span> at the top right to show the knobs in place of the faders. Synth parts and the audio track work the same way</td></tr>
+<tr><td>pan</td><td>Drag sideways / double-tap</td><td>Left–right position. Double-tap for C (center)</td></tr>
+<tr><td>Fader</td><td>Drag up/down / double-tap</td><td>Volume (0–127). It moves by how far you drag, not to where you touch. Double-tap for 100 (default)</td></tr>
+<tr><td>Meter</td><td>—</td><td>The track's level (after volume and pan, before effects). Yellow above −6 dB</td></tr>
+<tr><td>→ MAIN ▾</td><td>Tap</td><td>Where the track goes: <b>MAIN</b> (straight to the mix) or a group <b>G1–G4</b> (see below). Synth parts and the audio track too</td></tr>
+<tr><td>S / M</td><td>Tap</td><td>Solo / mute (same as S / M in the sequencer)</td></tr>
+<tr><td>FX</td><td>Tap</td><td>Opens this track's INSERT effect in the FX tab (lit when one is on)</td></tr>
+<tr><td>MASTER</td><td>Drag up/down / double-tap</td><td>Overall volume (0–127, double-tap for 127). Its meter shows the output. A limiter just before the output automatically holds back peaks when sounds pile up, so the output normally does not distort; <b>CLIP</b> lights red only when it is far too loud even for that</td></tr>
+<tr><td>MASTER EQ (HI / MID / LO)</td><td>Same as the track EQ</td><td>Shapes the whole mix by ±12 dB (long-press for the frequency). On a phone, <span class="key">EQ</span> swaps it with the fader</td></tr>
+<tr><td>MASTER FX</td><td>Tap</td><td>Up to 3 effects on the whole mix (the <b>MASTER FX</b> screen). For each of 1, 2 and 3 pick the same kinds as INSERT (COMP, CHORUS, PHASER, WAH, SWEEP, CRUSH, FLANGE) and set its two knobs and mix. They work in stereo; CHORUS, PHASER and FLANGE sweep the left and right sides apart for width. Order: after the reverb / delay returns → 1 → 2 → 3 → MASTER EQ → glue comp → master filter → MASTER volume. The button shows how many are on (FX 2, etc.)</td></tr>
+</table>
+<figure class="small"><img src="img/master_fx.webp" alt="MASTER FX"><figcaption>MASTER FX (FX on the mixer's MASTER): three effects on the whole mix</figcaption></figure>
+<h3 id="groups">Groups (G1–G4)</h3>
+<p>Put several tracks in a group to process them together, for example the kick and snare through one compressor, or all the hats through one phaser. Choose a group with <b>→ MAIN ▾</b> under a track name in the mixer, or with <b>Send to</b> under FX → <b>GROUP</b>. Drum tracks, synth parts and the audio track can go in a group. Each group has <b>3 effects</b> (the same kinds as MASTER FX), an <b>EQ</b>, <b>pan</b>, a <b>level</b> fader and <b>M</b> (mute). Tap <b>GROUP</b> at the top of the mixer to see G1–G4 next to MASTER. <b>FX</b> on a group opens its effects, and the group's name line lists its tracks. <b>ON / BYPASS</b> at the right of each effect switches it off without losing its settings (MASTER FX too). To play groups live, put <b>GROUP FX</b> and <b>MUTE</b> buttons and <b>GROUP</b> faders on the performance screen (→ <a href="#performscreen">7</a>).</p>
+<p>The order is: each track (filter, INSERT, distortion, EQ, volume, pan) → the group's 1 → 2 → 3 → EQ → level / pan → MAIN. The group's level is 100 = the same loudness as without the group. Reverb and delay sends still come from each track, so muting a group leaves its echoes. A track sent to its own output with multi-out does not go through a group while playing; exports are a single stereo mix, so there it is mixed in and goes through its group. Groups are saved with the project and apply to exports (not undoable, and not part of automation or CC).</p>
+<div class="tip">EQ is saved with each track's sound (the kit). Volume, pan and S / M are the same values as in the SOUND tab and the sequencer: change them in either place, and ↶ undoes them. MASTER (volume, EQ and FX) is saved with the project and applies to exports too (not undoable, and not part of automation or CC). If CLIP lights (or the limiter makes the sound feel squashed), lower MASTER or the loudest tracks.</div>
+</section>
+
+<!-- ============================================================ -->
+<section id="fx">
+<h2>6. Effects (FX)</h2>
+<div class="cols">
+<figure class="small"><img src="img/tab_fx.webp" alt="FX tab"></figure>
+<div>
+<ul>
+  <li>At the top, choose <b>REVERB</b> (size/tail = room size and tail length / damp / mix / pre-dly), <b>DELAY</b> (time / fdbk / mix / sync), <b>DIST</b> (drive / tone / level), <b>INSERT</b> (an effect per track; ON / BYPASS switches it off for a moment and keeps the settings) <b>SC / GLUE</b> (sidechain and glue comp, on the whole mix; the other master effects are under the mixer's MASTER FX) or <b>GROUP</b> (which group this track goes to and that group's effects → <a href="#groups">Groups</a>). A lit ● means it is in use.</li>
+  <li>REVERB / DELAY / DIST each have an on / off switch; <b>wet</b> at the bottom is how much the selected track gets — the send level for REVERB / DELAY, the amount for DIST. While a synth part is selected (in the SYN screen, or after touching a part in the mixer), the REVERB / DELAY wet is that part's send (its name shows in the heading; touch a pad or track name to go back to the drums).</li>
+  <li>DELAY sync follows the tempo (1/4 to dotted 1/8). Moving time switches to FREE (10 ms – 1 s).</li>
+  <li><b>SCENE A / B</b> (next to the REVERB / DELAY / DIST name): each pattern holds two complete REVERB / DELAY / DIST settings you can switch between while playing.</li>
+  <li><b>GLOBAL</b> (left of the on / off switch): when lit, <b>all patterns share one set of FX</b> (scenes A / B and every track's sends). Switching patterns while playing no longer changes the FX, and a change made in any pattern applies to all. Turning it on copies the current pattern's FX to every pattern (you are asked first if other patterns have different FX). Turning it off keeps the FX as they are, per pattern again. Saved with the project.</li>
+</ul>
+</div>
+</div>
+<h3 id="insert">INSERT (an effect per track)</h3>
+<div class="cols">
+<figure class="small"><img src="img/tab_fx_insert.webp" alt="INSERT"></figure>
+<div>
+<p>Each track can have one effect of its own. It comes after the filter and before DIST, and is saved with the sound (the kit). There are two knobs and <b>mix</b> (how much is blended with the dry sound). Choosing a type sets the knobs to good starting values.</p>
+<table>
+<tr><th>Type</th><th>Knobs</th><th>Use it for</th></tr>
+<tr><td>COMP</td><td>amount · attack (0.5–30 ms)</td><td>Fatter kicks and bass, punchier snares. A longer attack keeps the hit. Level is made up automatically</td></tr>
+<tr><td>CHORUS</td><td>rate (0.1–5 Hz) · depth</td><td>Widening pads, bells and chords</td></tr>
+<tr><td>PHASER</td><td>rate (0.05–4 Hz) · depth</td><td>Swirling hats and synths</td></tr>
+<tr><td>WAH</td><td>sens · reso</td><td>Auto-wah that opens with how hard the sound hits — funk bass and clav</td></tr>
+<tr><td>SWEEP</td><td>rate (2 bars, 1 bar, 1/2, 1/4, 1/8, 1/16) · depth</td><td>A low-pass that opens and closes in time; it lines up at the start of playback</td></tr>
+<tr><td>CRUSH</td><td>bits (16–3) · rate (48k–1.5 kHz)</td><td>Lo-fi grit, old-sampler style</td></tr>
+<tr><td>FLANGE</td><td>rate (0.05–5 Hz) · fdbk (feedback 0–70%)</td><td>Flanger: the jet-plane “whoosh”. Hats, breaks, pads. More fdbk sounds more metallic; the effect is strongest around mix 64</td></tr>
+</table>
+</div>
+</div>
+<h3 id="masterfx">SC / GLUE (sidechain and glue comp)</h3>
+<div class="cols">
+<figure class="small"><img src="img/tab_fx_master.webp" alt="MASTER"></figure>
+<div>
+<ul>
+  <li><b>Sidechain</b>: each time the <b>trigger</b> track (a kick, say) plays — or, if you pick a synth part S1–S4, each time that part starts a note (arpeggio notes too) — the other tracks dip by <b>depth</b> and come back over <b>release</b> (30–630 ms). <b>duck</b> picks which tracks dip (the colored ones dip; it starts as ALL, so tap a track to keep it from dipping; for example only the synth bass under the kick — any of the 16 drum tracks and synth parts S1–S4; the audio track never dips) — the house / techno "pump". The pump is clearest on long sounds such as bass, pads and synths (short sounds like a four-on-the-floor snare or hi-hat land right in the dip, so they just sound quieter; leave them out). It follows the hits instead of analysing the sound, so it is light; a muted trigger track does not duck.</li>
+  <li><b>Glue comp</b> (the lower section, separate from the sidechain): gentle compression on the whole mix, kick included, to glue it together. <b>amount</b> sets how much (0 = off). It comes after reverb / delay and before the master filter.</li>
+  <li>MASTER settings are saved with the project (not undoable, like the MASTER volume) and apply to exports.</li>
+</ul>
+</div>
+</div>
+</section>
+
+<!-- ============================================================ -->
+<section id="perform">
+<h2>7. Performance (ROLL / REV / filter / performance screen)</h2>
+<figure><img src="img/perform_bar.webp" alt="ROLL and REV buttons"></figure>
+<table>
+<tr><th>Button</th><th>Action</th><th>What it does</th></tr>
+<tr><td>ROLL</td><td>Hold</td><td>Repeats the chosen length from the nearest division before the press (an 8th note for 1/32, 1/16 and 1/8; the beat for 1/4 and longer), so pressing on a quiet off-beat step still repeats the strong step. The position on screen loops with it</td></tr>
+<tr><td>1/4 · 1/8 · 1/16 · 1/32</td><td>Tap</td><td>Roll length. 1/4 = 4 steps, 1/16 = repeat one step, 1/32 = repeat at double speed</td></tr>
+<tr><td>SLIP</td><td>On / off</td><td>What happens when you release ROLL or turn REV SEQ off. Off (default) = continue right after the rolled or reversed steps. On = jump to where the pattern would have been (it kept running underneath, so you stay on the beat)</td></tr>
+<tr><td>REV SEQ</td><td>On / off</td><td>Plays the steps backwards</td></tr>
+<tr><td>REV SND</td><td>On / off</td><td>Plays samples backwards</td></tr>
+</table>
+<h3>Master filter (FLT)</h3>
+<p>Move the vertical fader up from the center for a high-pass (thinner sound) or down for a low-pass (darker sound). Around the center it is off. Change its type in the Master part of the FILTER tab.</p>
+<h3 id="macro">USER (move any parameters with the fader)</h3>
+<p>Each <b>tap</b> on the name above the fader (<span class="key">FLT</span>) switches the fader through <b>FLT</b> (master filter) → <b>USER1</b> → <b>USER2</b> → … → FLT (USERs with nothing assigned are skipped). In a USER, the fader adds to or subtracts from the parameters you assign, all at once (for example: open the grinder's cutoff while deepening the reverb and pulling the kick down).</p>
+<ul>
+  <li><b>Long-press</b> it to open the assignments. Pick a USER with the tabs at the top; <b>+ USER</b> adds one (USER1 to USER8). <b>+ Add</b> adds a row; pick the target (one of the 16 tracks, a synth part S1–S4 or FX / MASTER), the parameter and the amount (AMT: −100 to +100%) for each. AMT starts at +50%; choosing volume sets it to +100%, so the fader can go all the way to silence. Up to 16 per USER (enough for one on every track). The same parameter in several rows adds up. <b>Delete</b> removes that USER (the later numbers move up). Tap the <b>name</b> (USER1 etc. ✎) to give it a name of up to 5 letters (e.g. BUILD, DROP); it also shows above the fader. Leave it empty to go back to "USER" + number. The screen also opens if you switch to a USER with nothing assigned.</li>
+  <li>The list scrolls. Buttons and sliders in it react when you lift your finger, so touching them to scroll does not select anything (change a slider by tapping or dragging sideways).</li>
+  <li>Moving the fader <b>up from the center adds the amount, down subtracts it</b> (rows with a negative amount go the other way). At the end of the fader you get exactly the amount. It works on the current value (normal value, lock or line), so automation keeps moving; values stop at their limits.</li>
+  <li>Below the fader you see how much is added (+ / −), or the number of assignments (×2 etc.) when it is at the center. With AUTO RETURN on (FILTER tab), the fader returns to the center when you let go. Switching the role removes the previous role's effect.</li>
+  <li>The role, assignments and fader positions are saved with the project (undo does not cover them). Swapping tracks keeps the assignments on the swapped tracks. USER does not affect PATTERN / SONG exports; RECORD (recording your performance) captures it as you hear it.</li>
+</ul>
+<h3 id="performscreen">Performance screen (PERF)</h3>
+<figure><img src="img/perform_screen.webp" alt="Performance screen"><figcaption>Page 1 (first layout)</figcaption></figure>
+<figure><img src="img/perform_mixer.webp" alt="Performance screen page 2"><figcaption>Page 2 (first layout): a 16-track mini mixer</figcaption></figure>
+<figure><img src="img/perform_mpc.webp" alt="Performance screen page 3"><figcaption>Page 3 (first layout): MPC-style</figcaption></figure>
+<figure><img src="img/perform_midicon.webp" alt="Performance screen page 4"><figcaption>Page 4 (first layout): MIDI-controller-style (controls the MIDI… OUT device on CH 16)</figcaption></figure>
+<p>A screen for playing live while the sequence runs. Place buttons, faders, knobs, displays and keyboards of any size on an 18×10 grid to build your own performance surface. On tablets, open it with <span class="key">PERF</span> in the header; on phones, with the <b>PERF</b> tab on the left (below PADS). On tablets, <span class="key">✕</span> at the top right goes back.</p>
+<ul>
+  <li>There are 8 pages. The layout is saved on the device and stays the same whichever project you open (tablet and phone layouts are separate). Page 1 starts with 16 buttons on the left (ROLL, MUTE, scene, pattern, REV and FX), the FLT and MASTER (volume) faders in the middle and four reverb / delay knobs on the right. Pages 2–4 are dressed up with panels and photo-like parts (tablets since 2026-11-22, phones since 2026-11-23). The details below are for tablets; phones have the same kinds of pages with a slightly different arrangement and panel colours. Page 2 is a 16-track mini mixer on a black panel (one column per track: PITCH / RESO / CUTOFF knobs, a pad, a PAN knob and a volume fader; bar/time and pattern/step DISPLAYs at the top right, FLT and MASTER on the right). Page 3 is MPC-style on a white panel: a wide touch strip (FLT), time and pattern DISPLAYs and three knobs (REV MIX, DLY MIX, DLY FB) on top, NOTE RPT (1/16 ROLL while held) and REV SEQ, five volume faders bottom left (A01, A02, A03, B01, MASTER) and 4×4 pads bottom right (A01… from the bottom row). Page 4 is MIDI-controller-style on a black panel and controls the MIDI… OUT device (all on CH 16: 8 knobs = CC 22–29, 8 faders = CC 31–38, 8 buttons = notes C4–G4, a pitch-bend wheel on the right). If you already had a layout from an earlier version, these are added once to pages 3 and 4 when they are empty. "Preset page…" in EDIT's ⋯ menu loads any of the first-layout pages (Performance, Mini mixer, MPC-style pads, MIDI controller, ENKAI) into whichever page you are on, at any time (a page that already has parts asks before it is replaced).<br><small>Layouts made with earlier versions (8×4 grid) are stretched to fit 18×10.</small></li>
+  <li id="enkai"><b>ENKAI page</b> (for playing cue sounds at parties and stage shows): added once to free pages among 5–8 (one page on tablets, two on phones: sound effects and BGM). It matches the <b>ENKAI</b> kit in LOAD → Built-in kits…: big CORRECT and WRONG buttons, sound effects, 6 empty pads for BGM each with a PAUSE, STOP ALL (STOP), MASTER volume, PITCH, REV SND and ECHO (reverb). Load a sound into an empty pad and the button takes its name. Button names are in the language in use when the page was added (English / Japanese) and can be changed in EDIT.
+<figure><img src="img/perform_enkai.webp" alt="ENKAI page (tablet)"><figcaption>The ENKAI page on a tablet with the ENKAI kit loaded (button names here were added in Japanese)</figcaption></figure></li>
+  <li>A single cell is small for a button but just right for a fader; buttons are easiest to hit at about 2×2 cells. Small knobs drop text to leave room for the knob. <b>While you touch a fader or knob, its name and value appear above it</b> (readable even under your finger). A fader placed wider than tall turns horizontal (left = 0, right = max; centered values such as pan swing left and right from the middle). <b>Double-tap</b> to reset it to 0 (to the center for pan, EQ, pitch and other centered values, FLT and USER). On phones, a one-cell knob shows just the knob (no name or value) and a one-cell button uses small text.</li>
+  <li>Each part can be touched with a different finger at the same time (hold ROLL while moving a fader, for example).</li>
+  <li>The master filter fader is not shown on this screen; place FLT as a part wherever you like.</li>
+</ul>
+<p><b>Arranging (EDIT)</b>: Press <span class="key">EDIT</span> at the top right; empty cells show "+".</p>
+<ul>
+  <li>Tap an empty cell → choose BUTTON / FADER / KNOB / DISPLAY / KEYS to add one (faders take 2 cells vertically, DISPLAY 4×2, KEYS 10×3).</li>
+  <li><b>KEYS</b> (2.1.0): a keyboard that plays a synth part. Drag the bottom strip to make it as big as the whole page; play chords with several fingers. <b>PART</b> = SELECTED (the part chosen on the SYN screen) / S1–S4, <b>RANGE</b> = 1–4 octaves and the lowest note (◀ ▶), <b>OCT ▲▼ ON THE KEYS</b> = octave buttons at the left of the keys, <b>VELOCITY</b> = POSITION (softer at the top of a key, louder at the bottom) or a fixed velocity (40 / 70 / 100 / 127). While REC is on, what you play goes into the piano roll.</li>
+  <li><b>DISPLAY</b>: a readout for seeing bars and time (touching it does nothing). <b>SHOW</b> picks what it shows: <b>BAR.BEAT.16TH</b> / <b>BARS</b> (the bar number, big) / <b>TIME</b> (minutes : seconds) / <b>BAR + TIME</b> (two lines) / <b>PATTERN · STEP</b> (the pattern number and the step in it). <b>STYLE</b> is STANDARD / <b>LCD</b> (green liquid crystal) / <b>LED</b> (red) / <b>VFD</b> (cyan vacuum fluorescent). <b>FONT</b> is MONO (a monospaced font) or <b>7-SEG</b> (calculator / clock style seven-segment digits, with the unlit segments faintly visible). It counts from the first step after PLAY, 16 steps to a bar (always 4/4, whatever the pattern length or switching). The time is real time even when the tempo changes. After STOP it holds the last value and starts from zero on the next PLAY (it keeps counting when After STOP is continue and playback resumes). During the REC count-in it shows COUNT 4–1.</li>
+  <li><b>Watching a synth part on a DISPLAY</b>: SHOW also has graphs of the synth parts. <b>SCOPE</b> (the live waveform, after the effects) / <b>OSC</b> (the oscillator waveform, including wavetables, FM and samples) / <b>FILTER</b> (the filter curve) / <b>FILTER ADSR</b> and <b>AMP ADSR</b> (the envelopes) / <b>LFO</b> / <b>ALL IN ONE</b> (everything on one display; make it big) / <b>SCOPE MASTER</b> (the waveform of the whole output; solo a track to see just that sound) and <b>SPECTRUM</b> (the whole output by frequency, 20 Hz–20 kHz, with the note, cents and Hz of the loudest tone between 25 Hz and 5 kHz — solo a kick or tom and tune it to the song’s key). <b>PART</b> picks the part (SELECTED = the part chosen on the SYN screen). The graphs follow the knobs and automation. Scopes scale themselves to stay readable, so their height is not the volume.<br><b>Like a desktop synth</b>: <span class="key">EDIT</span> → <span class="key">⋯</span> → "Preset page…" → <b>Synth panel</b> (S1–S4) fills the page with graphs and knobs. The four knobs at the top left are chosen to suit the sound at that moment (load the page again after changing the engine).</li>
+  <li>Tap a part to open its settings. Drag it to move it, and drag the shaded strip along its bottom (with <b>◢</b> at the right) to resize — anywhere on the strip works. Parts cannot overlap or go off the grid.</li>
+  <li><b>COLOR</b> at the bottom of the settings sets the part's colour (<b>Choose…</b> = 20 colours or Other… for any colour, <b>AUTO</b> = the colour of its role or track, which follows track colour changes).</li>
+  <li><b>Look</b> (below COLOR in the settings): decorate it your way and make a one-of-a-kind controller.
+    <ul>
+      <li><b>STYLE</b>: pick from a list of pictures. Buttons can be STANDARD / <b>RUBBER PAD</b> (lights up from underneath when pressed) / <b>ROUND</b> / <b>KEY + LED</b> (an old-gear push key; the LED on top lights) / <b>KEY + LED BLACK</b> (the same in black), or the photo-like <b>GRAY KEY, WHITE KEY, BLACK KEY</b> (square keys that fit any size while keeping their corners) and <b>CHROME ROUND, BLACK ROUND, WHITE ROUND</b>. They light up in the part's colour (such as the track colour). Knobs can be STANDARD / <b>VINTAGE</b> / <b>DARK</b> / <b>CHROME</b>, or the metal-look <b>BLACK METAL, GRAPHITE, STEEL, GOLD, SILVER, WHITE, MATTE BLACK</b> (only the pointer turns). Faders can be STANDARD / VINTAGE / DARK / CHROME, or <b>DISC, WHITE CAP, STUDIO, STUDIO WHITE, BLACK CAP, BLACK CAP RED, GLOW</b> (STUDIO WHITE has a white line on the cap, BLACK CAP RED a red one; the GLOW cap lights in the part's colour), or the wheels <b>PITCH WHEEL, PITCH SMOOTH</b> (for pitch bend, with a centre mark on the frame) and <b>MOD WHEEL, MOD SMOOTH</b> (for modulation, the line is in the part's colour). SMOOTH wheels have no ridges. The line on a wheel follows your finger (whether it springs back is still set by RETURN). Choosing a photo-like part sets BACKGROUND to CLEAR automatically. "Apply look to all on this page" copies STYLE (including MY SKIN), GUIDE, MATERIAL, BACKGROUND, LIGHT and TEXT to every part of the same kind on the page.</li>
+      <li><b>GUIDE</b> (knobs other than STANDARD): the marks around the knob, picked from pictures: <b>NONE</b> (no marks) / <b>LINE</b> (a 0–10 scale of lines) / <b>DOT</b> (LED dots lit up to the value) / <b>STANDARD</b> (a thin arc showing the value). It is chosen separately from the style. <b>COLOR</b> sets the guide colour (the LINE scale, the arc under the STANDARD value, the unlit DOT dots; the part lit up to the value keeps the part colour. <b>AUTO</b> = the original colour).</li>
+      <li><b>MY SKIN</b> (parts from your own pictures): tap <b>+ MY SKIN…</b> at the end of the STYLE list and pick a picture to make your own part; it joins the list and can be chosen for other parts too (shared by the tablet and phone layouts). For the selected MY SKIN, the MY SKIN section below lets you rename it (<b>Rename…</b>), change its pictures (<b>Choose image…</b>) or delete it (<b>Delete…</b>; parts using it go back to STANDARD). Changes apply to every part that uses it. Picture rules:
+        <ul>
+          <li>Buttons: <b>OFF</b> (unlit) and <b>ON</b> (lit, optional). Square is best; the outer quarter is kept unstretched as corners, so it fits buttons of any size (which means a round picture becomes an oval on a wide or tall button; place the button as a square to keep it round). Without ON, the OFF picture lights up in the part's colour. The text turns white or black to suit the picture.</li>
+          <li>Knobs: a square PNG with a transparent background, with the pointer drawn <b>straight up</b> (= the centre value). The app turns it up to 135° each way and draws the marks around it (GUIDE).</li>
+          <li>Faders: <b>PLATE</b> (a tall plate, e.g. 200×1000) and <b>CAP</b> (the cap, as wide as the plate, e.g. 200×200; optional). The top and bottom tenth of the plate are fixed ends, and the centre of the cap moves between them. Placed sideways, the fader is drawn turned 90°.</li>
+        </ul>
+        MY SKIN pictures must be at least 16 pixels on each side. Templates with guide lines and sample PNGs are at <a href="https://sequence-yard.github.io/dbr1/templates/">sequence-yard.github.io/dbr1/templates/</a>.</li>
+      <li><b>MATERIAL</b> (photo-like parts, wheels, and VINTAGE / DARK / CHROME knobs and faders): changes the colour of the part's material while keeping its light, shade and texture. VINTAGE / DARK / CHROME change the cap colour (CAP). Photo-like faders have separate colours for the cap (CAP) and the plate (PLATE). <b>ORIGINAL</b> goes back to the original colour.</li>
+      <li><b>SYMBOL</b> (buttons): draws ● REC, ▶ PLAY, ■ STOP, ▶/■, ❚❚, ◀◀ or ▶▶ instead of the text.</li>
+      <li><b>IMAGE</b> (buttons): <b>Choose image…</b> turns any picture into the button (the text is hidden automatically; transparent PNGs work too).</li>
+      <li><b>LIGHT</b> (buttons): <b>GLOW</b> = lights up when pressed / on, <b>NO LIGHT</b> = never lights (it just sinks a little when pressed).</li>
+      <li><b>BACKGROUND</b>: <b>CLEAR</b> removes the part's frame and fill so the page image shows through. For buttons it is available with STANDARD or an image.</li>
+      <li><b>TEXT</b>: show or hide each line of text: <b>NAME</b> (the part's name; the big text on a button) / <b>PART</b> (the track or MIDI channel line; the small line on a button) / <b>VALUE</b> (the value of a fader or knob). Each line also has a text size, <b>S / M / L / XL</b> (M by default). If a name, part line or value is too wide for the part, the text shrinks to fit (down to half size) while the part keeps its size. Even when hidden, the bubble still appears while you touch a fader or knob. <b>COLOR</b> picks the text colour (<b>AUTO</b> = matched to the part and background).</li>
+    </ul>
+  </li>
+  <li><b>Background</b>: EDIT's <span class="key">⋯</span> → "<b>Background…</b>" sets what is behind each page: NONE / <b>BLACK PANEL</b> or <b>WHITE PANEL</b> (a panel with wooden end cheeks and screws, stretched to the screen shape while the screws keep their size) / <b>BLACK PLAIN</b> or <b>WHITE PLAIN</b> (the same panels without the lines and screws) / your own picture (<b>Choose image…</b>; it fills the grid area, cropping the overflow). When you load your own picture you choose how it is used (switch later with MY IMAGE under the list): <b>TEMPLATE</b> = parts sit inside the guide line of the panel templates / <b>WALLPAPER</b> = parts use the whole area (not shrunk). On a panel page, parts sit inside the wooden sides and the panel edges, and the text of CLEAR parts switches to a colour that suits the panel. The picture is copied into the app (shrunk to the screen size if it is larger), so it stays even if you delete the original photo. Unreadable (damaged) pictures and pictures over 300 megapixels are not loaded.<br><small>Size guide: the background area is about 1.9:1 on tablets (about 1870×1000 pixels on a 1920×1200 screen) and about 2.5–2.7:1 on phones held sideways (about 2200×830 pixels on a screen around 2400×1080). Pictures with a different shape keep their middle and lose the top/bottom or sides. For button pictures, a square of about 200–300 pixels suits a 2×2-cell button (anything larger than 512 pixels is shrunk).<br>For example, 1900×1000 for tablets and 2200×830 for phones show almost uncropped. The four panels at these sizes (with and without a guide line showing where parts go) are available as PNG starting points at <a href="https://sequence-yard.github.io/dbr1/templates/">sequence-yard.github.io/dbr1/templates/</a> (from the in-app manual it opens in your browser). Load a picture made from a template as TEMPLATE and the parts sit inside the guide line (you can erase the line before loading).</small></li>
+  <li><span class="key">⋯</span> offers "Clear this page", "Preset page…" and "Background…", "Export this page…", "Import into this page…", "Export all pages…" and "Import all pages…". <span class="key">DONE</span> finishes.</li>
+  <li><b>Export / import a layout</b>: one page or all 8 pages (parts, backgrounds, looks, and the images and MY SKINs they use) go into one <b>.dbrperf</b> file in <b>DBR-1/Performance</b> in your save folder. "Import into this page" replaces only the current page (from an all-pages file, the page with the same number is used). "Import all pages" replaces all 8 pages (a one-page file goes into the current page). You are asked first either way. MY SKINs in the file are added to your list (up to 64). Use it to move a layout to another device, share it, or keep a backup. Tablet and phone layouts can be imported into either.</li>
+</ul>
+<figure><img src="img/perform_item.webp" alt="Part settings"><figcaption>Part settings (button: ACTION, TRACK, PRESS, NAME)</figcaption></figure>
+<table>
+<tr><th>Button ACTION</th><th>What it does</th></tr>
+<tr><td>ROLL</td><td>Choose a LENGTH (1/4–1/32); repeats while held. Make one button per length if you like. With two held, the one pressed last plays; releasing it returns to the other</td></tr>
+<tr><td>REV SEQ, REV SND, SLIP</td><td>Same as the performance buttons above</td></tr>
+<tr><td>PAD</td><td>Plays the track's sound (recorded while REC is on; strength follows the pad velocity setting). Like the pads on the right, it also flashes briefly whenever the track plays, e.g. during playback</td></tr>
+<tr><td>MUTE, SOLO</td><td>Pick one track under TRACK, or <b>ALL 16 TRACKS</b> (all on — or all off if any is on) or <b>INVERT ALL</b> (flips each of the 16 tracks on ↔ off), or a synth part S1–S4</td></tr>
+<tr><td>SYNTH FX</td><td>Switches one effect slot of a synth part on or off (the same as BYPASS in the sound designer)</td></tr>
+<tr><td>INSERT FX</td><td>Switches a drum track’s INSERT effect on or off (the same as ON / BYPASS in the FX tab). WHILE HELD or TOGGLE</td></tr>
+<tr><td>GROUP FX</td><td>Switches one of the 3 effects of a group G1–G4 on or off (→ <a href="#groups">Groups</a>). WHILE HELD or TOGGLE. <b>Edit G1 FX…</b> opens the group's effects. MUTE can mute a whole group too</td></tr>
+<tr><td>SYNTH SOUND</td><td>Changes a synth part’s sound: ENGINE (ANALOG / FM), the OSC 1 / OSC 2 wave, WAVETABLE (built-in tables) or FM ALGO. Set a fixed value, or step with ◀ PREV / NEXT ▶. Picking a wave or table makes the part ANALOG; an ALGO makes it FM. With WHILE HELD the previous sound comes back on release (SAMPLE is not included, as it needs its own sounds)</td></tr>
+<tr><td>PATTERN, ◀ PATTERN, PATTERN ▶</td><td>Go to a set pattern number / the previous or next pattern. While playing, the change follows Pattern switch in the menu; a PATTERN button can set its own timing with <b>SWITCH (while playing)</b> (DEFAULT = follow the menu, the default / BAR / BEAT / NOW). With PRESS set to <b>WHILE HELD</b>, the pattern plays only while you hold the button and goes back to the previous one when you let go (unless you picked another pattern meanwhile; with NOW, a hold-to-play fill)</td></tr>
+<tr><td>SCENE A, SCENE B, SCENE A⇄B</td><td>Switch the FX scene</td></tr>
+<tr><td>REVERB, DELAY, DIST</td><td>Turn the effect on / off</td></tr>
+<tr><td>PLAY, STOP, REC</td><td>Play / stop (like PLAY in the header), stop (also silences every sound still ringing, including sounds played from pads), and arm REC. Choosing one adds the ▶/■, ■ or ● symbol</td></tr>
+<tr><td>PAUSE</td><td>Pauses whatever is playing on the TRACK (ALL 16 TRACKS = every track); press again to continue from there (with PRESS set to WHILE HELD, it pauses only while held). Lit = paused. While paused, the sequence doesn't play that track, and hitting its pad drops the paused sound and starts from the top. For pausing BGM, or stopping a loop and bringing it back in a performance</td></tr>
+<tr><td>MIDI</td><td>Sends MIDI to external gear (see "MIDI parts" below). SEND: <b>NOTE</b> (press = note on, release / press again = note off; VALUE = velocity; CHORD for chords) / <b>CC</b> (press = VALUE, release / press again = 0) / <b>PROGRAM</b> (a program change when pressed)</td></tr>
+</table>
+<p>PRESS: <b>WHILE HELD</b> = only while pressed (returns to the previous state on release), <b>TOGGLE</b> = switches on each press. NAME sets a name of up to 10 characters (empty = automatic).</p>
+<table>
+<tr><th>Fader / knob CONTROLS</th><th>What it does</th></tr>
+<tr><td>FLT</td><td>Master filter (up = high-pass, down = low-pass)</td></tr>
+<tr><td>USER</td><td>Adds / subtracts a USER1–8 assignment (→ <a href="#macro">USER</a>). It adds up with the main fader's USER, and any number can move at once. <b>Edit USER…</b> opens the assignment screen. Use this to <b>move several tracks with one control</b> (+ Add up to 16 track × parameter × amount; PARAMETER and PERF VOL take one track)</td></tr>
+<tr><td>PERF VOL</td><td>Live volume. It sits on top of the track's own volume (SOUND volume) without changing it: <b>3/4 of the way up = 0 dB</b> (the mix as you set it), up to +6 dB at the top. Double-tap returns to 0 dB. Under TARGET, choose SELECTED TRACK, a fixed track or a synth part S1–S4. The position is saved with the project. Not applied to exports (RECORD captures it)</td></tr>
+<tr><td>GROUP</td><td>A group's level, pan, EQ or the knobs of its 3 effects (→ <a href="#groups">Groups</a>). The same values as in MIX → GROUP, saved with the project. Double-tap resets</td></tr>
+<tr><td>MIDI (external)</td><td>Sends MIDI to external gear. SEND picks the value format: <b>CC 0–127</b> (bottom = 0, top = 127) / <b>CC PAN</b> (center = 64, shown L64 – C – R63, for parameters with a center such as pan) / <b>PITCH BEND</b> (14-bit, center = 0) / <b>AFTERTOUCH</b> (channel pressure 0–127)</td></tr>
+<tr><td>PARAMETER</td><td>A single parameter. Under TARGET, choose SELECTED TRACK, a fixed track (17 parameters), a synth part S1–S4 (the knobs its sound uses) or FX / MASTER (13 parameters)</td></tr>
+</table>
+<p>ON RELEASE: <b>RETURN</b> = goes back when you let go (FLT and USER to the center, a parameter to its value before you touched it), <b>STAY</b> = stays. Faders jump to where you touch; knobs turn by dragging up / down (or left / right). Move slowly for fine steps; the faster you move, the bigger the change (up to 4×), so one flick goes end to end.</p>
+<h3>MIDI parts</h3>
+<p>Parts for running external synths, effects, lights and so on with DBR-1 as the master. Choose <b>MIDI</b> as a button's ACTION, or <b>MIDI (external)</b> under a fader's or knob's CONTROLS.</p>
+<ul>
+  <li><b>CHANNEL</b>: the channels to send on. <b>You can pick several</b> (tap a number to add or remove it, e.g. 1, 3 and 10 get the same message). <b>ALL</b> = all 16 (tap again to go back to 1 only). The last one can't be removed. The part shows the numbers, e.g. "CH 1,3,10" or "CH 1-4,10" (1 to 4 and 10); with four or more groups it shows "CH 1,3 +3" (three more).</li>
+  <li><b>CC NUMBER / NOTE / PROGRAM</b>: the number to send (0–127). Notes also show their name (60 = C4).</li>
+  <li><b>CHORD</b> (NOTE buttons): sends a chord. NOTE is the root; choose NOTE (single note) / OCT / 5 / MAJ / m / sus2 / sus4 / dim / aug / 7 / M7 / m7 / add9 / m9 (the same as a pad's MIDI). The settings list the notes it sends, and the button shows a name like "C4m7". Press = note on for every note, release = note off for every note, so one button plays a chord on an external synth. Notes above 127 are not sent.</li>
+  <li><b>SEND TO</b>: where to send. <b>You can pick several</b> (tap to add or remove, e.g. one control drives two synths at once). <b>MIDI OUTPUT</b> (default) = the device chosen as OUT in "MIDI…" (Settings… in the logo menu, or ≡ on phones). You can also pick any connected device per part. MIDI interfaces with several outputs list each port ("device · OUT 2"), so synth A can be on OUT 1 and effect B on OUT 2. If a part can't send (no output chosen, or the device is unplugged), its settings say so in red.</li>
+  <li>ON RELEASE RETURN: CC and AFTERTOUCH go back to the value before you touched them; CC PAN and PITCH BEND go back to the center (like a pitch-bend wheel).</li>
+  <li>Fader and knob positions are saved with the project (from 2.0.7). Opening a project restores the positions without sending them to the device (moving a control sends). The same value is not sent twice in a row.</li>
+  <li>These are sent separately from the sequence's MIDI output (OUTPUT CHANNEL in MIDI…), so you can play the sequence on an external instrument while turning knobs on another channel. Set MIDI clock to SEND to keep the gear at DBR-1's tempo.</li>
+</ul>
+<figure class="small"><img src="img/perform_midi.webp" alt="MIDI part settings"><figcaption>A MIDI button (NOTE, channel, note number, velocity)</figcaption></figure>
+<figure><img src="img/phone_perform.webp" alt="Performance screen on a phone"><figcaption>Phones: the PERF tab on the left</figcaption></figure>
+<div class="tip">MUTE, SOLO, scene and effect on / off on this screen count as playing, not editing: they are not added to the ↶ (undo) history, so a long performance never pushes out your edits, and a later ↶ leaves what you played as it is. Their state is saved with the project. Parameter changes can be undone like the usual knobs. Moving a parameter while recording (REC on, playing) records it as automation, just like a MIDI CC.</div>
+</section>
+
+<!-- ============================================================ -->
+<section id="pattern">
+<h2>8. Patterns and songs</h2>
+<div class="cols">
+<figure class="small"><img src="img/pattern_picker.webp" alt="pattern list"><figcaption>Tap the pattern number: the pattern list. Tinted numbers have content</figcaption></figure>
+<figure class="small"><img src="img/pattern_menu.webp" alt="Pattern menu"><figcaption>Long-press the pattern number</figcaption></figure>
+<div>
+<ul>
+  <li>There are 100 patterns (00–99). Each holds steps, velocities, length, swing, tempo, effect settings and automation (the kit is shared).</li>
+  <li>Changing the pattern while playing switches <b>at the end of the bar (pattern)</b> by default (the queued number is outlined). When stopped, it switches at once.</li>
+  <li><b>Pattern switch</b> in Settings… (logo menu; ≡ → Settings… on phones) sets when the change happens while playing (BAR / BEAT / NOW buttons). <b>BAR</b> (default) = at the end of the pattern, starting the next one from the top / <b>BEAT</b> = on the next beat / <b>NOW</b> = on the next 16th step. BEAT and NOW keep the playback position and only swap the contents, so the groove never breaks (if the next pattern is shorter, it wraps at its own length). Together with the PATTERN buttons on the performance screen, you can play live with patterns.</li>
+  <li>A long ONE SHOT sound plays to its end even after the pattern changes, keeping the pitch and other values set by its locks or lines. To stop it at the change, turn on <b>Cut sounds on switch</b> in the same Settings… (off by default; exports follow it too; TOGGLE tracks for backing music keep playing). To decide track by track, set the play mode in SOUND to <b>BAR</b>.</li>
+  <li>Long-press to copy / paste / clear a whole pattern. <b>Copy FX only / Paste FX only</b> copy just the effect settings (scenes A / B and sends) to another pattern, leaving its steps alone (↶ undoes it). <b>Copy drums only / Paste drums only</b> copy just the 16 drum tracks, and <b>Copy synths only / Paste synths only</b> just the synth parts S1–S4, to combine drums and synths from different patterns (the pattern you paste into keeps its length).</li>
+</ul>
+</div>
+</div>
+<h3>Song (SONG tab)</h3>
+<figure class="small"><img src="img/tab_song.webp" alt="SONG tab"></figure>
+<ul>
+  <li><span class="key">+ ADD</span> adds a row (pick the pattern from the pattern list; tap a row's pattern number to pick it again). Each row is “pattern × repeats” (up to 99 rows). ▲▼ reorder, ✕ deletes. On phones, each row also shows a small picture of the pattern's steps (tap it to open that pattern in SEQ).</li>
+  <li>With <b>PLAY: SONG</b>, PLAY plays the rows in order. The button next to it sets what happens at the end: <b>↻ LOOP</b> = back to the top and repeat (default), <b>→ ONCE</b> = play once and stop. This is saved with the project. Switching between PATTERN and SONG while playing stops playback.</li>
+  <li>While SONG is on, the play button in the header (the top row on phones) reads <b>▶ SONG</b> (purple). Demo songs load in SONG mode. The first time you edit a pattern in SONG mode, a hint appears once with a button to switch to PATTERN right there.</li>
+</ul>
+<div class="tip">Making a song: ① build patterns in SEQ (e.g. 00 = intro, 01 = chorus) → ② add rows in SONG and set how many times each repeats → ③ set PLAY to SONG and play it through with <b>▶ SONG</b> → ④ to fix a pattern, switch back to PATTERN and edit it while only that pattern plays.</div>
+<h3 id="songscreen">Song screen (tablet: SONG in the header)</h3>
+<figure><img src="img/song_screen.webp" alt="Song screen"><figcaption>The song rows on the left (each with a small picture of the pattern), the pattern list on the right. The playing row is green</figcaption></figure>
+<ul>
+  <li>Build the whole song on a wide screen. The top right shows the number of rows, the number of bars and the total time.</li>
+  <li><b>Tap a pattern in the list</b> on the right to add it to the end (colored numbers have steps).</li>
+  <li>Each row: the pattern number (with its name and bars; tap to pick another from the list) / a <b>small picture of its steps</b> (16 tracks; tap it to open that pattern in the sequencer and edit it) / <b>♪</b> audio (→ <a href="#audiotrack">Audio track</a>) / − ×repeats + / ▲▼ reorder / <b>⧉</b> duplicate below / ✕ delete.</li>
+  <li>While playing, the current row turns green, a bar along it shows how far it has played (repeats included), and the screen follows it. It is the same song as the SONG tab (edit it in either place).</li>
+</ul>
+<h3 id="audiotrack">Audio track (add vocals or live playing)</h3>
+<p>One track plays audio along with the song: a vocal file made in a singing-synthesis app, for example, or your own voice or instrument. The audio sits on the <b>rows of the song</b>. It plays when PLAY is SONG (not in PATTERN).</p>
+<ol>
+  <li>Lay out the song rows, then tap <b>♪ + AUDIO</b> on the row where the audio should start (tablet: the SONG screen in the header; phone: the SONG tab).</li>
+  <li>In <b>CLIP</b>, tap <span class="key">LOAD…</span> and pick an audio file (WAV, AIFF, MP3, M4A, OGG, FLAC). A-law and µ-law WAV files load as they are. Other compressed WAV files (ADPCM…) are converted by Android, and DBR-1 tells you so: play them once to check they sound right (some devices cannot read them; then save the file as a PCM WAV). A file for the whole song just goes on row 1; separate files for the verse or chorus can go on their own rows.</li>
+  <li><span class="key">▶ ROW n</span> plays from that row. If it is off, adjust <b>START</b> (works while playing): − = earlier (skips that much of the beginning), + = later, tap the value for 0.</li>
+</ol>
+<ul>
+  <li>Audio starts at the top of its row and plays on until it ends or a later row has its own (rows it runs through show <b>♪ →</b>). It moves with the row when you reorder or duplicate rows. ✕ removes it (↶ undoes).</li>
+  <li><b>REC</b> records while the song plays: choose IN (built-in mic or a USB device) and LEVEL, then <span class="key">● REC</span>. After a one-bar count-in the song plays from that row and records until STOP or the end of the song, and the take goes on that row. Recording again replaces it (↶ brings the earlier take back). Audio already on the track is silent while you record, and DBR-1 does not play your own voice back to you.</li>
+  <li>A take is placed by the time you heard the song. If it still feels early or late, adjust START; later takes start with the same value.</li>
+  <li><b>MIX</b> = volume, pan, MUTE, SOLO (plays only this track), REVERB / DELAY sends and EQ. <b>FX</b> = four effect slots (the same as a synth part → <a href="#synthsound">9</a>). Volume, pan and EQ are also in the mixer under SYNTH + AUDIO. The voice can also make a synth part speak (<b>VOCODER</b> in the part's 6 FX → <a href="#synthsound">9</a>). <b>HARMONY</b>, only in the audio track's FX, adds harmony voices to the singing in the song's key: it follows the voice's pitch and adds the 3rd, 5th and so on within the key (breaths and consonants get none). <b>VOICES</b> = 3RD UP / 5TH UP / 3RD+5TH / 3RD DOWN / 4TH DOWN / OCT DOWN / OCT UP / 3RD+OCT DN, <b>WIDTH</b> = left–right spread, <b>MIX</b> = harmony level (the voice itself stays). The key comes from <b>SCALE</b> in the synth piano roll (CHROM counts as major). The audio is read about 30 ms early to make up for the processing, so it stays on the beat.</li>
+  <li>More voice effects (only in the audio track's FX, 2.1.0): <b>PITCH</b> raises or lowers the voice while keeping its character (<b>PITCH</b> ±12 semitones, <b>FORMANT</b> = deeper / thinner voice at the same pitch, ±6, <b>MIX</b> = blend with the original; breaths and consonants pass as they are). <b>ROBOT</b> sings everything on one fixed note (<b>NOTE</b> C2–C5, <b>FORMANT</b>, <b>MIX</b>). <b>TUNE</b> pulls the voice to the nearest note of the key (<b>SPEED</b>: HARD = instant, the robotic effect; slower = natural correction; <b>AMOUNT</b> = how far it pulls; <b>MIX</b>; the key is the same SCALE as HARMONY). Each adds about 30 ms, which is made up by reading the audio early (more when you chain them).</li>
+  <li>It is included in exports (WAV, M4A and MP4 of the SONG), and STEMS gives it its own AUDIO file. The audio is saved inside the project, which makes the file larger.</li>
+</ul>
+<div class="note"><b>Decide the tempo first.</b> Audio is not stretched to the tempo, so make the vocal file at the same BPM as the song. If you change the BPM later, the audio still starts with its row but drifts after that.<br>Wear <b>headphones</b> when recording (with the speaker, the song is recorded too). Bluetooth headphones delay the sound a lot, so use wired ones.</div>
+<h3 id="automation">Automation (AUTO)</h3>
+<p>Volume, pan, filter, EQ, sends, effects, master volume and more can move within a pattern. On a tablet, tap <span class="key">AUTO</span> in the header; on a phone, open <span class="key">AUTO</span> on the left. Automation is saved with each pattern.</p>
+<figure><img src="img/automation.webp" alt="Automation"><figcaption>The parameter list on the left shows each line in small. Lines drawn with LINE and WAVE on the ind kick cutoff</figcaption></figure>
+<ul>
+  <li><b>Target</b>: pick it from the list: a row at the top on tablets, a column on the left on phones (the 8 tracks of the current bank and <b>FX / MASTER</b> = reverb, delay and distortion settings, master volume, master filter; "FX / MST" on phones).</li>
+  <li><b>Parameter list</b>: it is grouped into SOUND, FILTER, EQ, SEND and INSERT (plus MIDI = BEND, CC A, CC B on a pad with MIDI assigned, → <a href="#padmidi">MIDI</a>) (for FX / MASTER: MASTER — volume, master filter, sidechain depth and glue — REVERB, DELAY and DIST). Each row shows that parameter's lines and locks for the whole pattern in small, so you can see at a glance what moves. Tap to select.</li>
+  <li><b>Choose what to draw with the buttons at the top</b> (<b>FREE / LINE / WAVE</b> = lines, <b>LOCK</b> = locks):
+    <ul>
+      <li><b>LOCK</b>: tap = lock that step to the height you touched (parameter lock). Swipe to lock every step your finger passes.</li>
+      <li><b>FREE / LINE / WAVE</b>: swipe in any direction to draw a line. A tap draws just that point.</li>
+      <li>With either, <b>hold (it vibrates), then swipe</b> to erase locks and lines where you swipe.</li>
+      <li>The one you are not drawing is shown faint, so locks and lines stay easy to tell apart. Where a step has both, the lock wins.</li>
+      <li><b>Pinch with two fingers</b> to zoom the drawing area sideways (up to 6×; the zoom shows at the bottom left). While zoomed, move two fingers sideways to scroll. Handy for fine spots such as locks on 1/64 synth notes.</li>
+    </ul></li>
+  <li><b>Locks</b>: on a track, a locked hit plays with that value, and it holds until the next hit (or lock); hits without a lock go back to the normal value. For FX / MASTER, a lock lasts for that step only.</li>
+  <li><b>Sounding notes follow too</b>: pitch, decay and end (start when reversed) change not only at the start of a note but while it is still sounding, following lines, locks and knob moves (draw a line over a long sound and its pitch glides as it plays). Moving end before the current position stops the note with a short fade.<br><small>With lines and knob moves, pitch also takes values between semitones, so it glides smoothly. Locks snap to whole semitones, so use a lock when a step needs an exact note. With LOCK on pitch, the bars snap to semitone steps too, and faint lines mark each semitone.</small></li>
+  <li><b>Lines</b>: where you drew, the line's value is used; elsewhere the normal value (dotted line). The strip at the very bottom of the drawing area is below 0: touching it still gives 0 (so you can draw 0 even on devices where a swipe up from the screen edge goes home). Each step has 8 points, smoothly joined. Three shapes:
+    <ul>
+      <li><b>FREE</b> = follows your finger.</li>
+      <li><b>LINE</b> = a straight line from where you touch to where you let go (fades, a filter that slowly opens).</li>
+      <li><b>WAVE</b> = a waveform. Drag sideways for its length; it moves between the height where you touched and your finger's height. With WAVE selected, a second row shows the shape (SIN / TRI / SAW / SQR) and one cycle (1/32 to 1 BAR, 1/8T = eighth-note triplets). Great for wobble bass, tremolo and auto-pan.</li>
+    </ul>
+    LINE and WAVE redraw as you move until you let go (starting again from the line as it was before).</li>
+  <li>1–4 switch the page shown (shown when the pattern is longer than 16 steps; FOLLOW reads "FLW" on phones). With <b>FOLLOW</b> on, the page follows the playback position (it is the same setting as FOLLOW in SEQ: switching either one changes both; the page stays put while you are drawing).</li>
+  <li><b>⋯</b>: "Clear (parameter name)" removes all locks and lines of the selected parameter. <b>KNOB REC</b> is here too: with <span class="key">REC</span> on and playing, moving an on-screen control (or a MIDI CC) records the movement. DRAW (default) = as a line, LOCK = as a lock on the nearest step. OFF = don't record; the control changes the value as usual. While recording, the normal value is left unchanged.</li>
+  <li><b>Phones</b>: <b>FULL</b> at the top right hides the top buttons and the left tabs so you can draw on almost the whole screen. In full screen, ▶ / ■ (play / stop) and <b>EXIT</b> appear at the top right. The device Back button also leaves full screen.</li>
+  <li>Priority: a control you are moving now &gt; lock &gt; line &gt; normal value (the main fader's USER adds to or subtracts from the result).</li>
+  <li>Undo (↶) works. CLEAR in the header clears locks along with the steps and keeps lines.</li>
+</ul>
+<div class="tip">While playing, the values moved by automation also show on the SOUND, FILTER and FX knobs, the mixer's pan, EQ and faders, and the master filter fader. If the screen feels slow on a less powerful device, turn <b>Animate automation</b> OFF in Settings… (logo menu; ≡ → Settings… on phones) to stop only the display (the sound does not change; saved per device).<br>Locks work much like Elektron's parameter locks. On a track with its own length (polyrhythm), DRAW positions follow that track's steps.</div>
+</section>
+
+<!-- ============================================================ -->
+<section id="synth">
+<h2>9. Synth tracks (SYN)</h2>
+<p>Besides the 16 rhythm tracks there are <b>4 synth parts (S1–S4)</b> for melodies, bass lines and chords. Open them with <b>SYN</b> in the header (tablet) or the <b>SYNTH</b> tab on the left (phone). Choose S1–S4 in the top row and switch between <b>NOTES</b> (writing notes) and <b>SOUND</b> (sound design). When you come back from another screen, it reopens where you left off (such as the SOUND page you were on). Each part has one sound and mixer setting for the whole project; its notes are stored per pattern (switching patterns switches the notes too).</p>
+
+<h3 id="synthnotes">Writing notes (NOTES)</h3>
+<figure><img src="img/synth_piano.webp" alt="Synth track piano roll"><figcaption>The SYN screen: parts and pages on the top row, the piano roll (keys on the left, time across) and the tools on the right</figcaption></figure>
+<figure><img src="img/synth_step.webp" alt="Step input"><figcaption>STEP input: the notes entered on top, then the STEP length and TIE / REST / CHORD and more; play the keys to enter notes</figcaption></figure>
+<ul>
+  <li><b>PIANO</b> (piano roll): keys on the left (tap to hear), time across (one page = one bar; the ruler shows bar.beat). Tap a cell to add or remove a note (its start snaps to GRID), drag a note to <b>move</b> it to another pitch or position (sideways in GRID steps), drag its <b>right edge</b> to change its length, long-press for velocity, SLIDE and ACCENT. Drag up or down on the keys or empty cells to scroll the range; ▲▼ on the right move one octave (with FOLD, one scale's worth of notes). Pinch sideways with two fingers to zoom in and out along time (1–8×, handy with a fine GRID); while zoomed, move left and right with two fingers or by dragging sideways on empty cells. Tap the zoom level at the top left to go back to 1×.</li>
+  <li>Two tools sit below ▲▼ and ⋯ in the right-hand column (press again to go back to normal note entry; while one is on, the grid has a border in the part color): the <b>eraser</b> removes the note you tap and every note your finger passes over (one stroke = one ↶). <b>Select</b> (dotted box and arrow): drag across empty cells to box notes in, tap a note to add or remove it, tap an empty cell to clear the selection. Drag a selected note to move them all (sideways in GRID steps, up and down by row); the buttons at the bottom right do <b>◀ ▶</b> = shift by one GRID, <b>▲ ▼</b> = a semitone, <b>COPY</b> = copy, <b>DUP</b> = repeat the selected notes once right after the selection, <b>PASTE</b> = press it, then touch the grid: a see-through copy follows your finger and is pasted where you let go, starting on the GRID (pitches stay the same; you can paste on another page, part or pattern, and the pasted notes stay selected so you can move them right away), <b>DEL</b> = delete. While notes are selected, VEL, QUANTIZE and TRANSPOSE in the tools change only those notes. With these tools, dragging on empty cells doesn't scroll the range: drag the keys or use ▲▼.</li>
+  <li>Tools on the right (on a phone, open them with ⋯ in the right-hand column): <b>GRID</b> (1/64–1/2), <b>LENGTH</b> (length of new notes, 1/64–1 BAR), <b>VEL</b>, <b>QUANTIZE</b> (snap note starts to GRID), <b>SCALE</b> (key and scale: rows outside the scale are dimmed, <b>FOLD</b> shows only scale notes; the notes themselves don't change. <b>SHARED</b> = shared by all patterns, <b>PATTERN</b> = a scale for this pattern only, for example where the key changes) and <b>TRANSPOSE</b>. Positions and lengths go down to 1/64.</li>
+  <li><b>STEP</b> (step entry): press a key to put a note at the cursor and move on by STEP (1/64–1/2). Hold keys together for a chord. With <b>CHORD</b> on, keys don't move the cursor, so you can add notes to the same cell one at a time (press a key again to remove it); <b>NEXT ▶</b> moves on. <b>TIE</b> = extend the previous note, <b>REST</b> = a rest, <b>DEL</b> = remove the note at the cursor, SLIDE / ACC. The row of cells above covers the whole part: scroll it sideways to see later bars (16 cells are visible; it follows the cursor when the cursor moves off screen). Bar numbers mark the start of each bar, and the line above shows the visible range, the cursor and the length of the part.</li>
+  <li>With <b>REC</b> on and the sequencer playing, what you play on the keys or a MIDI keyboard is recorded at 1/64 positions (corrected for the output latency). Undo with ↶.</li>
+  <li><b>⋯</b> in the top row: <b>Copy part / Paste part</b> (notes, length and automation lines, not the sound), <b>Repeat steps…</b> (copy a range several times; the same screen as in <a href="#track">3</a>, turn NOTES off to copy only the lines), <b>STEPS</b> (1/16 / 1/16T / 1/8T; a triplet part has 24 / 12 cells per bar and existing notes move to the nearest position in time), <b>PART LENGTH</b> (a length of its own = polyrhythm; PAT = follow the pattern; triplet parts always follow the pattern), <b>Rename…</b> (the part name) and <b>Clear</b>.</li>
+  <li><b>LEN</b> and the <b>page numbers</b> in the top row: LEN sets the pattern length (up to 64 steps; the drums share it). <b>Long-press a page</b> for ▶ Play from here, ↻ Loop this page (drums and synths repeat together) and Copy / Cut / Paste / Clear of <b>that page of this part only</b>. You can paste into another page, part or pattern. The same buttons are in the LEN menu. On a narrow phone, swipe the row sideways to reach LEN.</li>
+</ul>
+
+<h3 id="synthsound">Making the sound (SOUND)</h3>
+<figure><img src="img/synth_preset.webp" alt="Preset list"><figcaption>The PRESET ▾ list: filter by type, tap to load and hear it</figcaption></figure>
+<p><b>PRESET ▾</b> (top of the left column): pick from 137 built-in sounds (BASS / LEAD / BRASS / STRINGS / PAD / CHOIR / KEYS / METAL = bells and metallic tones / PLUCK / MORPH = wavetable sounds that change shape / ARP / FX). Tap one to load and hear it; the list stays open so you can try the next (undo with ↶; the mixer, MIDI and part name stay as they are). Type a name at the bottom and tap <b>SAVE</b> to keep the current sound under <b>USER</b> (stored on the device; × deletes). The last preset you loaded is shown under the button. In the list the current sound has a <b>✓</b> (also shown at the top as “Now”), and the list opens scrolled to it. Type in <b>🔍 Search name</b> at the top right to filter by name (× clears).</p>
+<p><b>🎲 RANDOM</b> (under PRESET ▾): randomizes the sound-shaping parts (OSC / FM, FILTER, AMP, LFO) within musically useful ranges and plays a test note. Each tap gives a new sound (undo with ↶). The engine (ANALOG / FM / SAMPLE), VOICE, ARP, FX and mixer stay as they are. Keep a sound you like with SAVE in PRESET ▾.</p>
+<p>Go through the numbered pages in order and you build a sound the way synth textbooks teach it (you can also pick a page from the flow at the top; <b>NEXT ▶</b> goes on, <b>KEYS</b> shows a keyboard to try it; tap <b>VEL</b> next to it to play at 30 → 64 → 100 → 127, so you can hear velocity settings such as VEL→FLT). Every page has a picture on the left (waveform, filter curve, envelope…) and the settings on the right.</p>
+<table>
+<tr><th>Page</th><th>What it does</th></tr>
+<tr><td>1 OSC / FM / SAMPLE</td><td><b>ENGINE</b> picks the kind of sound source. <b>ANALOG</b> = two waveforms (SAW / SQR / TRI / SIN / PULSE / SUPER = seven stacked saws / WT = wavetable) plus noise, mixed (the second can be detuned in semitones and cents; PW = pulse width; DETUNE / SPREAD for SUPER). <b>SUB</b> adds a square wave one octave below OSC 1 (two octaves with <b>SUB OCT</b>) for weight. <b>DRIFT</b> puts each note slightly out of tune and lets pitch and filter wobble a little, like an analog synth. <b>OSC MOD</b>: <b>SYNC</b> (OSC 2 restarts with each OSC 1 cycle; raise OSC 2’s SEMI or PITCH ENV for the classic sync lead), <b>RING</b> (mixes in OSC 1 × OSC 2 for metallic, bell-like tones) and <b>PITCH ENV</b> (the filter envelope moves the pitch, ±24 semitones; <b>ENV TO</b> = OSC 2 only or BOTH). SYNC works when OSC 2, RING when both oscillators are SAW / SQR / TRI / SIN / PULSE. <b>WT</b> reads a table of gradually changing waveforms (a wavetable), and <b>POSITION</b> picks where in the table to play. Use one of 12 built-in tables (BASIC / PWM / HARMONIC / VOWEL / SYNC / FM / FOLD / ORGAN / GROWL / COMB / DIGITAL / SPECTRAL) or your own WAV with <b>LOAD WAV…</b> (cycles of 2048 samples in a row; a clm chunk sets the cycle length; up to 64 cycles). There is one table per part: when OSC 2 is set to WT it reads the same table as OSC 1. With OSC 2’s <b>LINK</b> on (the default) it also uses OSC 1’s POSITION; turn it off to give OSC 2 its own <b>POSITION</b> (shown as a thin line in the table picture). ENV→POS and the LFO move both by the same amount; a WT POS automation line moves OSC 1. Move POSITION with <b>ENV→POS</b> (its own envelope), the LFO target <b>WT POS</b>, an automation line <b>WT POS</b>, <b>KEY &gt; POS</b> (key position: with +, higher notes move further into the table, the full amount two octaves above C4) or <b>VEL &gt; POS</b> (velocity: with +, softer notes move back; 127 leaves it as it is). <b>READ</b> = how the table is read: <b>SMOOTH</b> (blends neighbouring cycles), <b>STEP</b> (switches to the nearest cycle without blending, so moving POSITION sounds stepped and grainy, like classic wavetable synths) or <b>LO-FI</b> (STEP plus rougher cycles; <b>BITS</b> = 8, 6, 4, 3 or 2, lower is harsher). The POSITION envelope is <b>ADSR</b> or <b>STEPS</b>: with STEPS you set a time (<b>TIME</b>) and a level (<b>LEVEL</b>) for each step (<b>STEPS</b> = 1 to 8), and it moves in straight lines from 0 through them. Tap a point in the picture to pick a step and drag up or down to set its level. <b>LOOP</b> = <b>OFF</b> (stops at the last step's level), <b>HOLD</b> (repeats steps <b>FROM</b> to <b>TO</b> while the key is held, then goes on to the steps after them) or <b>FREE</b> (keeps repeating after you let go). The repeating part is shaded in the picture. <b>FM</b> = four operators modulating each other (8 algorithms; RATIO, FINE, LEVEL, ATTACK, DECAY and SUSTAIN for each, FEEDBACK, VEL &gt; MOD, CAR ENV). <b>RATIO</b> moves in steps (1/4 below 1, 1/2 above), <b>FINE</b> goes between the steps (finer near the middle: a small shift gives a beating, a large one a metallic, bell-like ratio). <b>VEL &gt; MOD</b> = how much velocity changes the modulation depth (higher = soft notes rounder, hard notes brighter; 0 = velocity does not change it). <b>DEPTH</b> = a multiplier for how deeply the operators modulate each other (×1 to ×4; ×1 = standard, higher gives harder, more metallic overtones; FEEDBACK is not affected). <b>ATTACK</b> = the operator's attack (AMP at the far left = the same as AMP's A). A slower modulator makes the sound start round and brighten afterwards. With <b>CAR ENV</b> on, the carriers (the operators you hear) also use their own ATTACK, DECAY and SUSTAIN (AMP still applies on top of them). With it off, only AMP shapes them, as before. Because each carrier can fade differently, you can build a bell's short attack and long ring separately. Each algorithm button shows a small picture of its routing. In the diagram, the operators you hear (carriers) are filled boxes leading down to OUT; the modulators are outlined boxes that modulate the box their arrow points to. A thicker, brighter line means stronger modulation (its level). Tap a box to select that operator. <b>SAMPLE</b> = a recorded sound or file played at the pitch of the keys (→ “SAMPLE” below)</td></tr>
+<tr><td>2 FILTER</td><td>Filter type (LP / HP / BP…), CUTOFF, RESO, an envelope (ADSR) and its amount (ENV AMT, also negative), KEY TRACK (higher notes open it) and VEL (harder notes open it) and <b>DRIVE</b> (distortion before the filter; it also works with the filter OFF)</td></tr>
+<tr><td>3 AMP</td><td>The volume envelope (ATTACK / DECAY / SUSTAIN / RELEASE)</td></tr>
+<tr><td>4 LFO</td><td>Slow movement: the wave (SINE / TRI / SAW = rising / RAMP = falling / SQR / S&amp;H = a random value each cycle), RATE, DEPTH and the target (PITCH = vibrato / CUTOFF = wah / AMP = tremolo / PW / WT POS = wavetable position). PW can be chosen only when a PULSE wave is used, WT POS only with WT. The mod wheel of a MIDI keyboard adds to LFO 1’s DEPTH (with the target OFF it adds vibrato). There are two LFOs, <b>LFO 1</b> and <b>LFO 2</b> (with the same target, their movements add up). <b>SYNC</b> = <b>HZ</b> (speed set by RATE) or <b>TEMPO</b> (<b>LENGTH</b> = one cycle from 1/32 to 4 bars; it follows the BPM and lines up with the bar while playing). LFO 1 also has <b>DELAY</b> (fades in after each note starts, 0–5 s) and <b>KEY SYNC</b> (restarts with each note)</td></tr>
+<tr><td>5 VOICE</td><td>POLY (how many notes at once) / MONO (one note; GLIDE slides between notes, and notes with SLIDE are joined), <b>BEND</b> (how far the pitch bend of a MIDI keyboard goes, 0 to ±24 semitones) and <b>ARP</b> (arpeggiator: plays the held chord UP / DOWN / UP-DN / RAND / ORDER / CHORD at 1/4–1/32 over 1–4 octaves, GATE = note length, HOLD = keep going after you let go; in time with the tempo while playing. An arpeggio held by notes in a pattern stops when another pattern takes over; one held from the keys keeps going)</td></tr>
+<tr><td>6 FX</td><td>Four effect slots. EFFECTS (COMP / CHORUS / PHASER / WAH / SWEEP / CRUSH / FLANGE / <b>DIST</b> = distortion / <b>EQ</b> = LOW, MID and HIGH ±12 dB / <b>WIDTH</b> = stereo width / <b>ENSEMBLE</b> = string-machine thickness / <b>DRIVE</b> = a rough distortion for acid basses: the low end stays clean and the filter's resonance is pushed hard, so turning the cutoff changes the bite a lot. MODE turns from A (warm) through B (harder clipping) and C (biting mids) to D (wildest), blending in between; DIST is the smoother, even one / <b>VOCODER</b> = makes this part speak or sing with the voice on the AUDIO track: play chords and the voice shapes them band by band. The part is silent while no voice plays. FORMANT = deeper / thinner voice (±12 semitones), CONSONANT = clearer words. The vocoder still hears the voice when you turn the AUDIO track down in MIX, so you can hear only the vocoder) and 9 FUN effects: <b>GATE</b> (chops the volume with a 16-step pattern), <b>AUTO PAN</b> (left–right in time), <b>STUTTER</b> (now and then repeats a short slice at the start of a beat), <b>TAPE STOP</b> (slows to a stop at the bar end), <b>REVERSE</b> (now and then plays the last bit backwards), <b>VOWEL</b> (a vowel filter), <b>RESONATOR</b> (rings at a note), <b>RING MOD</b> (metallic tones) and <b>LO-FI</b> (tape wobble and muffle). <b>MOVE</b> changes their order (the order changes the sound), BYPASS switches one off for a moment. A picture, a description and tips are shown for the chosen effect</td></tr>
+<tr><td>7 OUTPUT</td><td>Volume, PAN, 3-band EQ, sends to REVERB / DELAY (the same master effects as the rhythm tracks; the same knobs are also at the top right of the 6 FX page. If you raise a send while REVERB / DELAY is OFF in the FX tab, it tells you and shows a button to turn it on), the <b>OUTPUT</b> it goes to (with a USB device that has more than 2 outputs, → <a href="#multiout">Multi-out</a>) and MIDI (→ “MIDI” below)</td></tr>
+</table>
+
+<figure><img src="img/synth_sound.webp" alt="1 OSC page"><figcaption>SOUND, page 1 OSC. Go through the numbered pages or the flow chart on top, and play the keys at the bottom to hear it</figcaption></figure>
+<figure><img src="img/synth_fx.webp" alt="Effect slots"><figcaption>6 FX: four slots for EFFECTS and FUN effects such as GATE (here Bounce Sequence S2 = GATE → CHORUS)</figcaption></figure>
+
+<h3 id="synthsample">SAMPLE (recorded sounds and multisamples)</h3>
+<ul>
+  <li><b>CHOOSE… / CHANGE…</b> opens the sound browser (→ <a href="#soundbrowser">5</a>) with “→ S1 SAMPLE”; tap a name to use that sound. Its original pitch (<b>ROOT</b>) is filled in from the KEY you set, the note name of a built-in sound or the detected pitch (fix it with −12 / − / + / +12 if needed). From there, <b>● Record…</b> and <b>✦ Generate…</b> put what you record or make into this part with “Use on S1 SAMPLE”.</li>
+  <li><b>START</b> (where playback begins) and <b>LOOP</b> (when ON, LOOP IN–OUT repeats so the sound lasts as long as you hold the key). Lines on the waveform show them.</li>
+  <li><b>MULTI: FILE… / FOLDER…</b> loads an instrument with different sounds across the keyboard (a multisample): SFZ, Decent Sampler or MPC keygroup programs (.xpm) (a folder or ZIP), SoundFont (.sf2), or a folder or ZIP of <b>sound files with note names</b> (“Piano C3.wav”, “Piano F#3.wav”…; middle C = C4, and the key ranges are set for you). If the file holds several instruments, pick one from the list. Each sound becomes a “zone” with its own key range, original pitch and velocity range (up to 128 per part), drawn in the strip at the top.</li>
+  <li><b>EDIT ZONES…</b> adjusts the zones one by one: ROOT (original pitch), LOW KEY / HIGH KEY (key range), VEL MIN / VEL MAX (velocity range), LEVEL and FINE; ▶ plays it and Remove takes it out. <b>AUTO RANGE</b> divides the keyboard again between the ROOTs of all zones and fills gaps in the velocity ranges (velocity layers are kept).</li>
+  <li><b>Memory limit</b>: the sounds of one part can use up to 64 MB in all (the amount in use is shown next to EDIT ZONES…). A larger instrument is loaded with fewer zones, chosen so the whole keyboard still plays, and a message tells you how many were kept. The sounds are stored in the project file too, so saving takes longer with a large instrument.</li>
+</ul>
+
+<h3 id="synthmidi">MIDI, automation and export</h3>
+<ul>
+  <li><b>MIDI IN</b> (MIDI on page 7 OUTPUT): the channel each part listens to (by default S1–S4 = ch 2–5, separate from the drums on ch 10; if IN CH in MIDI… is set to one of 2–5, that channel stays with the rhythm tracks and the part’s IN is OFF by default). A MIDI keyboard on that channel plays the part, and REC records it. Pitch bend and the mod wheel work too (these two are not recorded).</li>
+  <li><b>MIDI OUT</b>: the channel each part sends on, and where to: <b>SEND TO</b> (MIDI OUTPUT = the OUT device in MIDI… / a port of a connected device; remembered on this device. While the chosen device is not connected, nothing is sent). Sequenced notes go out with their length; keyboard notes send a note off when released. With ARP on, the arpeggiated notes are sent. <b>MIDI ONLY</b> = silent inside DBR-1, playing only your external synth (the arpeggiator still runs).</li>
+  <li><b>CC</b>: move a part's sound with external knobs (the numbers are in the SYNTH column of MIDI… → CC MAP…, or use LEARN). With TARGET on SELECTED TRACK, a part reacts to CCs on its IN channel and, while the SYN screen is open, to CCs on the IN CH of MIDI…. With CH 1-16 = TRACKS, only the items in the SYNTH column work, on the part's IN channel. With CC: SEND on, knobs you move are sent to the part's MIDI OUT.</li>
+  <li><b>Performance screen</b> (→ <a href="#performscreen">7</a>): choose S1–S4 for MUTE / SOLO, <b>SYNTH FX</b> (slot on / off) and <b>SYNTH SOUND</b> (engine, wave, wavetable, FM algorithm) buttons, and for PARAMETER faders and knobs. The main fader's <a href="#macro">USER</a> can move a part's knobs too.</li>
+  <li><b>Mixer</b>: the switch <b>BANK A / B</b> | <b>SYNTH + AUDIO</b> (SYN + AUD on phones; the one you are looking at is filled) at the top right of MIX shows strips for S1–S4 (volume, pan, EQ, meter, S / M; the same values as page 7 OUTPUT).</li>
+  <li><b>Automation</b>: S1–S4 are targets on the AUTO screen (→ <a href="#automation">8</a>). Draw lines for volume, pan, the filter and the sends, and also for ENV AMT, the envelopes, FM RATIO / LEVEL, the LFO, GLIDE, the knobs of the effect slots and more (FREE / LINE / WAVE). With <b>LOCK</b> you set a value per note: a thin bar stands at each note's start (also at 1/64 positions); tap or drag near a note to set it to that height (a chord's notes on the same start change together). The value comes in when that note plays and lasts until the next note (a note without a lock goes back to the original value). Moving or copying a note takes its lock along. Long-press and drag to erase. The list shows what the current sound uses. With <b>REC</b> on and the sequencer playing, moving these knobs in the sound designer or the mixer records the movement as a line. While playing, knobs with a line follow it.</li>
+  <li><b>Export</b> (→ <a href="#save">11</a>): WAV, M4A and MP4 include the synth parts. STEMS gives one file per part, and a MIDI file has the part's notes at their pitch and length (one track per part in Type 1). With ARP on, the arpeggiated notes are written.</li>
+</ul>
+<div class="tip">How many notes can sound at once depends on each part's POLY and on a device-wide limit, set with <b>Max synth voices</b> in Settings… (AUTO = from the speed of the device, 24 on devices with only power-saving cores / 16 / 24 / 32 / 48 / 64). SUPER (seven saws), FM and layered multisamples are heavier; if the sound breaks up on a slower device, lower this limit or POLY.</div>
+</section>
+
+<!-- ============================================================ -->
+<section id="tempo">
+<h2>10. Tempo</h2>
+<figure><img src="img/bpm_slider.webp" alt="BPM slider"><figcaption>Tap BPM for the slider</figcaption></figure>
+<ul>
+  <li><b>Tap BPM</b>: slider (20–300), with −1 / +1 for fine steps.</li>
+  <li><b>Long-press BPM</b>: type a number.</li>
+  <li><b>TAP</b>: tap a few times with the beat to set the tempo (resets after 2 seconds).</li>
+</ul>
+<h3>Tempo per pattern (TEMPO: PATTERN / GLOBAL)</h3>
+<p><span class="key">TEMPO</span> below the slider chooses how the tempo is kept.</p>
+<ul>
+  <li><b>PATTERN</b> (default): each pattern has its own tempo. Changing BPM sets the current pattern's tempo, and switching patterns switches the tempo too (while playing, at the switch point set by Pattern switch in the menu, and row by row in SONG). Undo (↶) brings tempo changes back.</li>
+  <li>A pattern with nothing in it yet keeps the tempo from before, and remembers the tempo when you first add a note.</li>
+  <li><b>GLOBAL</b>: one tempo for every pattern — for live sets where switching patterns should not change the tempo. Going back to PATTERN restores each pattern's tempo.</li>
+  <li>While receiving MIDI clock (RECEIVE), the tempo follows the connected device.</li>
+</ul>
+</section>
+
+<!-- ============================================================ -->
+<section id="save">
+<h2>11. Saving, loading and sharing</h2>
+<div class="tip">Your work is saved automatically on the device (about 3 seconds after each edit and when you leave the app) and comes back the next time you open the app. Use SAVE to keep a copy as a file or to move it to another device.</div>
+<table>
+<tr><th>Type</th><th>Contains</th><th>File</th></tr>
+<tr><td>Project</td><td>All 100 patterns, kit, BPM and song (including sounds you loaded)</td><td>.dbrproj</td></tr>
+<tr><td>Pattern</td><td>The current pattern (no kit)</td><td>.dbrpatt</td></tr>
+<tr><td>Kit</td><td>Sounds and settings of the 16 tracks</td><td>.dbrkit</td></tr>
+</table>
+<h3>The first time</h3>
+<p>Choose a save folder once. DBR-1 creates a <b>DBR-1</b> folder inside it (Projects / Patterns / Kits / Samples, and Sounds once you save a sound).</p>
+<div class="cols">
+<figure><img src="img/folder_intro.webp" alt="Folder intro"><figcaption>1. Press Choose folder</figcaption></figure>
+<figure><img src="img/folder_picker.webp" alt="Folder picker"><figcaption>2. Open a folder such as Documents and tap “Use this folder”</figcaption></figure>
+<figure><img src="img/folder_allow.webp" alt="Allow access"><figcaption>3. Tap “Allow”</figcaption></figure>
+</div>
+<h3>Saving</h3>
+<figure><img src="img/save_dialog.webp" alt="Save dialog"></figure>
+<p>SAVE → choose a type, then press <span class="key">Save</span> (you can keep the suggested name). If a file with the same name exists, you are asked before it is overwritten. <span class="key">Other location…</span> opens Android's save screen, so you can save straight to Google Drive or other cloud storage. <span class="key">Save &amp; Share</span> saves the file and then opens Android's share screen, so you can send a project or kit to a friend by email, Google Drive, Quick Share and so on. To open a file you received, tap it in your file manager, chat app or Google Drive and choose DBR-1 (or share it to DBR-1): projects, patterns, kits, sounds and performance layouts open after the usual confirmation. You can also save it on your device and use LOAD → type → <span class="key">Other location…</span>.</p>
+<p>Names can use any language and emoji. Characters that file names cannot hold (<b>\ / : * ? " &lt; &gt; |</b>) become "_", and spaces and dots at either end are removed. Names that differ only in upper/lower case count as the same file, so you are asked before overwriting.</p>
+<h3>Loading and sharing</h3>
+<figure><img src="img/load_list.webp" alt="Load list"></figure>
+<ul>
+  <li>LOAD → choose a type to see the files in the folder, newest first. Press <span class="key">Load</span> on a row (or tap the name) to open it. In the confirmation, <span class="key">Load</span> replaces what is in the app with the file's contents; the file itself is not changed.</li>
+  <li><span class="key">Share</span> sends the file by email, Drive, messages and so on. <span class="key">✕</span> deletes it (with confirmation).</li>
+  <li><span class="key">Change folder</span> picks another save folder. <span class="key">Other location…</span> opens a file from anywhere, including the cloud. When you change the folder and the old DBR-1 folder has files, you are asked whether to move them: <b>Move</b> moves everything (subfolders too) into DBR-1 in the new folder, <b>Don't move</b> leaves them where they are, <b>Cancel</b> keeps the old folder. A file whose name is already used in the new folder is not overwritten and stays in the old folder. Pick the DBR-1 folder or the folder above it; if you pick a folder inside DBR-1, such as Projects, you are asked to choose again.</li>
+  <li>Files you sort into subfolders with a file manager also appear in the lists, with the subfolder shown under the name (up to 4 levels; folders whose names start with “.” are skipped). New files are always saved directly in each folder.</li>
+  <li>Copy WAV files from a computer into <b>DBR-1/Samples</b>, then load them from the USER tab of SOUND → SOUNDS….</li>
+</ul>
+<h3>Export (audio, video and MIDI; share on social media and messages)</h3>
+<p>SAVE (≡ on phones) → <b>Export / record video…</b> turns your music into an audio, video or MIDI file.</p>
+<figure class="small"><img src="img/export_dialog.webp" alt="AUDIO EXPORT dialog"><figcaption>Choose WHAT and FORMAT, name the file and export (RECORD uses Start recording)</figcaption></figure>
+<table>
+<tr><th>WHAT</th><th>Contents</th></tr>
+<tr><td>PATTERN</td><td>The current pattern ×1 to ×16, rendered much faster than real time</td></tr>
+<tr><td>SONG</td><td>The SONG tab from the first row to the last</td></tr>
+<tr><td>RECORD</td><td>Records exactly what you hear (pads, ROLL, REV and the filter included). While recording, stop with <span class="key">■ STOP</span> at the top left (in place of ≡ on phones). Up to 10 minutes. <b>With MP4 VIDEO it becomes a screen recording</b>: the DBR-1 screen plus a circle where your fingers touch (1280 wide, 30 fps). The STOP bar and dialogs are not recorded. When it finishes, <b>Discard</b> deletes the saved file and <b>↻ Retake</b> deletes it and records again with the same settings (the same goes for PATTERN / SONG screen recordings)</td></tr>
+<tr><td>PLAY (with RECORD)</td><td><b>FREE</b> (default) = from ● Start recording until STOP (you start the sequence) / <b>PATTERN</b> = the current pattern starts from the top with the recording, stops after LOOPS passes, and 3 s of tail is recorded / <b>SONG</b> = the song plays from the top to the end, then 3 s of tail. Unlike export this runs in real time, so external gear played by DBR-1's MIDI is recorded too (INPUT). The last notes ring out instead of being cut</td></tr>
+<tr><td>INPUT (with RECORD)</td><td>Also records an input such as an audio interface (OFF / the device, CH = which channels). When DBR-1 plays an external instrument over MIDI, its sound is lined up in time with DBR-1's own (using DBR-1's output delay and MIDI… OFFSET). ALIGN = fine timing of the input (−100 to +100 ms; + moves the input earlier, for an instrument that responds late). LEVEL = how loud the input is in the mix (AUTO, the default, matches the input's average level to DBR-1; or 0 to +24 dB); the mix is turned down if it would clip. Two files are saved: the mix (in the chosen format) and a ZIP of separate WAVs (<b>name_parts.zip</b> = dbr1.wav and input.wav, same length and start) so you can rebalance them in a DAW. DBR-1 does not play the input back; listen through your interface's direct monitor. With an input, recording (and PATTERN / SONG playback) starts about 0.6 s after REC, so the input has settled after opening</td></tr>
+</table>
+<div class="note">An exported file starts right on the first sound. Phone and tablet players sometimes fade in briefly when playback starts, so the very first sound may seem a little quieter. The file itself has it at full level, as you can see in a DAW or waveform editor.</div>
+<table>
+<tr><th>FORMAT</th><th>Best for</th></tr>
+<tr><td>WAV</td><td>Uncompressed (16-bit stereo). Editing in a DAW. For PATTERN / SONG, <b>RATE</b> picks 48 kHz or 44.1 kHz to match your DAW project (STEMS too)</td></tr>
+<tr><td>M4A</td><td>AAC 256 kbps. Small files for LINE, Discord, email and cloud storage</td></tr>
+<tr><td>MIDI</td><td>Standard MIDI file (PATTERN / SONG only), for carrying on in a DAW or another drum machine. Note numbers follow NOTES in MIDI… (PADS 36–51 / GM DRUMS). Swing and per-track lengths are included; muted tracks (or non-solo tracks while soloing) are left out. The time signature comes from the pattern length (multiples of 16 = 4/4, 12 = 3/4, 14 = 7/8, 20 or 40 = 5/4, and so on, changing where the pattern changes).<br>If some tracks <b>change pitch with locks or lines</b>, DBR-1 asks before exporting. In the MIDI file each track plays one note from NOTES, so the melody is not kept (DBR-1 does not know the original key of a sample). <b>MIDI only</b> = just the MIDI file / <b>MIDI + WAV</b> = a ZIP with the MIDI file and those tracks as WAV (made like stems, same length), so you can line up the MIDI drums and the melodic audio in a DAW. Tracks with MIDI assigned to the pad write transposed notes, so they are not asked about.<br><b>TYPE</b>: 1 · TRACKS = one track per sound (named after the track) / 0 · SINGLE = everything in one track (for gear that cannot read Type 1).<br><b>CH</b>: CH 10 = everything on channel 10 / CH 1–16 = TRACKS = A01–B08 on channels 1–16 (the same order as the CC "CH = TRACK" setting in MIDI…). Synth parts use the MIDI OUT channel of the part (S1–S4 = channels 2–5 if not set). When that clashes with a drum track, DBR-1 shows the planned channels and asks before exporting: it uses the channels of drum tracks without notes, and if none are free, puts some drum tracks together on channel 10 so each synth part gets its own channel (drum notes are easy to split again in a DAW).<br><b>AUTO</b>: CC = automation (locks and drawn lines) written as CCs (numbers from the CC assignments in MIDI…; parameters without a CC are skipped). Track values go on that track's channel; FX / MASTER go on the OUT CH in MIDI… (in Type 1, a last "FX / MASTER" track). On channel 10 the CCs of different sounds share one channel, so choose CH 1–16 when you use automation</td></tr>
+<tr><td>STEMS</td><td>A ZIP (PATTERN / SONG only) with the full mix (00_mix.wav) and one WAV per track that has steps (01_A01_kick.wav …), 16-bit stereo at 48 or 44.1 kHz. Each track includes its own reverb, delay and FX; every file is the same length and starts at 0:00, so they line up as soon as you drop them into a DAW. Synth parts and the audio track (SONG only) get their own files too. Muted tracks are left out. It renders once per track, so it takes a little longer</td></tr>
+<tr><td>MP4 VIDEO</td><td>PATTERN / SONG: pick the screen with <b>VIEW</b>. With <b>SEQ / SYNTH / AUTO / MIX / PERF / SONG</b> it switches to that screen, plays from the top in real time while recording the screen, and stops by itself at the end (+ 3 s of tail; up to 10 minutes, use STILL for longer songs). You can touch the screen while it records, and external gear driven by DBR-1's MIDI plays along. <b>STILL</b> makes a video (720×720) with a picture of the pattern, faster than real time. RECORD: a screen recording. For X, Instagram, TikTok and other video-first networks</td></tr>
+</table>
+<figure class="small"><img src="img/recording_bar.webp" alt="Recording bar"><figcaption>While recording, the elapsed time and <span class="key">■ STOP</span> appear at the top left (this bar is not in the video)</figcaption></figure>
+<ul>
+  <li>You can switch to another app during an export — it keeps going and saves the file (a notification such as "Exporting…" shows meanwhile). On Android 13 and later, your first export asks for permission to show notifications. Exports work without it; you just won't see the notification.</li>
+  <li>Closing the app or switching to another app while recording stops the recording and saves it.</li>
+  <li>If the audio output changes while recording (plugging in earphones or USB audio), the recording stops there and is saved.</li>
+  <li>On devices that cannot record the screen, you get a video with a picture of the pattern instead.</li>
+</ul>
+<p>PATTERN and SONG exports end with the reverb and delay tail. Files are saved in <b>DBR-1/Exports</b>; when finished, <span class="key">Share</span> sends the file straight to an app.</p>
+
+<div class="note">Files up to 100 MB can be loaded; the first 60 seconds of each are used. Loading a project replaces all patterns — right after loading, ↶ takes you back.</div>
+</section>
+
+<!-- ============================================================ -->
+<section id="midi">
+<h2>12. MIDI and USB audio</h2>
+<p>Connect a USB-MIDI device (pad controller, keyboard, the MIDI ports of an audio interface, …) and DBR-1 uses it automatically. Settings are under <b>MIDI…</b> in Settings… (logo menu; ≡ → Settings… on phones). The screen is grouped into <b>INPUT</b>, <b>OUTPUT</b>, <b>CLOCK &amp; TIMING</b> and CC.</p>
+<figure class="small"><img src="img/midi_dialog.webp" alt="MIDI settings"></figure>
+<figure class="small"><img src="img/notes_edit.webp" alt="NOTES EDIT"><figcaption>NOTES EDIT…: the note for each pad (LEARN takes it from your MIDI controller)</figcaption></figure>
+<table>
+<tr><th>Item</th><th>What it does</th></tr>
+<tr><td>IN (on/off, CH)</td><td>Incoming notes play tracks and are recorded while REC is on (with their velocity). CH = channel to listen to (ALL / 1–16)</td></tr>
+<tr><td>NOTES</td><td>How note numbers map to tracks. PADS 36–51 = notes 36–51 to A01–B08 in order. GM DRUMS = standard drum notes (kick 36, snare 38, hat 42, …). <b>EDIT…</b> lets you change each one (CUSTOM): tap a pad, then −OCT / −1 / +1 / +OCT; <b>LEARN</b> puts the next note you play on your MIDI controller into the chosen pad and moves to the next one. Copy PADS / GM starts from those maps, and ALL shifts every note. A note already used by an earlier pad shows in red (MIDI IN plays the earlier one). Used for input, output, MIDI export and the note shown on the pads (a device setting)</td></tr>
+<tr><td>SEND</td><td>Shown when an OUT device is chosen. <b>☑ NOTES</b> = send notes from the sequence, pad taps, ROLL and pads with MIDI assigned / <b>☑ CC</b> = send CC and pitch bend from pads with MIDI assigned (knobs and automation) and CC SEND (knob CCs). Uncheck to stop sending them (e.g. drive an external device with clock only, no notes). Clock and Start / Stop follow CLOCK. MIDI buttons and faders on the performance screen and THRU send regardless of these checks</td></tr>
+<tr><td>PROGRAM</td><td>Program change (both off by default). <b>☑ IN → pattern</b> = switch to the pattern with that number (0–99; follows IN CH. While playing it switches as set in Pattern switch, e.g. at the end of the bar; not while a song is playing). <b>☑ OUT on pattern change</b> = send the pattern number on OUT CH whenever the pattern changes (picked while stopped, switched while playing, or the next song row), before the new pattern's first note. Use it to switch patterns together with an Elektron box, for example</td></tr>
+<tr><td>THRU (ON / OFF)</td><td>MIDI thru: what you play on connected devices (notes, CC, pitch bend…) is passed as is to the OUT device, on its original channel. Normally nothing from the OUT device itself is sent back to it; clock and SysEx are not passed. Incoming notes still play DBR-1's tracks as before.<br><b>☐ ALSO FROM OUT DEVICE</b> (while THRU is ON): when checked, what comes in from the OUT device is passed too. Check it when one MIDI interface carries both (keyboard on its IN, sound module on its OUT); otherwise nothing is passed.<br><small>If it is checked and a synth is connected directly as OUT (not through an interface), the synth's own notes come back to it and may play twice or hang. Uncheck it, or set the synth's Local Control to OFF<br>If devices are cabled in a loop, the same notes may be sent around repeatedly</small></td></tr>
+<tr><td>OUT / OUT PORT / OUT CH</td><td>Device and channel to send to (default ch 10). For devices with several outputs (MIDI interfaces), OUT PORT picks the port. Sends the sequence, rolls and pad hits, delayed to line up with DBR-1's own sound. <b>OUT CH is for pads without their own MIDI</b>: to send a pad on other channels (or several), notes or chords, assign it with SOUND's <a href="#padmidi">MIDI</a></td></tr>
+<tr><td>CLOCK</td><td>OFF / SEND (DBR-1 leads: sends tempo clock and Start / Stop) / RECEIVE (follows the connected device's Start / Stop and tempo. The leader's <b>Start</b> plays from the top; <b>Continue</b> plays from the leader's position (Song Position Pointer), or from where it stopped if no position is sent. In song mode the position counts from the top of the song and moves through its rows)</td></tr>
+<tr><td>ABLETON LINK</td><td>DISABLED (default) / ENABLED. Keeps tempo and beat in time with Ableton Link-enabled apps and devices on the same Wi-Fi (the same network). No setup: they find each other automatically, and the number connected is shown, like “1 Link”. When anyone changes the tempo, the others follow. With other apps connected, PLAY starts at the next bar (counted as 4 beats). Enable <b>START/STOP SYNC</b> to start and stop together too (when the other apps enable it as well). While enabled, CLOCK RECEIVE is off (one or the other). Remembered on this device, so it reconnects next time you open DBR-1. <b>Network</b>: only while enabled, it exchanges tempo, beat and start / stop on your local network. Nothing is sent to the internet. When disabled, nothing is sent</td></tr>
+<tr><td>LINK OFFSET</td><td>Shown while ABLETON LINK is enabled. If this device sounds early or late against the other Link apps, shift it (−100 to +100 ms, + = later, − = earlier, default 0). DBR-1 plays ahead by the output delay the device reports, but the delay inside the speaker is not reported, so some devices can be off by a few ms. Remembered on this device</td></tr>
+<tr><td>SENDER</td><td>How MIDI is sent out. <b>NEW</b> (default) = a dedicated sender that the app's screen work cannot pause, sending on time from several CPU cores (steadier clock; Android 10 or later) / <b>OLD</b> = the previous one. Use OLD only if NEW gives trouble</td></tr>
+<tr><td>USB DIRECT</td><td><b>Recommended for sending MIDI clock</b>. Shown only when SENDER is NEW. When ON and OUT is a <b>MIDI-only USB device</b> (a synth, a MIDI interface, a controller), MIDI goes straight to it, skipping Android's MIDI service. It is not used for devices that also carry audio (audio interfaces), because that makes their audio output unstable; DBR-1 tells them apart and uses the normal path. Android asks once for permission to access the device. While ON, MIDI IN from that device is not available; after turning it OFF, unplug and replug the device (if you use a hub and it does not come back, replug the hub). If the device is not USB or cannot be opened, the normal path is used automatically (the status is shown below)</td></tr>
+<tr><td>TIMING</td><td>Shown only when SENDER is OLD (NEW always sends each message exactly on time itself). How MIDI out is timed. APP (default) = DBR-1 sends each message on time / SYSTEM = handed to Android with a timestamp. Which is steadier depends on the device (e.g. SYSTEM on a Lenovo Tab K11, APP on a REDMAGIC 9 Pro). If the other device's tempo display wobbles, try both. Remembered on this device</td></tr>
+<tr><td>OFFSET</td><td>Fine timing for everything DBR-1 sends (clock and notes), −100 to +100 ms. + = later / − = earlier. DBR-1 sends MIDI when its sound is actually heard (delayed by its sound output delay). Use this, by ear, if the other device still sounds early or late</td></tr>
+<tr><td>PLAY</td><td>Shown only with RECEIVE. FOLLOW (default) = start and stop with the connected device's Start / Stop / IGNORE = start and stop with PLAY on DBR-1; only the clock and tempo follow the device</td></tr>
+<tr><td>SYNC</td><td>Shown only with RECEIVE. <b>AUTO</b> (on by default) = DBR-1 plays ahead by its own sound output delay, so its sound lines up with the other device (with AUTO off, DBR-1 trails by that delay). The number (−100 to +100 ms) fine-tunes it: + = DBR-1 later / − = earlier. Right after playback starts, DBR-1 eases into place over the first few steps</td></tr>
+<tr><td>CC</td><td>SEND (off by default) = moving an on-screen control sends its CC (to the OUT device). CC MAP… = the list of CCs and parameters. LEARN = teach an assignment</td></tr>
+<tr><td>TARGET</td><td>Which track the track-parameter CCs move. SELECTED TRACK (default) = the selected track (received on IN CH, sent on OUT CH) / CH 1-16 = TRACKS = MIDI channels 1–16 are tracks A01–B08</td></tr>
+<tr><td>Last input</td><td>The last note received and the track it played — handy for checking the mapping</td></tr>
+</table>
+<div class="tip"><b>Connecting</b>: USB MIDI devices (keyboards, controllers, MIDI interfaces) are recognised automatically when you plug them into the device with a USB On-The-Go (OTG) cable or hub.<br><b>To use DBR-1 with a DAW on a PC / Mac</b>, connect the device to the computer with a USB cable and choose “MIDI” in the device's USB settings. The computer sees a MIDI device (“MIDI function” on Windows, for example), and DBR-1 lists “Android USB Peripheral Port” in MIDI… (you can pick it as OUT too). The DAW can play and sync DBR-1 with notes and clock, and DBR-1 can send its notes and clock to the DAW. Audio is not sent over USB; take it from the headphone output or an audio interface.</div>
+<div class="note"><b>How RECEIVE works</b>: DBR-1 keeps time with its own clock and continuously lines up its position and tempo with the incoming MIDI clock. Small timing wobble in the incoming clock does not shake the rhythm. Irregularities such as a burst of extra clocks, or a single clock arriving early or late, are handled so that the position does not shift. Right after a large, sudden tempo change (tap tempo, for example) the first step can be off by a few tens of milliseconds. If the clock stops, DBR-1 waits and continues from the same place when it comes back.</div>
+<div class="note"><b>When DBR-1 is the master (CLOCK: SEND)</b>:<ul><li><b>The clock has priority</b>. A note or CC that could not finish before the next clock is sent right after it instead (a MIDI port needs about 1 ms per message; notes move by a few ms at most). CCs driven by automation lines are thinned to about one every 12 ms.</li><li><b>How exact it is</b>: normally the clock is as steady as dedicated hardware. Inside Android, though, an occasional clock (about 1 in 50) is more than 1 ms late, so the other device's tempo display may move by 0.1–0.2 now and then.</li><li><b>You won't hear it</b>: a display moving by about 0.1–0.3 means a timing difference of around 1 ms. Clock sent over USB from a computer, or between two pieces of hardware, commonly wobbles by about 1 ms too, and DBR-1 stays within that range. The average tempo does not drift, so the song never gradually speeds up or slows down. To the ear, the rhythm is practically unaffected.</li><li><b>The faster the tempo, the more the other device's display moves</b>. DBR-1 does not get less steady at fast tempos; the same wobble simply looks bigger, because most devices work out the tempo from the time between a fixed number of clocks.</li><li><b>Connections</b> (steadiest first): 1) <b>recommended</b>: get a MIDI-only USB device (a USB MIDI interface, a keyboard with a MIDI OUT) and send with USB DIRECT on. Through a keyboard, set OUT PORT to the port that goes to its MIDI OUT jack (OUT 2 on an M-Audio Oxygen Pro Mini), and turn off the keyboard's own clock if it sends one (it would mix with DBR-1's); 2) the normal path (an audio interface's MIDI OUT, a synth that also carries audio). Bluetooth MIDI is not suitable for clock.</li><li>On a MIDI port, chords on several channels, many pads with MIDI assigned and lots of moving CCs add up: the wire gets busy and notes and CCs arrive a few ms late (the clock is never held back).</li><li>Unplugging or plugging a USB audio device while playing makes the tempo wobble at that moment.</li><li><b>If the wobble bothers you</b>, we recommend a separate master (a dedicated MIDI clock, a DAW on a computer, a drum machine…) and running both DBR-1 and your other gear from its clock (DBR-1 on CLOCK: RECEIVE). Making the other device the master and setting DBR-1 to RECEIVE works the same way. DBR-1's own sound is timed by the audio processing and is not affected by this.</li></ul></div>
+<h3>CC (controller knobs)</h3>
+<p>Controller knobs (control change) can move track volume, pan, pitch, decay, start / end, filter, EQ and sends, plus the effects, master volume and master filter. These are assigned from the start:</p>
+<table>
+<tr><th>Track</th><th>CC</th><th>FX / MASTER</th><th>CC</th></tr>
+<tr><td>Volume / Pan / Pitch</td><td>7 / 10 / 16</td><td>Master volume / Master filter</td><td>102 / 103</td></tr>
+<tr><td>Decay / Start / End</td><td>72 / 17 / 18</td><td>Reverb size / damp / mix / pre-delay</td><td>104 / 105 / 106 / 107</td></tr>
+<tr><td>Filter cutoff / reso</td><td>74 / 71</td><td>Delay time / feedback / mix</td><td>108 / 109 / 110</td></tr>
+<tr><td>EQ low / mid / high</td><td>20 / 21 / 22</td><td>Dist drive / tone / level</td><td>111 / 112 / 113</td></tr>
+<tr><td>Reverb / Delay / Dist send</td><td>91 / 92 / 94</td><td>Sidechain depth / Glue comp</td><td>114 / 115</td></tr>
+<tr><td>Insert A / B / mix</td><td>76 / 77 / 78</td><td></td><td></td></tr>
+</table>
+<ul>
+  <li><b>LEARN</b>: a banner appears at the top. Move an on-screen control, then turn a knob on your controller to assign its CC (repeat as often as you like). Tap DONE when finished.</li>
+  <li><b>CC MAP…</b>: tap a number to type it, × removes it, Default restores the original assignments. One CC moves one parameter.</li>
+  <li>With SEND on (off by default), controls you move on screen are sent as CCs (received CCs are not echoed back), only when you move them. <b>Note</b>: CCs go to OUT CH, the same channel as the notes. The default assignments use the common numbers (7 = volume, 10 = pan, 91 = reverb…), so a synth or sound module on OUT will change its own volume or pan too. If you only play an external instrument, leave SEND off.</li>
+  <li>CCs received while playing with REC on are recorded as automation (→ <a href="#automation">Automation</a>).</li>
+</ul>
+<h3>USB audio</h3>
+<p>USB audio interfaces and USB-C headphones take over the sound as soon as you plug them in. About (in the logo menu) shows the current output.</p>
+<h3 id="multiout">Multi-out (Audio I/O…)</h3>
+<p>With an audio interface that has more than 2 outputs (the Scarlett 6i6 has 6, for example), each track can go to its own output, so a mixer can take them on separate channels. Set it up under <b>Audio I/O…</b> in Settings… (logo menu; ≡ → Settings… on phones).</p>
+<figure class="small"><img src="img/audio_dialog.webp" alt="Audio I/O"><figcaption>Audio I/O. With MULTI OUT: ON, each track can have its own output</figcaption></figure>
+<table>
+<tr><th>Item</th><th>What it does</th></tr>
+<tr><td>SOUND OUT</td><td>Shown while a USB device is connected. <b>USB</b> (default) = sound comes out of the USB device / <b>THIS DEVICE</b> = sound plays from the tablet or phone itself (wired headphones, then Bluetooth, then the speaker) and the USB device is used only for MIDI and recording input (for example, drive external gear from the interface's MIDI ports while you listen on the tablet). Multi-out is not available with THIS DEVICE. Remembered on this device</td></tr>
+<tr><td>LATENCY</td><td><b>LOW</b> (default) = the shortest delay / <b>STABLE</b> = a larger output buffer (about 0.1 s) so dropouts and crackle are less likely. Pads respond later in exchange. MIDI out and pad recording are compensated automatically. Remembered on this device</td></tr>
+<tr><td>MULTI OUT</td><td>ON opens all of the device's output channels (OFF = the usual stereo 1-2). Remembered on this device</td></tr>
+<tr><td>MAIN OUT</td><td>The pair that carries MAIN (the overall mix, FX and metronome): 1-2 (default) / 3-4 / 5-6 / …</td></tr>
+<tr><td>TRACK OUTPUTS</td><td>Where each of the 16 tracks, the synth parts S1–S4 and the audio track goes (shown only with a USB device that has more than 2 outputs). Tap and pick from the list: MAIN / a pair (3-4, 5-6 …, stereo) / a single channel (3, 4, 5, 6 …, mono). Tracks sent to the same output are summed. In the mixer you can also tap the output under the channel name to choose it (anything but MAIN turns MULTI OUT on; under MASTER you pick the MAIN pair, or "Stereo only" = OFF)</td></tr>
+<tr><td>TEST TONE</td><td>Plays a short 1 kHz beep on that output only. If you hear it somewhere else, check the routing inside the audio interface (on a Scarlett: Focusrite Control → Routing, each output should take the playback channel with the same number)</td></tr>
+</table>
+<ul>
+  <li>A track sent to its own output keeps its filter, distortion, EQ, volume and pan (no pan on a single channel), but skips MASTER (master filter, MASTER volume, limiter). Its reverb / delay sends still go to the FX on MAIN.</li>
+  <li><b>Note</b>: multi-out can add latency; on some devices it does not use the system's low-latency path and lags a lot (e.g. about 0.3 s on a REDMAGIC 9 Pro with a Scarlett 6i6, versus about 0.02 s in stereo). Play the pads in stereo (MULTI OUT OFF) and use multi-out for sending tracks to a mixer or recording. Also, and some device and interface combinations give <b>silence or noise</b>. On Android 14 and later DBR-1 asks the system to open the interface at 48 kHz; on older Android the system may open it at its highest rate (e.g. 192 kHz) and stay silent (e.g. a Lenovo Tab M10 3rd Gen with a Scarlett 6i6; on that tablet even stereo and other apps are silent). If so, set MULTI OUT to OFF (stereo).</li>
+  <li><b>Routing stored in the interface</b>: some audio interfaces, such as Focusrite (Scarlett and others), store the routing you set in their computer software (which sound goes to which output) inside the unit. Sound may then come out somewhere other than the output you chose in DBR-1 (e.g. every channel is heard on OUT 3-4, nothing on OUT 1-2). Check one channel at a time with <b>TEST TONE</b> in Audio I/O, and if it is off, use the maker's software on a computer (e.g. Focusrite Control) to route each output straight from its channel (DAW 1 → output 1, DAW 2 → output 2, …).</li>
+  <li>Crackle, or sound that seems slightly slow, can also come from power noise. Try unplugging a USB charging cable from the tablet or the interface (confirmed with a Lenovo Tab K11 and a Scarlett 6i6).</li>
+  <li>Export and RECORD capture MAIN only.</li>
+  <li>Unplug the device and DBR-1 falls back to stereo; plug it back in and multi-out returns.</li>
+</ul>
+</section>
+
+<!-- ============================================================ -->
+<section id="trouble">
+<h2>13. Troubleshooting</h2>
+<table>
+<tr><th>Problem</th><th>Check</th></tr>
+<tr><td>The sound comes late after a tap</td><td>Bluetooth headphones and speakers add a lot of delay. Use wired headphones, the built-in speaker or USB audio. About shows the “Output latency” (about 20–60 ms depending on the device)</td></tr>
+<tr><td>The sound breaks up</td><td>Check whether “underruns” in About increases. Closing other apps can help</td></tr>
+<tr><td>Crackle from a USB audio interface</td><td>Try LATENCY: STABLE in Audio I/O. If it stays, it may come from the combination of the device and the interface (if a WAV recorded in DBR-1 crackles the same way when another app plays it, DBR-1 cannot fix it; e.g. on a Lenovo Tab M10 3rd Gen, Android opens the interface at 96 kHz and the output crackled). Try connecting without a hub, another cable, or playing from the device itself (SOUND OUT: THIS DEVICE in Audio I/O)</td></tr>
+<tr><td>A saved file is not in the list</td><td>Make sure the folder shown at the top of the LOAD list is where you saved. Change folder lets you pick it again</td></tr>
+<tr><td>A MIDI device does nothing</td><td>In MIDI…, check that the device is listed under Connected, IN is on and the channel matches. Last input shows what arrives</td></tr>
+<tr><td>With several fingers, some hits are missed, a screenshot is taken or the home screen opens</td><td>How many fingers the screen can track at once is set by the device (10 on most devices, 5 on some). DBR-1 accepts as many as the device does. Gestures such as a three-finger screenshot are handled by the device before the app sees them, so turn them off in the device settings on a device you play with. On some devices, adding DBR-1 to the device's game mode (the name differs by maker) blocks notifications and gestures while it is open. A swipe up from the bottom edge (home) cannot be blocked by an app, so keep your fingers a little away from the bottom edge</td></tr>
+<tr><td>I made a mistake</td><td>↶ undoes up to 100 steps. The tempo with TEMPO set to GLOBAL, play / stop, moving between patterns and device settings are not undone</td></tr>
+</table>
+<p style="color:var(--sub);font-size:14px">The app version and open source licenses are under About in the logo (≡) menu.</p>
+</section>
+
+<!-- ============================================================ -->
+<section id="spec">
+<h2>14. Specifications</h2>
+
+<h3>Sequencer</h3>
+<table>
+<tr><th>Item</th><th>Spec</th></tr>
+<tr><td>Tracks</td><td>16 (banks A / B × 8)</td></tr>
+<tr><td>Patterns</td><td>100 (00–99), each 1–64 steps (16th notes); each track 1/16, 1/16T or 1/8T</td></tr>
+<tr><td>Track length</td><td>1 to the pattern length (up to 64) per track (AUTO = follow the pattern)</td></tr>
+<tr><td>Velocity</td><td>0–127 per step</td></tr>
+<tr><td>Probability / ratchet</td><td>Probability 0–100% (5% steps), ratchet 1–4 hits, per step</td></tr>
+<tr><td>Swing</td><td>0–100 per pattern (100 delays off-beat 16ths by half a step)</td></tr>
+<tr><td>Tempo</td><td>20–300 BPM</td></tr>
+<tr><td>Song</td><td>Up to 99 rows; each row = pattern × 1–99 repeats</td></tr>
+<tr><td>Pattern change</td><td>While playing: at the end of the pattern / the next beat / the next 16th (Pattern switch, or per PERF button); immediately when stopped</td></tr>
+<tr><td>Recording</td><td>Quantized to the nearest step; one-bar count-in when starting with REC on</td></tr>
+<tr><td>Roll</td><td>1/4, 1/8, 1/16, 1/32, with or without SLIP</td></tr>
+<tr><td>Performance screen</td><td>18×10 grid × 8 pages (saved on the device, separately for tablet and phone). 22 button actions (while held / toggle; includes MIDI NOTE / CC / PROGRAM), faders and knobs (FLT / USER / a single parameter / MIDI CC, CC PAN, PITCH BEND, AFTERTOUCH; any of channels 1–16 at once or ALL, to one or more outputs)</td></tr>
+<tr><td>Undo</td><td>Up to 100 steps (steps, kit, song, pattern tempo)</td></tr>
+<tr><td>Automation</td><td>Per pattern. Per-step locks or a line with 8 points per step. 17 track and 14 FX / master parameters (synth parts: lines and per-note locks, 52 parameters)</td></tr>
+<tr><td>Audio track</td><td>1. One piece of audio per song row (WAV, AIFF, MP3, M4A, OGG, FLAC, or recorded). Kept as 16-bit stereo or mono, up to 96 MB each (about 8 minutes of stereo or 17 of mono at 48 kHz) and 128 MB in all per project. Start adjustment ±60 seconds in 1 ms steps. 4 effect slots. No automation or sidechain</td></tr>
+<tr><td>Synth parts</td><td>4 (S1–S4). Up to 512 notes per part per pattern, positions and lengths in 1/64. 1/16 / 1/16T / 1/8T, part length 1–64. Engines ANALOG (7 waveforms × 2 + noise) / FM (4 operators, 8 algorithms) / SAMPLE (multisamples up to 128 zones and 64 MB). POLY 1–16 / MONO (GLIDE), arpeggiator, 4 effect slots (reorderable). 16–64 notes at once in all (Max synth voices). MIDI IN / OUT channel and destination per part, pitch bend (0 to ±24 semitones) and mod wheel</td></tr>
+</table>
+
+<h3>Samples and sound</h3>
+<table>
+<tr><th>Item</th><th>Spec</th></tr>
+<tr><td>Formats</td><td>WAV (PCM 8/16/24/32-bit, 32-bit float), AIFF / AIFC, MP3, M4A (AAC), OGG, FLAC</td></tr>
+<tr><td>Sample rate</td><td>8–192 kHz (converted to the output rate on playback)</td></tr>
+<tr><td>Length</td><td>Up to 60 seconds each (only the first 60 seconds of a longer file are used). <b>Max sample length</b> in Settings… raises this to 3 or 5 minutes (for BGM; longer sounds use more memory; applies to sounds loaded afterwards; recording stays at 60 seconds)</td></tr>
+<tr><td>File size</td><td>Up to 100 MB</td></tr>
+<tr><td>GENERATE</td><td>Up to 2 waves (BASIC 5, SYNTH 5, INST 10, DRUM 8, NOISE 3, SAMPLE), AMP (ADSR), FILTER (LP / HP / BP with envelope), DRIVE; keys C1–B6 × single note / 13 chord types. Rendered at 48 kHz mono, up to 8 seconds, then trimmed and used via the sampling screen</td></tr>
+<tr><td>Sampling</td><td>Built-in mic / USB input / DBR-1's own output (resampling, BARS 1–8, PAD one-shots up to 10 s), up to 60 seconds (48 kHz; two channels (L+R, 1+2 …) and resampling record in stereo, L / R or a single channel in mono, identical left and right become mono). Editing, slicing and STRETCH keep both channels aligned. Saved as 16-bit WAV (2 channels when stereo; RATE can lower it to 8–32 kHz; BIT 12 / 8 also available). Up to 16 slices; time stretch 50–200% (pitch unchanged)</td></tr>
+<tr><td>Channels</td><td>Mono or stereo (a stereo sound goes through the track filter, INSERT, DIST and EQ on both sides; pan is a balance control)</td></tr>
+<tr><td>Memory</td><td>Held as 16-bit; only the sounds of the current kit (16) stay in memory</td></tr>
+<tr><td>Built-in sounds</td><td>351 (16 in the kit + 4 extra, 44.1 kHz / 24-bit; 130 PRESET sounds by type, 32 in POP and TRANCE, 10 in ENKAI and 159 from the demo songs, 44.1 kHz / 16-bit). The 117 pitched ones show a note or chord name (A4 = 440 Hz). The VOX voices were made with the open-source speech synthesizer eSpeak NG</td></tr>
+<tr><td>Demo songs</td><td>15 (Sequence Yard / Let's Play Sequence / Yard Lights / Haze Yard / Candy Yard / Velvet Sequence / Abyss Yard / Driving Sequence / Container Yard / Sequence Orbit / Midnight Yard / Rush Sequence / Two Step Yard / Bounce Sequence / Lagoon Yard, about 2 minutes each)</td></tr>
+<tr><td>Polyphony</td><td>One sound per track (up to 4 at once with STACK layers; a new hit quickly fades out the previous one)</td></tr>
+<tr><td>Layers</td><td>Up to 4 per track (VELOCITY / CYCLE / RANDOM / STACK); level 0–200%, pitch ±24 semitones, fine ±100 cents, pan, velocity range 1–127</td></tr>
+<tr><td>Kit import</td><td>Folder, ZIP, .xpn, .dslibrary, .sf2. Programs: MPC .xpm, MPC 500 / 1000 .pgm, SFZ, Decent Sampler, SoundFont. Up to 4000 sounds and 200 programs</td></tr>
+<tr><td>Play modes</td><td>ONE SHOT / GATE (one step) / BAR (until the end of the pattern) / TOGGLE (hit again to stop); STOP silences everything</td></tr>
+<tr><td>Choke groups</td><td>4 (a sound in the group stops the others within about 5 ms)</td></tr>
+<tr><td>start / end</td><td>0–127 (the part of the sample that plays)</td></tr>
+<tr><td>pitch</td><td>−12 to +12 semitones (changes playback speed)</td></tr>
+<tr><td>decay</td><td>About 10 ms – 2 s; 127 = no decay</td></tr>
+<tr><td>pan</td><td>L64 – C – R63 (equal power for mono sounds, balance for stereo sounds; MIDI 0–127 with 64 at the center)</td></tr>
+<tr><td>Values</td><td>Amounts such as volume, sends and effects read 0–127, the same as MIDI (they match the CC values sent and received). Pitch is in semitones, EQ in dB, cutoff in Hz</td></tr>
+<tr><td>Mixer</td><td>Track EQ (LO shelf 30–500 Hz, default 100 Hz / MID peak 200 Hz–8 kHz, default 1 kHz, Q 0.7 / HI shelf 2–16 kHz, default 8 kHz; ±12 dB each; the frequencies are not automatable or CC-mapped), volume 0–127, pan, S / M; MASTER 0–127 (saved); meters −48 to 0 dB</td></tr>
+<tr><td>Reverse</td><td>REV SEQ (step order) / REV SND (samples)</td></tr>
+</table>
+
+<h3>Filters and effects</h3>
+<table>
+<tr><th>Item</th><th>Spec</th></tr>
+<tr><td>Track filter</td><td>LP12, LP24, HP12, HP24, BP, NOTCH; cutoff 20 Hz – 20 kHz, reso</td></tr>
+<tr><td>Master filter (FLT)</td><td>LP / HP (fader down / up) or BP, 12 dB / 24 dB, reso, AUTO RETURN</td></tr>
+<tr><td>USER (main fader)</td><td>USER1 to USER8 (names up to 5 letters), up to 16 assignments each (16 tracks × 17 / 4 synth parts × 52 / 14 FX & master parameters), amount −100 to +100% (5% steps). Adds to the current value and stops at the limits</td></tr>
+<tr><td>Reverb</td><td>size, damp, mix, pre-delay (0–200 ms); one shared reverb with a send per track</td></tr>
+<tr><td>Delay</td><td>time, feedback, mix, sync (1/4, 1/8, 1/16, 1/32, 3/8, dotted 1/8, FREE 10 ms – 1 s); stereo, one shared delay</td></tr>
+<tr><td>Distortion</td><td>drive, tone, level; per track</td></tr>
+<tr><td>INSERT</td><td>One per track: COMP, CHORUS, PHASER, WAH, SWEEP (tempo-synced), CRUSH, FLANGE. Two knobs + mix. After the filter, before DIST</td></tr>
+<tr><td>SC / GLUE</td><td>Sidechain (one trigger: a track or a synth part S1–S4, depth, release 30–630 ms) and glue comp (threshold 0 to −24 dB, 2:1 to 4:1). On the mixer's MASTER: 3 FX (same kinds as INSERT) and an EQ (same ranges as the track EQ)</td></tr>
+<tr><td>Limiter</td><td>Just before the output (from about −1 dBFS, no added latency, also applied to exports)</td></tr>
+<tr><td>Scenes</td><td>Two effect settings (A / B) per pattern</td></tr>
+</table>
+
+<h3>Saving</h3>
+<table>
+<tr><th>Item</th><th>Spec</th></tr>
+<tr><td>Autosave</td><td>3 seconds after an edit and when the app closes (the previous version is kept as a backup)</td></tr>
+<tr><td>Files</td><td>.dbrproj (project, includes loaded sounds) / .dbrpatt (pattern) / .dbrkit (kit, includes loaded sounds) / .dbrsnd (one track's sound, includes the loaded sample)</td></tr>
+<tr><td>Location</td><td>DBR-1/Projects, Patterns, Kits, Samples, Sounds and Performance (performance-screen layouts, .dbrperf) inside the folder you choose; cloud via Android's save and share screens</td></tr>
+<tr><td>Export</td><td>Pattern (×1–16) / song / live recording (up to 10 minutes). MIDI (SMF type 0 / 1, 96 PPQ, channel 10 or channels 1–16, automation as CCs at 8 points per step; pattern and song only). STEMS (ZIP: mix + one WAV per track; pattern and song only). WAV (16-bit stereo; pattern / song and STEMS at 48 or 44.1 kHz, recordings at the device's output rate) / M4A (AAC 256 kbps) / MP4 (H.264 720×720 30 fps + AAC; screen recordings are 1280 wide in the screen's aspect ratio). Saved in DBR-1/Exports</td></tr>
+</table>
+
+<h3>MIDI and audio</h3>
+<table>
+<tr><th>Item</th><th>Spec</th></tr>
+<tr><td>MIDI in</td><td>USB-MIDI. Note-on plays and records tracks (with velocity). Channel ALL / 1–16</td></tr>
+<tr><td>MIDI out</td><td>One USB-MIDI device. Sends the sequence, rolls and pad hits as notes (channel 10 by default). Note length follows the track's play mode: ONE SHOT = 80 ms / GATE = one step (triplets, ratchets and ROLL use their own length) / BAR = to the end of the pattern</td></tr>
+<tr><td>Note map</td><td>PADS 36–51 / GM DRUMS. Per-pad MIDI (SOUND's MIDI): one or several of channels 1–16, a note 0–127 or a chord (14 kinds, up to 5 notes), length 1/32 to a whole note, with or without the sample</td></tr>
+<tr><td>MIDI clock</td><td>Send (24 PPQN = 24 per quarter note, Start / Stop) / receive (follows Start / Stop and tempo; Start / Stop can be ignored)</td></tr>
+<tr><td>Ableton Link</td><td>Tempo and beat sync with Link-enabled apps and devices on the same network; start / stop too with START/STOP SYNC</td></tr>
+<tr><td>MIDI CC</td><td>Receive and send. 73 parameters (17 per track, 14 FX / master, 42 synth), editable assignments and LEARN. Selected track / channel = track. Default numbers: see “<a href="#ccmap">MIDI CC assignments</a>” below</td></tr>
+<tr><td>Multi-out</td><td>With a USB device that has more than 2 outputs, each track and synth part can use its own output pair or a single channel (mono), up to 16 ch. The MAIN pair is selectable too. Test tone per channel</td></tr>
+<tr><td>Audio output</td><td>Stereo at the device's output rate (usually 48 kHz), low-latency path. USB audio supported (switches automatically when plugged in)</td></tr>
+</table>
+
+<h3 id="ccmap">MIDI CC assignments (default)</h3>
+<p>Change them in MIDI… → CC MAP… (0–119, or with LEARN). <b>Track</b> CCs go where TARGET says (SELECTED TRACK = the selected track, received on IN CH and sent on OUT CH / CH 1-16 = TRACKS = channels 1–16 are A01–B08). <b>Global</b> CCs are received on any channel and sent on OUT CH. They are sent only with CC: SEND on, and only when you move a control on screen. The last column is the usual meaning in the MIDI standard. A synth or sound module on the same channel reacts to that meaning (e.g. 7 = volume), so turn SEND off or remove the assignment when an external instrument is connected. 120–127 (channel mode: All Sound Off, Reset All Controllers…) are not used. The defaults do not use 0 / 32 (bank), 1 (modulation), 6 / 38 (data entry), 64 (sustain) or 96–101 (RPN / NRPN).</p>
+<table>
+<tr><th>CC</th><th>Parameter</th><th>Scope</th><th>Value</th><th>Usual MIDI meaning</th></tr>
+<tr><td>7</td><td>Volume</td><td>Track</td><td>0–127</td><td>Channel Volume</td></tr>
+<tr><td>10</td><td>Pan</td><td>Track</td><td>64 = centre</td><td>Pan</td></tr>
+<tr><td>16</td><td>Pitch</td><td>Track</td><td>64 = centre</td><td>General Purpose 1</td></tr>
+<tr><td>72</td><td>Decay</td><td>Track</td><td>0–127</td><td>Sound Controller 3 (Release Time)</td></tr>
+<tr><td>17</td><td>Start</td><td>Track</td><td>0–127</td><td>General Purpose 2</td></tr>
+<tr><td>18</td><td>End</td><td>Track</td><td>0–127</td><td>General Purpose 3</td></tr>
+<tr><td>74</td><td>Filter cutoff</td><td>Track</td><td>0–127</td><td>Sound Controller 5 (Brightness)</td></tr>
+<tr><td>71</td><td>Filter reso</td><td>Track</td><td>0–127</td><td>Sound Controller 2 (Resonance)</td></tr>
+<tr><td>20</td><td>EQ low</td><td>Track</td><td>64 = centre</td><td>undefined</td></tr>
+<tr><td>21</td><td>EQ mid</td><td>Track</td><td>64 = centre</td><td>undefined</td></tr>
+<tr><td>22</td><td>EQ high</td><td>Track</td><td>64 = centre</td><td>undefined</td></tr>
+<tr><td>91</td><td>Reverb send</td><td>Track</td><td>0–127</td><td>Effects 1 Depth (Reverb)</td></tr>
+<tr><td>92</td><td>Delay send</td><td>Track</td><td>0–127</td><td>Effects 2 Depth (Tremolo)</td></tr>
+<tr><td>94</td><td>Distortion</td><td>Track</td><td>0–127</td><td>Effects 4 Depth (Celeste)</td></tr>
+<tr><td>76</td><td>Insert A</td><td>Track</td><td>0–127</td><td>Sound Controller 7 (Vibrato Rate)</td></tr>
+<tr><td>77</td><td>Insert B</td><td>Track</td><td>0–127</td><td>Sound Controller 8 (Vibrato Depth)</td></tr>
+<tr><td>78</td><td>Insert mix</td><td>Track</td><td>0–127</td><td>Sound Controller 9 (Vibrato Delay)</td></tr>
+<tr><td>79</td><td>Synth ENV AMT</td><td>Synth part</td><td>64 = center</td><td>Sound controller 10</td></tr>
+<tr><td>73</td><td>Synth AMP ATTACK</td><td>Synth part</td><td>0–127</td><td>Sound controller 4 (Attack)</td></tr>
+<tr><td>75</td><td>Synth AMP DECAY</td><td>Synth part</td><td>0–127</td><td>Sound controller 6</td></tr>
+<tr><td>70</td><td>Synth AMP SUSTAIN</td><td>Synth part</td><td>0–127</td><td>Sound controller 1</td></tr>
+<tr><td>82</td><td>Synth AMP RELEASE</td><td>Synth part</td><td>0–127</td><td>General purpose 7</td></tr>
+<tr><td>83</td><td>Synth LFO RATE</td><td>Synth part</td><td>0–127</td><td>General purpose 8</td></tr>
+<tr><td>85</td><td>Synth LFO DEPTH</td><td>Synth part</td><td>0–127</td><td>undefined</td></tr>
+<tr><td>5</td><td>Synth GLIDE (assign other synth items with LEARN)</td><td>Synth part</td><td>0–127</td><td>Portamento time</td></tr>
+<tr><td>102</td><td>Master volume</td><td>Global</td><td>0–127</td><td>undefined</td></tr>
+<tr><td>103</td><td>Master filter</td><td>Global</td><td>64 = centre</td><td>undefined</td></tr>
+<tr><td>104</td><td>Reverb size</td><td>Global</td><td>0–127</td><td>undefined</td></tr>
+<tr><td>105</td><td>Reverb damp</td><td>Global</td><td>0–127</td><td>undefined</td></tr>
+<tr><td>106</td><td>Reverb mix</td><td>Global</td><td>0–127</td><td>undefined</td></tr>
+<tr><td>107</td><td>Reverb pre-delay</td><td>Global</td><td>0–127</td><td>undefined</td></tr>
+<tr><td>108</td><td>Delay time</td><td>Global</td><td>0–127</td><td>undefined</td></tr>
+<tr><td>109</td><td>Delay feedback</td><td>Global</td><td>0–127</td><td>undefined</td></tr>
+<tr><td>110</td><td>Delay mix</td><td>Global</td><td>0–127</td><td>undefined</td></tr>
+<tr><td>111</td><td>Dist drive</td><td>Global</td><td>0–127</td><td>undefined</td></tr>
+<tr><td>112</td><td>Dist tone</td><td>Global</td><td>0–127</td><td>undefined</td></tr>
+<tr><td>113</td><td>Dist level</td><td>Global</td><td>0–127</td><td>undefined</td></tr>
+<tr><td>114</td><td>Sidechain depth</td><td>Global</td><td>0–127</td><td>undefined</td></tr>
+<tr><td>115</td><td>Glue comp</td><td>Global</td><td>0–127</td><td>undefined</td></tr>
+</table>
+
+<h3>Requirements</h3>
+<table>
+<tr><th>Item</th><th>Spec</th></tr>
+<tr><td>OS</td><td>Android 9 or later</td></tr>
+<tr><td>Memory</td><td>3 GB RAM or more recommended (the app uses about 200 MB while playing)</td></tr>
+<tr><td>Screen</td><td>Landscape. Tablet layout at 1280 dp wide and 600 dp tall or more; phone layout otherwise. Physically large tablets (12-inch class and the like) whose high display density leaves fewer dp get the tablet layout scaled to fit</td></tr>
+<tr><td>Text size</td><td>The device's font size setting applies up to 115% in the app's screens (larger settings stop at 115% so buttons and labels aren't cut off). The manual follows the device setting</td></tr>
+<tr><td>Permissions</td><td>No location. The network permission is used only for Ableton Link, to keep tempo with devices on the same network while it is enabled (nothing is sent to any server). The microphone is used only in the sampling screen. Notifications appear only while exporting or recording. Files are read and written only in the folder you choose</td></tr>
+</table>
+<p style="color:var(--sub);font-size:14px">Latency depends on the device (about 20–60 ms on the devices we tested). Bluetooth devices add a lot of delay.</p>
+
+<h3 id="trademarks">Trademarks</h3>
+<p>Android and Google Play are trademarks of Google LLC. Ableton and Ableton Link are trademarks of Ableton AG; Ableton Link is used under license from Ableton AG. Other company, product and standard names in this manual and the app (such as Akai, MPC, SoundFont, Decent Sampler, SFZ, General MIDI, and the names of the devices and audio interfaces we tested) are trademarks or registered trademarks of their respective owners. DBR-1 and Sequence Yard are not affiliated with, endorsed by or sponsored by these companies; the names are used only to describe compatible formats and tested setups. Names such as 808 and 909 describe a style of sound; all built-in sounds are original sounds made for this app.</p>
+</section>
+
+<nav class="pagenav"><a href="../">← DBR-1 home</a> · <a href="quick_en.html">Quick Start</a> · <a class="cur" href="en.html">User manual</a> · <a href="release-notes_en.html">Release notes</a> · <a href="midi-clock_en.html">MIDI clock timing</a> · <a href="#">↑ Back to top</a></nav>
+
+</div>
+<a class="totop" href="#" title="Back to top" aria-label="Back to top">↑</a>
+</body>
+</html>
