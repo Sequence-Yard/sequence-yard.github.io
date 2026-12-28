@@ -237,7 +237,7 @@
 <tr><td>Copy / Cut / Paste / Clear</td><td>このパターンのこのトラックのステップ。<b>Cut</b> = コピーしてから消す（Paste で別のトラックへ動かすときに。↶ で戻せます）</td></tr>
 <tr><td>Repeat steps…</td><td>一部のステップを、続けて何回かくり返して写します。<b>FROM</b>（元の最初のステップ）と <b>LENGTH</b>（何ステップ分）、<b>TO</b>（写す先の最初のステップ）と <b>TIMES</b>（何回。<b>FILL</b> = 最後まで）を決めて Apply。写す先の内容は置き換わります。<b>COPY</b> で写すものを選べます: <b>STEPS</b>（オン / オフ・強さ・確率・ラチェット）/ <b>LOCKS</b>（パラメーターロック）/ <b>AUTOMATION</b>（描いた線）。STEPS を外すと、同じフレーズのまま線だけを写せます。<b>THIS TRACK</b> = このトラックだけ、<b>ALL TRACKS</b> = 16 トラックすべてと FX・MASTER のオートメーション（16 分で数えます。3 連符のトラックは範囲がそのステップに割り切れるときだけ）。LEN を伸ばした後に短いくり返しを入れるときに便利です。↶ で戻せます</td></tr>
 <tr><td>Steps</td><td>1 ステップの長さ。<b>1/16</b>（通常）/ <b>1/16T</b>（16 分の 3 連符、1 ページ 24 マス）/ <b>1/8T</b>（8 分の 3 連符、1 ページ 12 マス）。下を参照</td></tr>
-<tr><td>Length</td><td>このトラックだけの長さ（1〜パターンの長さ、AUTO = パターンに合わせる）。長さの違うトラックを重ねるとポリリズムになります。パターンを短くすると、それより長いトラックも同じ長さに縮みます（Steps が 1/16 のときだけ）</td></tr>
+<tr><td>Length</td><td>このトラックだけの長さ（1〜パターンの長さ、AUTO = パターンに合わせる）。長さの違うトラックを重ねるとポリリズムになります。パターンを短くすると、それより長いトラックも同じ長さに縮みます（Steps が 1/16 のときだけ）。2 ページ目以降には、くり返しが薄く表示されます（見るだけ。編集は前のページで。シンセのパートの PART LENGTH も同じ）</td></tr>
 </table>
 </div>
 </div>
@@ -440,7 +440,7 @@
 <ul>
   <li>上のボタンで <b>REVERB</b>（size/tail = 部屋の大きさ・残響の長さ / damp / mix / pre-dly）、<b>DELAY</b>（time / fdbk / mix / sync）、<b>DIST</b>（drive / tone / level）、<b>INSERT</b>（トラックごとのエフェクト。ON / BYPASS で設定はそのまま一時的に止める）、<b>SC / GLUE</b>（サイドチェイン・グルーコンプ。全体にかかる。ほかのマスターのエフェクトはミキサーの MASTER の FX）、<b>GROUP</b>（このトラックを入れるグループとそのエフェクト → <a href="#groups">グループ</a>）を選びます。● が点いているものが使われています。</li>
   <li>REVERB / DELAY / DIST はそれぞれ ON / OFF でき、下の <b>wet</b> は選択中のトラックにかける量です（REVERB / DELAY はセンド量、DIST はかかり具合）。シンセのパートを選んでいるとき（SYN の画面・ミキサーでパートに触れた後）は、REVERB / DELAY の wet はそのパートのセンドになります（見出しにパートの名前。パッドかトラック名に触れるとドラムに戻ります）。</li>
-  <li>DELAY の sync は 1/4〜付点 8 分のテンポ同期。time を動かすと FREE（10ms〜1s）になります。</li>
+  <li>DELAY の sync はテンポ同期（1/32〜3/8・付点 8 分・3 連符の 1/3・1/6・1/12）。time を動かすと FREE（10ms〜1s）になります。</li>
   <li><b>SCENE A / B</b>（REVERB / DELAY / DIST の名前の横）: REVERB / DELAY / DIST の設定をパターンごとに 2 セット持てます。演奏中に切り替えられます。</li>
   <li><b>GLOBAL</b>（ON / OFF スイッチの左）: 点灯させると、FX（シーン A / B・各トラックのセンド量）を<b>全パターンで 1 つ</b>にします。演奏中にパターンを切り替えても FX が変わらず、どのパターンで動かしても全パターンに効きます。点けたときに今のパターンの FX を全パターンに写します（ほかのパターンに違う FX があれば確認が出ます）。消すと、そのときの FX のままパターンごとに戻ります。プロジェクトに保存されます。</li>
 </ul>
@@ -554,7 +554,7 @@
 <tr><td>SYNTH FX</td><td>シンセのパートのエフェクトのスロット 1 つの ON / OFF（音作りの BYPASS と同じ）</td></tr>
 <tr><td>INSERT FX</td><td>ドラムのトラックの INSERT のエフェクトの ON / OFF（FX タブの ON / BYPASS と同じ）。WHILE HELD / TOGGLE</td></tr>
 <tr><td>GROUP FX</td><td>グループ G1〜G4 のエフェクト 3 つのうち 1 つの ON / OFF（→ <a href="#groups">グループ</a>）。WHILE HELD / TOGGLE。<b>Edit G1 FX…</b> でグループのエフェクトを開きます。MUTE でグループ全体のミュートも選べます</td></tr>
-<tr><td>SYNTH SOUND</td><td>シンセのパートの音色を切り替え: ENGINE（ANALOG / FM）・OSC 1 / OSC 2 の波形・WAVETABLE（内蔵の表）・FM ALGO。決めた値にするか、◀ PREV / NEXT ▶ で 1 つずつ。波形・表を選ぶとパートは ANALOG に、ALGO なら FM に。WHILE HELD なら離すと前の音色へ（SAMPLE は音を選ぶ必要があるので対象外）</td></tr>
+<tr><td>SYNTH SOUND</td><td>シンセのパートの音色を切り替え: ENGINE（ANALOG / FM）・OSC 1 / OSC 2 の波形・WAVETABLE（内蔵の表）・FM ALGO・<b>LFO 1 / LFO 2 LENGTH</b>（テンポに合わせた長さ 1/32〜4 小節。LFO の SYNC も TEMPO になります）。決めた値にするか、◀ PREV / NEXT ▶ で 1 つずつ。波形・表を選ぶとパートは ANALOG に、ALGO なら FM に。WHILE HELD なら離すと前の音色へ（SAMPLE は音を選ぶ必要があるので対象外）</td></tr>
 <tr><td>PATTERN・◀ PATTERN・PATTERN ▶</td><td>決めた番号のパターンへ / 前・次のパターンへ。再生中に切り替わるタイミングは、ふだんはメニューの Pattern switch のとおり。PATTERN のボタンは <b>SWITCH (while playing)</b> でボタンごとに DEFAULT（メニューのとおり、既定）/ BAR / BEAT / NOW を選べます。PRESS を <b>WHILE HELD</b> にすると、押している間だけそのパターンになり、離すと元のパターンに戻ります（離すまでに別のパターンを選んでいたら、そちらのまま。NOW と組み合わせると、押している間だけのフィルインに）</td></tr>
 <tr><td>SCENE A・SCENE B・SCENE A⇄B</td><td>FX シーンの切り替え</td></tr>
 <tr><td>REVERB・DELAY・DIST</td><td>エフェクトの ON / OFF</td></tr>
@@ -569,6 +569,7 @@
 <tr><td>USER</td><td>USER1〜8 の割り当てを足し引きします（→ <a href="#macro">USER</a>）。メインフェーダーの USER とも足し合わされ、いくつ同時に動かしてもかまいません。<b>Edit USER…</b> で割り当ての画面へ。<b>複数のトラックを 1 本で動かす</b>ときはここで（+ Add でトラック × パラメーター × 量を 16 個まで。PARAMETER・PERF VOL は 1 トラックだけ）</td></tr>
 <tr><td>PERF VOL</td><td>演奏用の音量。トラックの音量（SOUND の volume）はそのままに、上から掛けて上げ下げします。<b>3/4 の位置 = 0 dB</b>（作ったバランスのまま）、上は +6 dB まで。ダブルタップで 0 dB に戻ります。TARGET で SELECTED TRACK・決まったトラック・シンセの S1〜S4 を選びます。位置はプロジェクトに保存します。書き出しにはかかりません（RECORD の録音には入ります）</td></tr>
 <tr><td>GROUP</td><td>グループの音量・パン・EQ・エフェクト 3 つのつまみ（→ <a href="#groups">グループ</a>）。MIX → GROUP と同じ値で、プロジェクトに保存します。ダブルタップで元の値へ</td></tr>
+<tr><td>LFO LENGTH</td><td>シンセのパートの LFO 1 / LFO 2 の、テンポに合わせた長さ。1/32〜4 小節を段で動かします。動かすと LFO の SYNC が TEMPO になります。ダブルタップで 1/8。Hz で動かすなら PARAMETER → LFO RATE</td></tr>
 <tr><td>MIDI (external)</td><td>外部の機材へ MIDI を送ります。SEND で値の形を選びます: <b>CC 0–127</b>（下 = 0、上 = 127）/ <b>CC PAN</b>（真ん中 = 64。表示は L64〜C〜R63、パンのように真ん中のあるパラメーター向け）/ <b>PITCH BEND</b>（14bit、真ん中 = 0）/ <b>AFTERTOUCH</b>（チャンネルプレッシャー 0〜127）</td></tr>
 <tr><td>PARAMETER</td><td>パラメーター 1 つ。TARGET で SELECTED TRACK（選択中のトラック）・決まったトラック（17 種類）、シンセのパート S1〜S4（その音色で使っているつまみ）か、FX / MASTER（13 種類）を選びます</td></tr>
 </table>
@@ -697,7 +698,7 @@
 <tr><td>1 OSC / FM / SAMPLE</td><td><b>ENGINE</b> で音源の方式を選びます。<b>ANALOG</b> = 波形 2 つ（SAW / SQR / TRI / SIN / PULSE / SUPER = 7 本重ねたのこぎり波 / WT = ウェーブテーブル）+ ノイズを混ぜる（2 つ目は半音・微調整でずらせる、PW = パルスの幅、SUPER の DETUNE / SPREAD）。<b>SUB</b> = OSC 1 の 1 オクターブ下（<b>SUB OCT</b> で 2 オクターブ下）の矩形波を足して太く。<b>DRIFT</b> = 音ごとに高さとフィルターを少しずつずらして揺らす（アナログらしい太さ）。<b>OSC MOD</b>: <b>SYNC</b>（OSC 2 を OSC 1 の周期で頭に戻す。OSC 2 の SEMI や PITCH ENV を上げると定番のシンクのリード）・<b>RING</b>（OSC 1 × OSC 2 を混ぜる。金属的・鐘のような音）・<b>PITCH ENV</b>（フィルターのエンベロープで音程を動かす、±24 半音。<b>ENV TO</b> = OSC 2 だけか BOTH = 両方）。SYNC は OSC 2 が、RING は OSC 1・2 とも SAW / SQR / TRI / SIN / PULSE のときに効きます。<b>WT</b> は少しずつ形の違う波形を並べた表（ウェーブテーブル）を読み、<b>POSITION</b> で表のどこを鳴らすかを選びます。表は内蔵の 12 種（BASIC / PWM / HARMONIC / VOWEL / SYNC / FM / FOLD / ORGAN / GROWL / COMB / DIGITAL / SPECTRAL）か、<b>LOAD WAV…</b> で自分の WAV（1 周期 2048 サンプルを並べた形。clm の情報があればその長さで区切る、最大 64 周期）。表は 1 つのパートに 1 つで、OSC 2 を WT にしたときも OSC 1 と同じ表を読みます。OSC 2 の <b>LINK</b> が ON（最初）なら POSITION も OSC 1 と同じ、OFF にすると OSC 2 だけの <b>POSITION</b> を決められます（表の絵に細い線で出ます。ENV→POS と LFO は両方を同じだけ動かし、オートメーションの線 WT POS は OSC 1 を動かします）。POSITION は <b>ENV→POS</b>（専用のエンベロープ）・LFO の行き先 <b>WT POS</b>・オートメーションの線 <b>WT POS</b>・<b>KEY &gt; POS</b>（鍵盤の高さ。+ なら高い音ほど表の後ろへ、C4 から 2 オクターブで最大）・<b>VEL &gt; POS</b>（強さ。+ なら弱い音ほど前へ、127 はそのまま）で動かせます。<b>READ</b> = 表の読み方: <b>SMOOTH</b>（隣の周期を混ぜてなめらかに）/ <b>STEP</b>（混ぜずに近い周期へ切り替える。POSITION を動かすと段々でザラッとした昔のウェーブテーブルらしい変わり方）/ <b>LO-FI</b>（STEP に加えて波形を粗く。<b>BITS</b> = 8 / 6 / 4 / 3 / 2 ビット、下げるほど荒れた音）。POSITION のエンベロープは <b>ADSR</b> か <b>STEPS</b>: STEPS は段（<b>STEPS</b> = 1〜8 個）ごとに時間（<b>TIME</b>）と高さ（<b>LEVEL</b>）を決め、0 から順に直線で動きます。絵の点をタップで段を選び、上下になぞると高さ。<b>LOOP</b> = <b>OFF</b>（最後の段の高さで止まる）/ <b>HOLD</b>（<b>FROM</b>〜<b>TO</b> の段を押している間くり返し、離すとその後の段へ）/ <b>FREE</b>（離してもくり返す）。くり返す所は絵に色が付きます。<b>FM</b> = 4 つのオペレーターが揺らし合う（アルゴリズム 8 種、各 RATIO・FINE・LEVEL・ATTACK・DECAY・SUSTAIN、FEEDBACK、VEL &gt; MOD、CAR ENV）。<b>RATIO</b> は段（1 以下は 1/4、上は 1/2 ごと）、<b>FINE</b> は段の間（真ん中ほど細かく動きます。少しずらすとうなり、大きくずらすと鐘のような金属的な響き）。<b>VEL &gt; MOD</b> = 強さで揺らす深さを変える量（上げるほど、弱い音は丸く・強い音は明るく。<b>DEPTH</b> = オペレーターどうしで揺らす深さの倍率（×1〜×4。×1 = 標準、上げるほど金属的でギラッとした倍音になります。FEEDBACK には掛かりません）。0 = 強さで変えない）。<b>ATTACK</b> = オペレーターの立ち上がり（左端の AMP = AMP の A と同じ）。揺らす側を遅くすると、鳴り始めは丸く・後から明るくなります。<b>CAR ENV</b> を ON にすると、聞こえる側（キャリア）も自分の ATTACK・DECAY・SUSTAIN で鳴ります（AMP はその上から全体に掛かります）。OFF なら今までどおり AMP だけ。キャリアごとに減り方を変えられるので、ベルの短いアタックと長い余韻を別々に作れます。アルゴリズムのボタンにはつながりの小さな絵。図では、聞こえる音（キャリア）が塗りの箱で下の OUT へ、揺らす側（モジュレーター）が枠の箱で、矢印の先の音を揺らします。線が太く明るいほど強く揺らします（レベル）。箱をタップするとそのオペレーターを選びます。<b>SAMPLE</b> = 録った音・ファイルを鍵盤の高さで鳴らす（→ 下の「SAMPLE」）</td></tr>
 <tr><td>2 FILTER</td><td>フィルター（LP / HP / BP など）・CUTOFF・RESO、エンベロープ（ADSR）とその量（ENV AMT、マイナスも）、KEY TRACK（高い音ほど開く）、VEL（強いほど開く）、<b>DRIVE</b>（フィルターの手前で歪ませる。フィルターが OFF でも効きます）</td></tr>
 <tr><td>3 AMP</td><td>音量のエンベロープ（ATTACK / DECAY / SUSTAIN / RELEASE）。RELEASE を伸ばしても余韻が聞こえにくいときは、フィルターが先に閉じています。FILTER の RELEASE も上げてください（そのときは AMP に知らせと <b>MATCH FILTER RELEASE</b> が出て、押すと AMP と同じ長さになります）。</td></tr>
-<tr><td>4 LFO</td><td>ゆっくり揺らす: 波形（SINE / TRI / SAW = 上がる / RAMP = 下がる / SQR / S&amp;H = 1 周ごとにでたらめな値）・RATE・DEPTH と揺らす先（PITCH = ビブラート / CUTOFF = ワウ / AMP = トレモロ / PW / WT POS = ウェーブテーブルの位置）。PW は波形に PULSE、WT POS は WT を使っているときだけ選べます。MIDI キーボードのモジュレーションホイールは LFO 1 の DEPTH に足されます（揺らす先が OFF ならビブラート）。LFO は <b>LFO 1</b> と <b>LFO 2</b> の 2 つ（同じ揺らす先なら揺れが重なります）。<b>SYNC</b> = <b>HZ</b>（RATE で速さ）か <b>TEMPO</b>（<b>LENGTH</b> = 1/32〜4 小節の 1 周。BPM に合い、再生中は小節にそろいます）。LFO 1 だけ <b>DELAY</b>（鳴らし始めからだんだん深く、0〜5 秒）と <b>KEY SYNC</b>（ノートごとに頭から）</td></tr>
+<tr><td>4 LFO</td><td>ゆっくり揺らす: 波形（SINE / TRI / SAW = 上がる / RAMP = 下がる / SQR / S&amp;H = 1 周ごとにでたらめな値）・RATE・DEPTH と揺らす先（PITCH = ビブラート / CUTOFF = ワウ / AMP = トレモロ / PW / WT POS = ウェーブテーブルの位置）。PW は波形に PULSE、WT POS は WT を使っているときだけ選べます。MIDI キーボードのモジュレーションホイールは LFO 1 の DEPTH に足されます（揺らす先が OFF ならビブラート）。LFO は <b>LFO 1</b> と <b>LFO 2</b> の 2 つ（同じ揺らす先なら揺れが重なります）。<b>SYNC</b> = <b>HZ</b>（RATE で速さ）か <b>TEMPO</b>（<b>LENGTH</b> = 1/32〜4 小節の 1 周。1/3・1/6・1/12・1/24 は 3 連符。BPM に合い、再生中は小節にそろいます）。LFO 1 だけ <b>DELAY</b>（鳴らし始めからだんだん深く、0〜5 秒）と <b>KEY SYNC</b>（ノートごとに頭から）</td></tr>
 <tr><td>5 VOICE</td><td>POLY（同時に押せる音の数、1〜24。離した音の余韻は別に残る）/ MONO（1 音。GLIDE = 音から音へすべらせる、ノートの SLIDE でつなぐ）、<b>BEND</b>（MIDI キーボードのピッチベンドで動く幅、0〜±24 半音）、<b>ARP</b>（アルペジエーター: 押さえた和音を UP / DOWN / UP-DN / RAND / ORDER / CHORD で、1/4〜1/32 の速さ・1〜4 オクターブ・音の長さ GATE・HOLD = 離しても続ける。再生中はテンポに合わせて刻みます。打ち込んだ音を HOLD で残したアルペジオは、別のパターンに切り替わると止まります。鍵盤で残したものは続きます）</td></tr>
 <tr><td>6 FX</td><td>エフェクトのスロット 4 つ。EFFECTS（COMP / CHORUS / PHASER / WAH / SWEEP / CRUSH / FLANGE / <b>DIST</b> = 歪み / <b>EQ</b> = LOW・MID・HIGH を ±12dB / <b>WIDTH</b> = 左右の広がり / <b>ENSEMBLE</b> = ストリングマシンのような厚み / <b>DRIVE</b> = アシッドのベース向けの荒い歪み。低音はきれいに残し、フィルターの RESO の山を強く歪ませるので、カットオフを回すと表情が大きく変わります。MODE で荒さを A（素直）〜 B（硬くつぶす）〜 C（中域が噛みつく）〜 D（一番暴れる）と回して選べ、間の位置は 2 つを混ぜた音。DIST はなめらかで均一な歪み / <b>VOCODER</b> = オーディオトラックの声でこのパートの音をしゃべらせ・歌わせるボコーダー。和音を弾くと声が帯域ごとに音の形を決めます。声が鳴っていない間は無音。FORMANT で声の太さ（±12 半音）、CONSONANT で子音（言葉の聞き取りやすさ）。オーディオトラックの音量を MIX で下げてもボコーダーには届くので、ボコーダーの音だけを聞けます）と、遊びで使える FUN 9 種: <b>GATE</b>（16 ステップのパターンで音量を刻む）・<b>AUTO PAN</b>（テンポに合わせて左右）・<b>STUTTER</b>（拍の頭でときどき短くくり返す）・<b>TAPE STOP</b>（小節の終わりでテープが止まるように）・<b>REVERSE</b>（ときどき直前を逆向きに）・<b>VOWEL</b>（母音のフィルター）・<b>RESONATOR</b>（決めた音で響く）・<b>RING MOD</b>（金属的な音）・<b>LO-FI</b>（テープの揺れ・こもり）。<b>MOVE</b> で順番を入れ替え（つなぐ順で音が変わります）、BYPASS で一時的に外す。選んだエフェクトの絵・説明・使い方のこつも出ます</td></tr>
 <tr><td>7 OUTPUT</td><td>音量・PAN・EQ（3 バンド）・REVERB / DELAY へのセンド（リズムのトラックと同じマスターの FX。6 FX のページの右上にも同じつまみ。FX タブで REVERB / DELAY が OFF のままセンドを上げると、そう知らせて ON にするボタンが出ます）、出力先 <b>OUTPUT</b>（出力が 3 チャンネル以上の USB の機器をつないでいるとき。→ <a href="#multiout">マルチアウト</a>）と、MIDI（→ 下の「MIDI」）</td></tr>
@@ -784,8 +785,8 @@
 <tr><th>WHAT</th><th>内容</th></tr>
 <tr><td>PATTERN</td><td>今のパターンを 1〜16 回くり返し。再生よりずっと速く作ります</td></tr>
 <tr><td>SONG</td><td>SONG タブの並びを最初から最後まで</td></tr>
-<tr><td>RECORD</td><td>今鳴っている音をそのまま録音（パッド・ROLL・REV・フィルターも入る）。録音中は画面の左上（スマートフォンは ≡ の位置）の <span class="key">■ STOP</span> で止めます。最大 10 分。<b>MP4 VIDEO を選ぶと画面録画</b>になり、DBR-1 の画面と指で触れた場所（丸）が映ります（幅 1280・30fps）。STOP のバーやダイアログは映りません。録り終えた後の画面の <b>Discard</b> で保存したファイルを消し、<b>↻ Retake</b> で消してから同じ設定で録り直します（PATTERN / SONG の画面の録画も同じ）</td></tr>
-<tr><td>PLAY（RECORD のとき）</td><td><b>FREE</b>（既定）= ● Start recording から STOP まで（シーケンスは自分で始める）/ <b>PATTERN</b> = 録り始めと同時に今のパターンを頭から鳴らし、LOOPS 回で止まって 3 秒の余韻を録る / <b>SONG</b> = ソングを頭から最後まで鳴らして止まり、3 秒の余韻を録る。書き出しと違って実際の時間で鳴らすので、DBR-1 の MIDI で鳴らす外部の機材も一緒に録れます（INPUT）。最後の音は切らずに余韻まで残ります</td></tr>
+<tr><td>RECORD</td><td>今鳴っている音をそのまま録音（パッド・ROLL・REV・フィルターも入る）。録音中は画面の左上（スマートフォンは ≡ の位置）の <span class="key">■ STOP</span> で止めます。最大 10 分。<b>MP4 VIDEO を選ぶと画面録画</b>になり、DBR-1 の画面と指で触れた場所（丸）が映ります（幅 1280・30fps）。STOP のバーやダイアログは映りません。止めると、ファイルを作る前に尋ねます: <b>Save</b>（保存）/ <b>↻ Retake</b>（同じ設定で録り直す）/ <b>Discard</b>（保存しない）。選ばずにアプリを離れると保存します。保存の後でも、<b>Discard</b>（保存したファイルを消す）と <b>↻ Retake</b> を使えます。WHAT が PATTERN / SONG の画面の録画は、尋ねずに保存します</td></tr>
+<tr><td>PLAY（RECORD のとき）</td><td><b>FREE</b>（既定）= ● Start recording から STOP まで（シーケンスは自分で始める）/ <b>ON PLAY</b> = ● Start recording の後、▶ PLAY を押すまで待ち、最初のステップから録って、再生を止めると終わる（前後の余分が入らない。REC のカウントインも入らない。待つのをやめるときは左上の ✕）。<b>TAIL</b> を 3 s にすると、止めた後のリバーブ・ディレイの余韻も 3 秒残す / <b>PATTERN</b> = 録り始めと同時に今のパターンを頭から鳴らし、LOOPS 回で止まって 3 秒の余韻を録る / <b>SONG</b> = ソングを頭から最後まで鳴らして止まり、3 秒の余韻を録る。書き出しと違って実際の時間で鳴らすので、DBR-1 の MIDI で鳴らす外部の機材も一緒に録れます（INPUT）。最後の音は切らずに余韻まで残ります</td></tr>
 <tr><td>INPUT（RECORD のとき）</td><td>オーディオインターフェースなどの入力も一緒に録ります（OFF / 入力の機器、CH = 録るチャンネル）。外部の音源を DBR-1 の MIDI で鳴らすとき、その音を DBR-1 の音と時刻をそろえて録ります（DBR-1 の出力の遅れと MIDI… の OFFSET に合わせる）。ALIGN = 入力の合わせ（−100〜+100 ms、+ で入力を前へ。外部音源そのものの反応の遅れで遅れて録れるとき、耳で合わせます）。LEVEL = 足すときの入力の大きさ（AUTO（既定）= 入力の平均の大きさを DBR-1 の音にそろえる / 0〜+24 dB）。足して割れそうなら全体を下げます。保存は 2 つ: 足した音（選んだ形式）と、別々の WAV の ZIP（<b>名前_parts.zip</b> = dbr1.wav・input.wav、同じ長さ・同じ頭）。DAW で後からバランスを変えられます。入力の音は DBR-1 からは出さないので、インターフェースのダイレクトモニターで聞いてください。入力を足すときは、開いた直後の入力の立ち上がりを避けるため、REC を押してから約 0.6 秒後に録り始めます（PATTERN / SONG の再生もそこから）</td></tr>
 </table>
 <div class="note">書き出した音は頭の音から始まります。スマートフォンやタブレットの再生アプリは、再生の始まりを短くフェードインすることがあり、最初の音だけ少し小さく聞こえる場合があります（ファイルには最初の音もそのまま入っています。DAW などで開くと確かめられます）。</div>
@@ -799,9 +800,10 @@
 </table>
 <h3 id="vertical">縦動画・横長の動画（ショート・リール・TikTok・YouTube 向け）</h3>
 <p>FORMAT = MP4 VIDEO で <b>SHAPE</b> を <b>VERTICAL 9:16</b> にすると、縦長（1080×1920・30fps）、<b>WIDE 16:9</b> にすると横長（1920×1080）の動画になります。上半分（TOP）と下半分（BOTTOM）に映すものを別々に選びます。横長は <b>SPLIT</b> で左右（LEFT / RIGHT）にも分けられます。右の見本を見ながら決められます。</p>
+<p>3 つ映したいときは <b>MIDDLE</b>（最初は NONE）も選びます。1 つが大きく、残りの 2 つが小さくなります。大きい方は <b>LARGE</b> で選びます（BOTTOM が最初、または TOP）。たとえば、上にシンセの音、そのすぐ下にドラム、下半分に画面、のように使えます。左右に分けたときは、小さい 2 つが片側に縦に並びます。</p>
 <figure><img src="img/export_video.webp" alt="動画の書き出しの画面"><figcaption>SHAPE = VERTICAL 9:16 のとき。右の見本が、選んだとおりに変わります</figcaption></figure>
 <table>
-<tr><th>TOP / BOTTOM</th><th>映るもの</th></tr>
+<tr><th>TOP / MIDDLE / BOTTOM</th><th>映るもの</th></tr>
 <tr><td>STEPS</td><td>ドラムのステップ。鳴ったステップが光ります（音のないトラックは出しません）。オーディオトラックが鳴っていれば、一番下に波形の行も出ます</td></tr>
 <tr><td>NOTES</td><td>シンセのノートが上から落ちてきて、下の線に届くと鳴ります（シンセを使っていなければドラム）</td></tr>
 <tr><td>PIANO</td><td>右から左へ流れるピアノロール</td></tr>
@@ -979,7 +981,7 @@
 <tr><td>全体フィルター（FLT）</td><td>LP / HP（フェーダーの上下）または BP、12dB / 24dB、reso、AUTO RETURN</td></tr>
 <tr><td>USER（メインフェーダー）</td><td>USER1〜USER8（名前は 5 文字まで）、1 つに割り当て 16 まで（16 トラック × 17 / シンセのパート 4 × 52 / FX・MASTER 14 パラメーター）、量 −100〜+100%（5% 刻み）。今の値に足し引きし 0〜最大で止める</td></tr>
 <tr><td>リバーブ</td><td>size・damp・mix・pre-delay（0〜200ms）。全体に 1 系統、トラックごとに送る量</td></tr>
-<tr><td>ディレイ</td><td>time・feedback・mix・sync（1/4・1/8・1/16・1/32・3/8・付点 8 分・FREE 10ms〜1s）。ステレオ、全体に 1 系統</td></tr>
+<tr><td>ディレイ</td><td>time・feedback・mix・sync（1/3・1/4・1/6・1/8・1/12・1/16・1/32・3/8・付点 8 分・FREE 10ms〜1s）。ステレオ、全体に 1 系統</td></tr>
 <tr><td>ディストーション</td><td>drive・tone・level。トラックごと</td></tr>
 <tr><td>INSERT</td><td>トラックごとに 1 つ: COMP・CHORUS・PHASER・WAH・SWEEP（テンポ同期）・CRUSH・FLANGE。つまみ 2 つ + mix。フィルターの後・DIST の前</td></tr>
 <tr><td>SC / GLUE</td><td>サイドチェイン（きっかけ 1 つ = トラックかシンセのパート S1〜S4、depth、release 30〜630ms）・グルーコンプ（しきい値 0〜−24dB、2:1〜4:1）。ミキサーの MASTER に FX 3 つ（INSERT と同じ種類）と EQ（トラックの EQ と同じ範囲）</td></tr>
