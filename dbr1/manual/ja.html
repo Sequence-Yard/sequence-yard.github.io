@@ -138,7 +138,7 @@
   <li>BANK A の 8 トラック（kick〜tom lo）を使います。入れる先に内容があるときは確認が出ます。↶ で戻せます（TEMPO が GLOBAL のときは BPM は戻りません）。</li>
 </ul>
 <h3 id="demosongs">デモソングを聴く</h3>
-<p>LOAD →「<b>Demo songs…</b>」で、DBR-1 の機能だけで作った 18 曲を読み込めます。読み込んだら PLAY で最後まで流れます（PLAY モードは SONG）。オートメーション（AUTO）、FX シーン、パターンごとのテンポ、ピッチのロックで作ったベースラインなど、どう作られているかを見ながら聴けます。</p>
+<p>LOAD →「<b>Demo songs…</b>」で、DBR-1 の機能だけで作った 19 曲を読み込めます。読み込んだら PLAY で最後まで流れます（PLAY モードは SONG）。オートメーション（AUTO）、FX シーン、パターンごとのテンポ、ピッチのロックで作ったベースラインなど、どう作られているかを見ながら聴けます。</p>
 <figure class="small"><img src="img/demo_songs.webp" alt="Demo songs の画面"><figcaption>Demo songs…</figcaption></figure>
 <table>
 <tr><th>曲</th><th>内容</th></tr>
@@ -173,13 +173,14 @@
 <tr><td>DBR-1</td><td>最初のキット（以前の「Built-in kit」と同じ。色も最初に戻ります）</td></tr>
 <tr><td>808</td><td>定番のリズムマシン風: 808 のキック・スネア・タム 3 つ、クラップ・クラベス・マラカス・コンガ・カウベル、808 のベース</td></tr>
 <tr><td>ACOUSTIC</td><td>生ドラム風: キック・スネア・リムショット・タム 3 つ、ブラシ、タンバリン・シェイカー・カホン、ウッドベース</td></tr>
+<tr><td>SY DRUMS</td><td>生ドラム: キック・スネア・ハイハット 3 種・サイドスティック・リムショット・タム 3 つ・ライド 2 種・クラッシュ 2 種と、タンバリン・シェイカー。ドラムの 14 音は強さのレイヤー入りで、叩く強さで音そのものが変わります（→ <a href="#layers">LAYER</a>）</td></tr>
 <tr><td>CHIPTUNE</td><td>ゲーム機風: 矩形波（12.5・25・50%）・三角波・アルペジオのシンセとベース、8bit のドラム</td></tr>
 <tr><td>LATIN</td><td>コンガ・ボンゴ・ティンバレス・カウベル・アゴゴ・クラベス・ギロ・マラカス・カバサ・ホイッスル</td></tr>
 <tr><td>SYNTH</td><td>シーケンス向けのシンセ・ベース・パッド（すべて C）とキック・スネア・ライザー</td></tr>
 <tr><td>COMPUTER</td><td>しゃべる単語（hello・world・i・am・a・human・computer・you・are・who）と 909 のキック・スネア・アシッドのベース</td></tr>
 <tr><td>POP / TRANCE</td><td>PRESET の POP・TRANCE の 16 音</td></tr>
 <tr><td>ENKAI</td><td>宴会・余興のポン出し用: ドラムロール・ジャーン・正解・不正解・チーン・銅鑼・スライド（下がる / 上がる）・ホイッスル・キラキラの効果音 10 と、自分の音・BGM を入れる空き 6 つ（B03〜B08。鳴り方は TOGGLE = もう一度叩くと止まる）。パフォーマンス画面の ENKAI のページ（→ <a href="#enkai">7</a>）と一緒に使えます</td></tr>
-<tr><td>デモソングの 18 曲</td><td>その曲のキット。音の設定（pitch・フィルター・INSERT・EQ・CHOKE など）も曲と同じです（センド量はパターンが持つので入れ替わりません）</td></tr>
+<tr><td>デモソングの 19 曲</td><td>その曲のキット。音の設定（pitch・フィルター・INSERT・EQ・CHOKE など）も曲と同じです（センド量はパターンが持つので入れ替わりません）</td></tr>
 </table>
 <h3 id="kitimport">手持ちのサンプルパックを読み込む（Import kit…）</h3>
 <p>LOAD →「<b>Import kit…</b>」で、手持ちのサンプルのフォルダやサンプルパックから 16 トラックへ音をまとめて入れます。</p>
@@ -242,7 +243,7 @@
 </div>
 </div>
 <ul>
-  <li><b>S（ソロ）</b>: ソロのものだけを鳴らします。ソロはドラムの 16 トラック・シンセのパート S1〜S4・オーディオトラックの全体で 1 つです（どこかをソロにすると、ソロでないものは全部止まります）。<b>M（ミュート）</b>: 鳴らしません。</li>
+  <li><b>S（ソロ）</b>: ソロのものだけを鳴らします。ソロはドラムの 16 トラック・シンセのパート S1〜S4・オーディオトラックの全体で 1 つです（どこかをソロにすると、ソロでないものは全部止まります）。<b>M（ミュート）</b>: 鳴らしません。どちらも、長いサンプルの途中でもすぐ黙り、外すと続きの位置から聞こえます。ミュート中でも、パッドを叩けばその音は鳴ります。</li>
   <li><b>ALL S / ALL M</b>: 表示中のバンクをまとめて切り替えます（1 つでも ON なら全部 OFF、なければ全部 ON）。タブレットで <b>A+B</b>（16 行）のときは 16 トラック全部です。</li>
   <li>トラック名をタップすると、そのトラックの音が鳴ります。止まっているときにステップを入れたときも、その強さで鳴ります（再生中は、シーケンサがその位置で鳴らします）。鳴らしたくないとき（演奏中に触っても邪魔にならないように）は、ロゴのメニューの Settings…（スマートフォンは ≡ → Settings…）の <b>Sound on track tap</b>・<b>Sound on step input</b> を OFF にしてください。</li>
   <li>色は名前と同じくキット（音の設定）の一部です。プロジェクト・キットのファイルに保存され、↶ で戻せます。Swap with… で入れ替えると色も一緒に移り、LOAD の「Built-in kits…」の DBR-1 で最初の色に戻ります。</li>
@@ -317,7 +318,7 @@
 </ul>
 <h3 id="soundbrowser">音の管理画面（SOUNDS…）</h3>
 <p><b>音の管理画面（SOUNDS）</b>が開き、選択中のトラック（左上の「→ A01 …」）に入れる音を探せます。</p>
-<p><b>上のタブ</b>: <b>USER</b>（自分の音 = 保存フォルダの DBR-1/Samples の音声ファイルと DBR-1/Sounds の音）/ <b>PRESET</b>（内蔵の 192 音。BANK A / BANK B / EXTRA、種類ごとの KICK 10・SNARE 10・TOM 6（808 / 生の hi・mid・lo）・PERC 27（マラカス・タンバリン・カホン・ギロなど GM の打楽器）・BASS 10（すべて C2）・SYNTH 12（チップチューン・シーケンス向け、C4）・PAD 8（スーパーソウ・金属的・スウィープ）・VOX 32（カウント five〜zero と hello・world・i・am・a・human・computer・you・are・who の単語、それぞれ男声 m・女声 f）・FX 15（GM の効果音など）、POP / TRANCE、ENKAI（宴会の効果音 10））/ <b>DEMO</b>（デモソングの音。曲ごと）。</p>
+<p><b>上のタブ</b>: <b>USER</b>（自分の音 = 保存フォルダの DBR-1/Samples の音声ファイルと DBR-1/Sounds の音）/ <b>PRESET</b>（内蔵の 206 音。BANK A / BANK B / EXTRA、種類ごとの KICK 10・SNARE 10・TOM 6（808 / 生の hi・mid・lo）・PERC 27（マラカス・タンバリン・カホン・ギロなど GM の打楽器）・BASS 10（すべて C2）・SYNTH 12（チップチューン・シーケンス向け、C4）・PAD 8（スーパーソウ・金属的・スウィープ）・VOX 32（カウント five〜zero と hello・world・i・am・a・human・computer・you・are・who の単語、それぞれ男声 m・女声 f）・FX 15（GM の効果音など）、POP / TRANCE、SY DRUMS（生ドラム 14）、ENKAI（宴会の効果音 10））/ <b>DEMO</b>（デモソングの音。曲ごと）。</p>
 <p><b>USER のタブ</b>: ALL / UNSORTED（どのタブにも入れていない音）の右に、自分でタブを作って音を振り分けられます（<b>+ TAB</b> で作る、タブの長押しで名前の変更・並べ替え・削除。タブを消しても音は消えません）。各行の <b>TAB ▾</b> で入れるタブを選びます。</p>
 <p><b>各行</b>: ▶ 試聴（トラックに入れずに原音を鳴らす。もう一度か ■ で止まる）/ 名前（<b>タップでトラックへ</b>。画面は閉じないので続けて聴き比べられます）/ <b>カテゴリ</b>（KICK・SNARE・HAT など。タップで選ぶ・New category… で自由な名前も。決めていない音は名前から推測したカテゴリを薄く表示）/ <b>KEY</b>（音の高さ。例: E2・C#5、和音は Dm9 など、音程のはっきりしない打楽器・環境音・ノイズは UNKNOWN。内蔵の音は作ったときの音名、自分の音は DBR-1 が音を調べて推定したキーを薄く表示（初めて開いたときに順に調べます。「…」は調べている途中）。タップでキーの画面: チューナー（推定の音名・ずれ（セント）・周波数）と <b>Use …</b>（オススメのキーにする）、OCTAVE と 12 音のボタン、UNKNOWN、Chord / other…（和音などを入力）、Auto（決めたキーを消して推定に戻す）。決めたキーは濃い色）/ 形式（WAV・MP3・AIFF など、DBRSND = サンプルと音の設定）/ <b>お気に入り度 ★1〜5</b>（同じ ★ をもう一度で 0）/ USER は ⋯ で共有・名前の変更（Rename…: ファイルの名前を変えます。★・カテゴリ・タブはそのまま、トラックに入れた音もそのまま鳴ります）・削除。</p>
 <p><b>絞り込み</b>: Search（名前・カテゴリ・グループ。キーは C#5 のように完全に一致したもの）/ CATEGORY / FORMAT / ★（★n 以上）/ SORT（並び: 一覧の順・名前・お気に入り度・カテゴリ・キー（低い音から）・新しい順）。</p>
@@ -571,7 +572,7 @@
 <tr><td>GROUP</td><td>グループの音量・パン・EQ・エフェクト 3 つのつまみ（→ <a href="#groups">グループ</a>）。MIX → GROUP と同じ値で、プロジェクトに保存します。ダブルタップで元の値へ</td></tr>
 <tr><td>LFO LENGTH</td><td>シンセのパートの LFO 1 / LFO 2 の、テンポに合わせた長さ。1/32〜4 小節を段で動かします。動かすと LFO の SYNC が TEMPO になります。ダブルタップで 1/8。Hz で動かすなら PARAMETER → LFO RATE</td></tr>
 <tr><td>MIDI (external)</td><td>外部の機材へ MIDI を送ります。SEND で値の形を選びます: <b>CC 0–127</b>（下 = 0、上 = 127）/ <b>CC PAN</b>（真ん中 = 64。表示は L64〜C〜R63、パンのように真ん中のあるパラメーター向け）/ <b>PITCH BEND</b>（14bit、真ん中 = 0）/ <b>AFTERTOUCH</b>（チャンネルプレッシャー 0〜127）</td></tr>
-<tr><td>PARAMETER</td><td>パラメーター 1 つ。TARGET で SELECTED TRACK（選択中のトラック）・決まったトラック（17 種類）、シンセのパート S1〜S4（その音色で使っているつまみ）か、FX / MASTER（13 種類）を選びます</td></tr>
+<tr><td>PARAMETER</td><td>パラメーター 1 つ。TARGET で SELECTED TRACK（選択中のトラック）・決まったトラック（17 種類）、シンセのパート S1〜S4（その音色で使っているつまみ）か、FX / MASTER（13 種類）を選びます。LFO RATE の隣の <b>LFO LENGTH</b> は、上の LFO LENGTH（テンポに合わせた長さ）に切り替えます。<br><b>RANGE</b> の MIN と MAX で、その部品が動かす範囲を決められます（LFO LENGTH でも）。例えば CUTOFF を狭くしておけば、ライブで回しすぎず、つまみ全体でその間を細かく動かせます。範囲がかかるのはその部品だけです。今の値が範囲の外なら、動かしたときに範囲に入ります。FULL で全体に戻ります</td></tr>
 </table>
 <p>ON RELEASE: <b>RETURN</b> = 指を離すと戻る（FLT・USER は中央、パラメーターは触る前の値）、<b>STAY</b> = そのまま。フェーダーは触れた位置へ動き、ノブは上下（または左右）にドラッグして回します。ゆっくり動かすと細かく、速く動かすほど大きく（最大 4 倍）変わるので、端から端まで 1 回で動かせます。</p>
 <h3>MIDI の部品</h3>
@@ -690,12 +691,12 @@
 
 <h3 id="synthsound">音を作る（SOUND）</h3>
 <figure><img src="img/synth_preset.webp" alt="プリセットの一覧"><figcaption>PRESET ▾ の一覧。種類で絞り込み、タップで入れて試し弾き</figcaption></figure>
-<p><b>PRESET ▾</b>（左の列の一番上）: 内蔵の音色 137 種類（BASS / LEAD / BRASS / STRINGS / PAD / CHOIR / KEYS / METAL = ベル・金属音 / PLUCK / MORPH = ウェーブテーブルで形が移り変わる音 / ARP / FX）から選びます。タップで入れて試し弾きし、開いたまま次を試せます（↶ で戻せます。ミキサー・MIDI・パートの名前は変わりません）。下の欄に名前を付けて <b>SAVE</b> すると、今の音色を <b>USER</b> に残せます（端末に保存。× で消す）。ボタンの下に最後に入れたプリセットの名前が出ます。一覧では今の音色に <b>✓</b> が付き（上にも「今の音」）、開くとその音の所まで送ります。右上の <b>🔍 名前で探す</b> に文字を入れると、名前で絞り込めます（× で消す）。</p>
-<p><b>🎲 RANDOM</b>（PRESET ▾ の下）: 音を作る部分（OSC / FM・FILTER・AMP・LFO）を、音楽で使える範囲ででたらめに変えて試し弾きします。押すたびに別の音になります（↶ で戻せます）。音源の方式（ANALOG / FM / SAMPLE）・VOICE・ARP・FX・ミキサーはそのままです。気に入った音は PRESET ▾ の SAVE で残せます。</p>
-<p>左の番号の順に進むと、シンセの音作りの基本どおりに音ができます（上の流れの図からも選べます。<b>NEXT ▶</b> で次へ、<b>KEYS</b> で下の鍵盤を出して試し弾き。鍵盤の左の <b>VEL</b> のタップで弾く強さを 30 → 64 → 100 → 127 と変えられるので、強さでフィルターが開く VEL→FLT なども確かめられます）。どのページも、左に絵（波形・フィルターの形・エンベロープなど）、右に設定です。</p>
+<p><b>PRESET ▾</b>（左の列の一番上）: 内蔵の音色 173 種類（BASS / LEAD / BRASS / STRINGS / PAD / CHOIR / KEYS / METAL = ベル・金属音 / PLUCK / MORPH = ウェーブテーブルで形が移り変わる音 / ARP / FX）から選びます。タップで入れて試し弾きし、開いたまま次を試せます（↶ で戻せます。ミキサー・MIDI・パートの名前は変わりません）。下の欄に名前を付けて <b>SAVE</b> すると、今の音色を <b>USER</b> に残せます（端末に保存。× で消す）。ボタンの下に最後に入れたプリセットの名前が出ます。一覧では今の音色に <b>✓</b> が付き（上にも「今の音」）、開くとその音の所まで送ります。右上の <b>🔍 名前で探す</b> に文字を入れると、名前で絞り込めます（× で消す）。</p>
+<p><b>🎲 RANDOM</b>（PRESET ▾ の下）: 音を作る部分（OSC / FM・FILTER・AMP・LFO）を、音楽で使える範囲ででたらめに変えて試し弾きします。押すたびに別の音になります（↶ で戻せます）。音源の方式（ANALOG・FM・BASS・ORGAN など）・VOICE・ARP・FX・ミキサーはそのままです。気に入った音は PRESET ▾ の SAVE で残せます。</p>
+<p>左の番号の順に進むと、シンセの音作りの基本どおりに音ができます（上の流れの図からも選べます。<b>NEXT ▶</b> で次へ、<b>KEYS</b> で下の鍵盤を出して試し弾き。鍵盤の左の <b>VEL</b> のタップで弾く強さを 30 → 64 → 100 → 127 と変えられるので、強さでフィルターが開く VEL→FLT なども確かめられます。<b>PEDAL</b>（2.2.2）を点けると、サスティンペダルを踏んだように、指を離した後も音が伸びます。もう一度押すか、画面を離れると止まります）。どのページも、左に絵（波形・フィルターの形・エンベロープなど）、右に設定です。</p>
 <table>
 <tr><th>ページ</th><th>内容</th></tr>
-<tr><td>1 OSC / FM / SAMPLE</td><td><b>ENGINE</b> で音源の方式を選びます。<b>ANALOG</b> = 波形 2 つ（SAW / SQR / TRI / SIN / PULSE / SUPER = 7 本重ねたのこぎり波 / WT = ウェーブテーブル）+ ノイズを混ぜる（2 つ目は半音・微調整でずらせる、PW = パルスの幅、SUPER の DETUNE / SPREAD）。<b>SUB</b> = OSC 1 の 1 オクターブ下（<b>SUB OCT</b> で 2 オクターブ下）の矩形波を足して太く。<b>DRIFT</b> = 音ごとに高さとフィルターを少しずつずらして揺らす（アナログらしい太さ）。<b>OSC MOD</b>: <b>SYNC</b>（OSC 2 を OSC 1 の周期で頭に戻す。OSC 2 の SEMI や PITCH ENV を上げると定番のシンクのリード）・<b>RING</b>（OSC 1 × OSC 2 を混ぜる。金属的・鐘のような音）・<b>PITCH ENV</b>（フィルターのエンベロープで音程を動かす、±24 半音。<b>ENV TO</b> = OSC 2 だけか BOTH = 両方）。SYNC は OSC 2 が、RING は OSC 1・2 とも SAW / SQR / TRI / SIN / PULSE のときに効きます。<b>WT</b> は少しずつ形の違う波形を並べた表（ウェーブテーブル）を読み、<b>POSITION</b> で表のどこを鳴らすかを選びます。表は内蔵の 12 種（BASIC / PWM / HARMONIC / VOWEL / SYNC / FM / FOLD / ORGAN / GROWL / COMB / DIGITAL / SPECTRAL）か、<b>LOAD WAV…</b> で自分の WAV（1 周期 2048 サンプルを並べた形。clm の情報があればその長さで区切る、最大 64 周期）。表は 1 つのパートに 1 つで、OSC 2 を WT にしたときも OSC 1 と同じ表を読みます。OSC 2 の <b>LINK</b> が ON（最初）なら POSITION も OSC 1 と同じ、OFF にすると OSC 2 だけの <b>POSITION</b> を決められます（表の絵に細い線で出ます。ENV→POS と LFO は両方を同じだけ動かし、オートメーションの線 WT POS は OSC 1 を動かします）。POSITION は <b>ENV→POS</b>（専用のエンベロープ）・LFO の行き先 <b>WT POS</b>・オートメーションの線 <b>WT POS</b>・<b>KEY &gt; POS</b>（鍵盤の高さ。+ なら高い音ほど表の後ろへ、C4 から 2 オクターブで最大）・<b>VEL &gt; POS</b>（強さ。+ なら弱い音ほど前へ、127 はそのまま）で動かせます。<b>READ</b> = 表の読み方: <b>SMOOTH</b>（隣の周期を混ぜてなめらかに）/ <b>STEP</b>（混ぜずに近い周期へ切り替える。POSITION を動かすと段々でザラッとした昔のウェーブテーブルらしい変わり方）/ <b>LO-FI</b>（STEP に加えて波形を粗く。<b>BITS</b> = 8 / 6 / 4 / 3 / 2 ビット、下げるほど荒れた音）。POSITION のエンベロープは <b>ADSR</b> か <b>STEPS</b>: STEPS は段（<b>STEPS</b> = 1〜8 個）ごとに時間（<b>TIME</b>）と高さ（<b>LEVEL</b>）を決め、0 から順に直線で動きます。絵の点をタップで段を選び、上下になぞると高さ。<b>LOOP</b> = <b>OFF</b>（最後の段の高さで止まる）/ <b>HOLD</b>（<b>FROM</b>〜<b>TO</b> の段を押している間くり返し、離すとその後の段へ）/ <b>FREE</b>（離してもくり返す）。くり返す所は絵に色が付きます。<b>FM</b> = 4 つのオペレーターが揺らし合う（アルゴリズム 8 種、各 RATIO・FINE・LEVEL・ATTACK・DECAY・SUSTAIN、FEEDBACK、VEL &gt; MOD、CAR ENV）。<b>RATIO</b> は段（1 以下は 1/4、上は 1/2 ごと）、<b>FINE</b> は段の間（真ん中ほど細かく動きます。少しずらすとうなり、大きくずらすと鐘のような金属的な響き）。<b>VEL &gt; MOD</b> = 強さで揺らす深さを変える量（上げるほど、弱い音は丸く・強い音は明るく。<b>DEPTH</b> = オペレーターどうしで揺らす深さの倍率（×1〜×4。×1 = 標準、上げるほど金属的でギラッとした倍音になります。FEEDBACK には掛かりません）。0 = 強さで変えない）。<b>ATTACK</b> = オペレーターの立ち上がり（左端の AMP = AMP の A と同じ）。揺らす側を遅くすると、鳴り始めは丸く・後から明るくなります。<b>CAR ENV</b> を ON にすると、聞こえる側（キャリア）も自分の ATTACK・DECAY・SUSTAIN で鳴ります（AMP はその上から全体に掛かります）。OFF なら今までどおり AMP だけ。キャリアごとに減り方を変えられるので、ベルの短いアタックと長い余韻を別々に作れます。アルゴリズムのボタンにはつながりの小さな絵。図では、聞こえる音（キャリア）が塗りの箱で下の OUT へ、揺らす側（モジュレーター）が枠の箱で、矢印の先の音を揺らします。線が太く明るいほど強く揺らします（レベル）。箱をタップするとそのオペレーターを選びます。<b>SAMPLE</b> = 録った音・ファイルを鍵盤の高さで鳴らす（→ 下の「SAMPLE」）</td></tr>
+<tr><td>1 OSC / FM / SAMPLE / 楽器</td><td><b>ENGINE</b> で音源の方式を選びます。<b>ANALOG</b> = 波形 2 つ（SAW / SQR / TRI / SIN / PULSE / SUPER = 7 本重ねたのこぎり波 / WT = ウェーブテーブル）+ ノイズを混ぜる（2 つ目は半音・微調整でずらせる、PW = パルスの幅、SUPER の DETUNE / SPREAD）。<b>SUB</b> = OSC 1 の 1 オクターブ下（<b>SUB OCT</b> で 2 オクターブ下）の矩形波を足して太く。<b>DRIFT</b> = 音ごとに高さとフィルターを少しずつずらして揺らす（アナログらしい太さ）。<b>OSC MOD</b>: <b>SYNC</b>（OSC 2 を OSC 1 の周期で頭に戻す。OSC 2 の SEMI や PITCH ENV を上げると定番のシンクのリード）・<b>RING</b>（OSC 1 × OSC 2 を混ぜる。金属的・鐘のような音）・<b>PITCH ENV</b>（フィルターのエンベロープで音程を動かす、±24 半音。<b>ENV TO</b> = OSC 2 だけか BOTH = 両方）。SYNC は OSC 2 が、RING は OSC 1・2 とも SAW / SQR / TRI / SIN / PULSE のときに効きます。<b>WT</b> は少しずつ形の違う波形を並べた表（ウェーブテーブル）を読み、<b>POSITION</b> で表のどこを鳴らすかを選びます。表は内蔵の 12 種（BASIC / PWM / HARMONIC / VOWEL / SYNC / FM / FOLD / ORGAN / GROWL / COMB / DIGITAL / SPECTRAL）か、<b>LOAD WAV…</b> で自分の WAV（1 周期 2048 サンプルを並べた形。clm の情報があればその長さで区切る、最大 64 周期）。表は 1 つのパートに 1 つで、OSC 2 を WT にしたときも OSC 1 と同じ表を読みます。OSC 2 の <b>LINK</b> が ON（最初）なら POSITION も OSC 1 と同じ、OFF にすると OSC 2 だけの <b>POSITION</b> を決められます（表の絵に細い線で出ます。ENV→POS と LFO は両方を同じだけ動かし、オートメーションの線 WT POS は OSC 1 を動かします）。POSITION は <b>ENV→POS</b>（専用のエンベロープ）・LFO の行き先 <b>WT POS</b>・オートメーションの線 <b>WT POS</b>・<b>KEY &gt; POS</b>（鍵盤の高さ。+ なら高い音ほど表の後ろへ、C4 から 2 オクターブで最大）・<b>VEL &gt; POS</b>（強さ。+ なら弱い音ほど前へ、127 はそのまま）で動かせます。<b>READ</b> = 表の読み方: <b>SMOOTH</b>（隣の周期を混ぜてなめらかに）/ <b>STEP</b>（混ぜずに近い周期へ切り替える。POSITION を動かすと段々でザラッとした昔のウェーブテーブルらしい変わり方）/ <b>LO-FI</b>（STEP に加えて波形を粗く。<b>BITS</b> = 8 / 6 / 4 / 3 / 2 ビット、下げるほど荒れた音）。POSITION のエンベロープは <b>ADSR</b> か <b>STEPS</b>: STEPS は段（<b>STEPS</b> = 1〜8 個）ごとに時間（<b>TIME</b>）と高さ（<b>LEVEL</b>）を決め、0 から順に直線で動きます。絵の点をタップで段を選び、上下になぞると高さ。<b>LOOP</b> = <b>OFF</b>（最後の段の高さで止まる）/ <b>HOLD</b>（<b>FROM</b>〜<b>TO</b> の段を押している間くり返し、離すとその後の段へ）/ <b>FREE</b>（離してもくり返す）。くり返す所は絵に色が付きます。<b>FM</b> = 4 つのオペレーターが揺らし合う（アルゴリズム 8 種、各 RATIO・FINE・LEVEL・ATTACK・DECAY・SUSTAIN、FEEDBACK、VEL &gt; MOD、CAR ENV）。<b>RATIO</b> は段（1 以下は 1/4、上は 1/2 ごと）、<b>FINE</b> は段の間（真ん中ほど細かく動きます。少しずらすとうなり、大きくずらすと鐘のような金属的な響き）。<b>VEL &gt; MOD</b> = 強さで揺らす深さを変える量（上げるほど、弱い音は丸く・強い音は明るく。<b>DEPTH</b> = オペレーターどうしで揺らす深さの倍率（×1〜×4。×1 = 標準、上げるほど金属的でギラッとした倍音になります。FEEDBACK には掛かりません）。0 = 強さで変えない）。<b>ATTACK</b> = オペレーターの立ち上がり（左端の AMP = AMP の A と同じ）。揺らす側を遅くすると、鳴り始めは丸く・後から明るくなります。<b>CAR ENV</b> を ON にすると、聞こえる側（キャリア）も自分の ATTACK・DECAY・SUSTAIN で鳴ります（AMP はその上から全体に掛かります）。OFF なら今までどおり AMP だけ。キャリアごとに減り方を変えられるので、ベルの短いアタックと長い余韻を別々に作れます。アルゴリズムのボタンにはつながりの小さな絵。図では、聞こえる音（キャリア）が塗りの箱で下の OUT へ、揺らす側（モジュレーター）が枠の箱で、矢印の先の音を揺らします。線が太く明るいほど強く揺らします（レベル）。箱をタップするとそのオペレーターを選びます。<b>SAMPLE</b> = 録った音・ファイルを鍵盤の高さで鳴らす（→ 下の「SAMPLE」）</td></tr>
 <tr><td>2 FILTER</td><td>フィルター（LP / HP / BP など）・CUTOFF・RESO、エンベロープ（ADSR）とその量（ENV AMT、マイナスも）、KEY TRACK（高い音ほど開く）、VEL（強いほど開く）、<b>DRIVE</b>（フィルターの手前で歪ませる。フィルターが OFF でも効きます）</td></tr>
 <tr><td>3 AMP</td><td>音量のエンベロープ（ATTACK / DECAY / SUSTAIN / RELEASE）。RELEASE を伸ばしても余韻が聞こえにくいときは、フィルターが先に閉じています。FILTER の RELEASE も上げてください（そのときは AMP に知らせと <b>MATCH FILTER RELEASE</b> が出て、押すと AMP と同じ長さになります）。</td></tr>
 <tr><td>4 LFO</td><td>ゆっくり揺らす: 波形（SINE / TRI / SAW = 上がる / RAMP = 下がる / SQR / S&amp;H = 1 周ごとにでたらめな値）・RATE・DEPTH と揺らす先（PITCH = ビブラート / CUTOFF = ワウ / AMP = トレモロ / PW / WT POS = ウェーブテーブルの位置）。PW は波形に PULSE、WT POS は WT を使っているときだけ選べます。MIDI キーボードのモジュレーションホイールは LFO 1 の DEPTH に足されます（揺らす先が OFF ならビブラート）。LFO は <b>LFO 1</b> と <b>LFO 2</b> の 2 つ（同じ揺らす先なら揺れが重なります）。<b>SYNC</b> = <b>HZ</b>（RATE で速さ）か <b>TEMPO</b>（<b>LENGTH</b> = 1/32〜4 小節の 1 周。1/3・1/6・1/12・1/24 は 3 連符。BPM に合い、再生中は小節にそろいます）。LFO 1 だけ <b>DELAY</b>（鳴らし始めからだんだん深く、0〜5 秒）と <b>KEY SYNC</b>（ノートごとに頭から）</td></tr>
@@ -703,6 +704,17 @@
 <tr><td>6 FX</td><td>エフェクトのスロット 4 つ。EFFECTS（COMP / CHORUS / PHASER / WAH / SWEEP / CRUSH / FLANGE / <b>DIST</b> = 歪み / <b>EQ</b> = LOW・MID・HIGH を ±12dB / <b>WIDTH</b> = 左右の広がり / <b>ENSEMBLE</b> = ストリングマシンのような厚み / <b>DRIVE</b> = アシッドのベース向けの荒い歪み。低音はきれいに残し、フィルターの RESO の山を強く歪ませるので、カットオフを回すと表情が大きく変わります。MODE で荒さを A（素直）〜 B（硬くつぶす）〜 C（中域が噛みつく）〜 D（一番暴れる）と回して選べ、間の位置は 2 つを混ぜた音。DIST はなめらかで均一な歪み / <b>VOCODER</b> = オーディオトラックの声でこのパートの音をしゃべらせ・歌わせるボコーダー。和音を弾くと声が帯域ごとに音の形を決めます。声が鳴っていない間は無音。FORMANT で声の太さ（±12 半音）、CONSONANT で子音（言葉の聞き取りやすさ）。オーディオトラックの音量を MIX で下げてもボコーダーには届くので、ボコーダーの音だけを聞けます）と、遊びで使える FUN 9 種: <b>GATE</b>（16 ステップのパターンで音量を刻む）・<b>AUTO PAN</b>（テンポに合わせて左右）・<b>STUTTER</b>（拍の頭でときどき短くくり返す）・<b>TAPE STOP</b>（小節の終わりでテープが止まるように）・<b>REVERSE</b>（ときどき直前を逆向きに）・<b>VOWEL</b>（母音のフィルター）・<b>RESONATOR</b>（決めた音で響く）・<b>RING MOD</b>（金属的な音）・<b>LO-FI</b>（テープの揺れ・こもり）。<b>MOVE</b> で順番を入れ替え（つなぐ順で音が変わります）、BYPASS で一時的に外す。選んだエフェクトの絵・説明・使い方のこつも出ます</td></tr>
 <tr><td>7 OUTPUT</td><td>音量・PAN・EQ（3 バンド）・REVERB / DELAY へのセンド（リズムのトラックと同じマスターの FX。6 FX のページの右上にも同じつまみ。FX タブで REVERB / DELAY が OFF のままセンドを上げると、そう知らせて ON にするボタンが出ます）、出力先 <b>OUTPUT</b>（出力が 3 チャンネル以上の USB の機器をつないでいるとき。→ <a href="#multiout">マルチアウト</a>）と、MIDI（→ 下の「MIDI」）</td></tr>
 </table>
+<h3 id="instruments">楽器の音源（BASS / ORGAN / EP / GUITAR / HORNS）</h3>
+<p><b>ENGINE</b> の下の段の 5 つは、弾くたびに計算して鳴らす楽器です（録音は使いません）。<b>PRESET ▾</b> の BASS・KEYS・PLUCK・BRASS にすぐ使える音色があります。立ち上がりと消え方は楽器が決めるので、AMP のページは <b>GAIN</b> だけが効きます。FILTER・LFO・FX のスロット・ミキサーはほかの音源と同じに使えます。楽器のつまみは、オートメーションの線では動かせません。</p>
+<table>
+<tr><th>ENGINE</th><th>内容</th></tr>
+<tr><td>BASS</td><td>指で弾くエレキベース。1 音ずつ鳴ります。<b>LEGATO</b> = 鍵を押したまま次を押したときのつなぎ方（OFF / HAMMER / SLIDE。近い音はハンマリング、離れた音はスライド）、<b>SLIDE TIME</b> = すべる時間。ピアノロールの SLIDE を付けたノートは、いつもすべります。<b>GHOST</b> = この強さより弱い音は、弦にさわるだけの音に。<b>TONE</b>（明るさ）・<b>PLUCK</b>（はじく強さ）・<b>FRET</b>（金属の音）・<b>MUTE</b>（手のひらで消す量）・<b>PICKUP</b>（マイクの場所）・<b>DRIVE</b></td></tr>
+<tr><td>ORGAN</td><td><b>DRAWBARS</b>（9 本、0〜8）で音色を作ります。<b>PERCUSSION</b> = 鍵を押した頭に付く音（<b>LEVEL</b> / <b>PITCH</b> / <b>DECAY</b>）、<b>CLICK</b> = 鍵の「カチッ」という音、<b>DRIVE</b>。<b>SPEAKER</b> = ROTARY（回るスピーカー）/ DIRECT、<b>SPEED</b> で回転がゆっくりから速くへ、<b>CABINET</b> = 箱の響き。ピッチベンドは効きません</td></tr>
+<tr><td>EP</td><td>金属の小さな板をたたく電気ピアノ。<b>GROWL</b> = 強く弾いたときのうなり、<b>ATTACK</b> / <b>DECAY</b> / <b>RELEASE</b>、<b>DRIVE</b> / <b>TONE</b>、<b>TREMOLO</b>（DEPTH / RATE / MONO か STEREO）</td></tr>
+<tr><td>GUITAR</td><td>ピックで弾くエレキギター。和音はストロークになります（<b>STRUM</b> = 弦から弦への時間、<b>STROKE</b> = AUTO / DOWN / UP）。<b>SCRATCH</b> = この強さより弱い音は「チャッ」というミュートに。<b>PALM MUTE</b>・<b>PICKUP</b>・<b>PICK</b>・<b>TONE</b>・<b>DRIVE</b></td></tr>
+<tr><td>HORNS</td><td>トランペット 2 本・サックス・トロンボーンが、押さえた和音を分けて吹きます。<b>LINEUP</b> で編成（SECTION / TRUMPETS / SAXES / TROMBONES / 1 本ずつ）。鍵盤の一番下のほうは奏法の切り替えです: <b>D1</b> を押しながら弾くとふくらみ（<b>SWELL</b> = その時間）、<b>C1</b> を押しながら鍵を離すと音が下に落ちます（<b>FALL</b>）。<b>LOOSE</b> = 奏者どうしのずれ、<b>DOUBLING</b> = 重ねて厚く、<b>WIDTH</b> = 左右の広がり</td></tr>
+</table>
+<p>PRESET ▾ の KEYS にある <b>SY Piano</b> は、25 の高さ × 強さ 3 段の音を使うピアノ（SAMPLE）です。初めて選んだときは、読み込みに少し時間がかかります。</p>
 
 <figure><img src="img/synth_sound.webp" alt="音作りの 1 OSC"><figcaption>SOUND の 1 OSC。左の番号の順・上の流れの図で進み、下の鍵盤で試し弾き</figcaption></figure>
 <figure><img src="img/synth_fx.webp" alt="エフェクトのスロット"><figcaption>6 FX。スロット 4 つに EFFECTS と FUN（GATE など）を入れます（例: Bounce Sequence の S2 = GATE → CHORUS）</figcaption></figure>
@@ -718,7 +730,7 @@
 
 <h3 id="synthmidi">MIDI・オートメーション・書き出し</h3>
 <ul>
-  <li><b>MIDI IN</b>（7 OUTPUT の MIDI）: パートごとに受けるチャンネル（既定 S1〜S4 = ch 2〜5。ドラムの ch 10 とは別。MIDI… の IN CH に 2〜5 のどれかを選んでいるときは、そのチャンネルはリズムのトラック用になり、そのパートの IN は OFF が既定です）。そのチャンネルの MIDI キーボードの音でパートが鳴り、REC 中は記録します。ピッチベンドとモジュレーションホイールも効きます（この 2 つは記録しません）。</li>
+  <li><b>MIDI IN</b>（7 OUTPUT の MIDI）: パートごとに受けるチャンネル（既定 S1〜S4 = ch 2〜5。ドラムの ch 10 とは別。MIDI… の IN CH に 2〜5 のどれかを選んでいるときは、そのチャンネルはリズムのトラック用になり、そのパートの IN は OFF が既定です）。そのチャンネルの MIDI キーボードの音でパートが鳴り、REC 中は記録します。ピッチベンドとモジュレーションホイールも効きます（この 2 つは記録しません）。<b>サスティンペダル</b>（CC 64、2.2.2）も使えます。踏んでいる間に離した鍵の音は、ペダルを上げるまで伸び、REC では伸ばした長さのノートとして記録します。MIDI… の CC MAP で CC 64 をほかの項目に割り当てると、ペダルとしては使わなくなります。</li>
   <li><b>MIDI OUT</b>: パートごとに送るチャンネルと、送り先 <b>SEND TO</b>（MIDI OUTPUT = MIDI… の OUT の機器 / つないでいる機器のポート。端末に保存。選んだ機器をつないでいない間は送りません）。シーケンスの音は長さどおり、鍵盤の音は離したときにノートオフ。ARP が ON なら刻んだアルペジオの音を送ります。<b>MIDI ONLY</b> = DBR-1 の中では鳴らさず、外のシンセだけを鳴らします（アルペジエーターも動きます）。</li>
   <li><b>CC</b>: 外のつまみでパートの音を動かせます（番号は MIDI… の CC MAP… の SYNTH の列。LEARN でも）。TARGET が SELECTED TRACK のときは、パートの IN のチャンネルに来た CC と、SYN の画面を開いている間に MIDI… の IN の CH に来た CC が、そのパートに効きます。CH 1-16 = TRACKS のときは、SYNTH の列の項目だけが、パートの IN のチャンネルで効きます。CC の SEND が ON なら、動かしたつまみをパートの MIDI OUT へ送ります。</li>
   <li><b>パフォーマンス画面</b>（→ <a href="#performscreen">7</a>）: ボタンの MUTE / SOLO と <b>SYNTH FX</b>（スロットの ON / OFF）・<b>SYNTH SOUND</b>（発音方式・波形・ウェーブテーブル・FM ALGO の切り替え）、フェーダー・ノブの PARAMETER で S1〜S4 を選べます。メインフェーダーの <a href="#macro">USER</a> にも、パートのつまみを割り当てられます。</li>
@@ -786,7 +798,7 @@
 <tr><td>PATTERN</td><td>今のパターンを 1〜16 回くり返し。再生よりずっと速く作ります</td></tr>
 <tr><td>SONG</td><td>SONG タブの並びを最初から最後まで</td></tr>
 <tr><td>RECORD</td><td>今鳴っている音をそのまま録音（パッド・ROLL・REV・フィルターも入る）。録音中は画面の左上（スマートフォンは ≡ の位置）の <span class="key">■ STOP</span> で止めます。最大 10 分。<b>MP4 VIDEO を選ぶと画面録画</b>になり、DBR-1 の画面と指で触れた場所（丸）が映ります（幅 1280・30fps）。STOP のバーやダイアログは映りません。止めると、ファイルを作る前に尋ねます: <b>Save</b>（保存）/ <b>↻ Retake</b>（同じ設定で録り直す）/ <b>Discard</b>（保存しない）。選ばずにアプリを離れると保存します。保存の後でも、<b>Discard</b>（保存したファイルを消す）と <b>↻ Retake</b> を使えます。WHAT が PATTERN / SONG の画面の録画は、尋ねずに保存します</td></tr>
-<tr><td>PLAY（RECORD のとき）</td><td><b>FREE</b>（既定）= ● Start recording から STOP まで（シーケンスは自分で始める）/ <b>ON PLAY</b> = ● Start recording の後、▶ PLAY を押すまで待ち、最初のステップから録って、再生を止めると終わる（前後の余分が入らない。REC のカウントインも入らない。待つのをやめるときは左上の ✕）。<b>TAIL</b> を 3 s にすると、止めた後のリバーブ・ディレイの余韻も 3 秒残す / <b>PATTERN</b> = 録り始めと同時に今のパターンを頭から鳴らし、LOOPS 回で止まって 3 秒の余韻を録る / <b>SONG</b> = ソングを頭から最後まで鳴らして止まり、3 秒の余韻を録る。書き出しと違って実際の時間で鳴らすので、DBR-1 の MIDI で鳴らす外部の機材も一緒に録れます（INPUT）。最後の音は切らずに余韻まで残ります</td></tr>
+<tr><td>PLAY（RECORD のとき）</td><td><b>FREE</b>（既定）= ● Start recording を押すとすぐに録り始め、STOP まで（シーケンスは自分で始める）/ <b>ON PLAY</b> = ● Start recording の後、▶ PLAY を押すまで待ち、最初のステップから録って、再生を止めると終わる（前後の余分が入らない。REC のカウントインも入らない。待つのをやめるときは左上の ✕）。<b>TAIL</b> を 3 s にすると、止めた後のリバーブ・ディレイの余韻も 3 秒残す / <b>PATTERN</b> = 録り始めと同時に今のパターンを頭から鳴らし、LOOPS 回で止まって 3 秒の余韻を録る / <b>SONG</b> = ソングを頭から最後まで鳴らして止まり、3 秒の余韻を録る。書き出しと違って実際の時間で鳴らすので、DBR-1 の MIDI で鳴らす外部の機材も一緒に録れます（INPUT）。最後の音は切らずに余韻まで残ります</td></tr>
 <tr><td>INPUT（RECORD のとき）</td><td>オーディオインターフェースなどの入力も一緒に録ります（OFF / 入力の機器、CH = 録るチャンネル）。外部の音源を DBR-1 の MIDI で鳴らすとき、その音を DBR-1 の音と時刻をそろえて録ります（DBR-1 の出力の遅れと MIDI… の OFFSET に合わせる）。ALIGN = 入力の合わせ（−100〜+100 ms、+ で入力を前へ。外部音源そのものの反応の遅れで遅れて録れるとき、耳で合わせます）。LEVEL = 足すときの入力の大きさ（AUTO（既定）= 入力の平均の大きさを DBR-1 の音にそろえる / 0〜+24 dB）。足して割れそうなら全体を下げます。保存は 2 つ: 足した音（選んだ形式）と、別々の WAV の ZIP（<b>名前_parts.zip</b> = dbr1.wav・input.wav、同じ長さ・同じ頭）。DAW で後からバランスを変えられます。入力の音は DBR-1 からは出さないので、インターフェースのダイレクトモニターで聞いてください。入力を足すときは、開いた直後の入力の立ち上がりを避けるため、REC を押してから約 0.6 秒後に録り始めます（PATTERN / SONG の再生もそこから）</td></tr>
 </table>
 <div class="note">書き出した音は頭の音から始まります。スマートフォンやタブレットの再生アプリは、再生の始まりを短くフェードインすることがあり、最初の音だけ少し小さく聞こえる場合があります（ファイルには最初の音もそのまま入っています。DAW などで開くと確かめられます）。</div>
@@ -944,7 +956,7 @@
 <tr><td>元に戻す</td><td>100 回まで（ステップ・キット・ソング・パターンのテンポ）</td></tr>
 <tr><td>オートメーション</td><td>パターンごと。ステップごとのロック、または 1 ステップ 8 点の線。トラック 17・FX / MASTER 14 のパラメーター（シンセのパートは線とノートごとのロック・52 パラメーター）</td></tr>
 <tr><td>オーディオトラック</td><td>1。ソングの行ごとに音声を 1 つ（WAV・AIFF・MP3・M4A・OGG・FLAC、または録音）。16bit のステレオかモノラルで持ち、1 つ 96MB まで（48kHz のステレオで約 8 分、モノラルで約 17 分）、1 つのプロジェクトで合計 128MB まで。始まりの調整 ±60 秒（1ms 単位）。エフェクトのスロット 4。オートメーション・サイドチェインの対象外</td></tr>
-<tr><td>シンセのパート</td><td>4（S1〜S4）。ノートはパターンごとに 1 パート 512 まで、位置・長さは 1/64。1/16 / 1/16T / 1/8T、パートごとの長さ 1〜64。音源 ANALOG（波形 7 種 × 2 + ノイズ）/ FM（4 オペレーター・8 アルゴリズム）/ SAMPLE（マルチサンプル 128 ゾーン・64MB まで）。POLY 1〜24 / MONO（GLIDE）、アルペジエーター、エフェクトのスロット 4（順番を入れ替え可）。同時発音数は全体で 16〜64（Max synth voices）。MIDI IN / OUT はパートごとのチャンネル・送り先、ピッチベンド（0〜±24 半音）・モジュレーションホイール</td></tr>
+<tr><td>シンセのパート</td><td>4（S1〜S4）。ノートはパターンごとに 1 パート 512 まで、位置・長さは 1/64。1/16 / 1/16T / 1/8T、パートごとの長さ 1〜64。音源 ANALOG（波形 7 種 × 2 + ノイズ）/ FM（4 オペレーター・8 アルゴリズム）/ SAMPLE（マルチサンプル 128 ゾーン・64MB まで）/ BASS / ORGAN / EP / GUITAR / HORNS（その場で計算する楽器）。POLY 1〜24 / MONO（GLIDE）、アルペジエーター、エフェクトのスロット 4（順番を入れ替え可）。同時発音数は全体で 16〜64（Max synth voices）。MIDI IN / OUT はパートごとのチャンネル・送り先、ピッチベンド（0〜±24 半音）・モジュレーションホイール</td></tr>
 </table>
 
 <h3>サンプルと音</h3>
@@ -958,8 +970,8 @@
 <tr><td>サンプリング</td><td>内蔵マイク / USB の入力機器 / DBR-1 自身の出力（リサンプリング、BARS 1〜8 小節・PAD の単音は最長 10 秒）から 60 秒まで（48kHz。2 チャンネル（L+R・1+2 など）とリサンプリングはステレオ、L / R・1 チャンネルはモノラル。左右が同じならモノラル）。編集・スライス・STRETCH は左右そろえて行う。スライス最大 16、タイムストレッチ 50〜200%（音の高さはそのまま）。WAV（16bit、ステレオなら 2ch、RATE で 8〜32kHz にも）で保存。BIT 12 / 8 も選べる</td></tr>
 <tr><td>チャンネル</td><td>モノラル / ステレオ（ステレオの音はトラックのフィルター・INSERT・DIST・EQ も左右に。pan は左右のバランス）</td></tr>
 <tr><td>メモリ</td><td>16bit で保持。メモリにあるのは今のキットの音だけ（16 音）</td></tr>
-<tr><td>内蔵の音</td><td>351 音（キット 16 音 + 追加 4 音（44.1kHz / 24bit）、PRESET の種類ごとの音 130 音・POP・TRANCE 32 音・ENKAI 10 音・デモソングの音 159 音（44.1kHz / 16bit））。音程のある 117 音に音名・コード名を表示（A4 = 440Hz）。VOX の声はオープンソースの読み上げソフト eSpeak NG で作ったもの</td></tr>
-<tr><td>デモソング</td><td>18 曲（Sequence Yard / Let's Play Sequence / Yard Lights / Haze Yard / Candy Yard / Velvet Sequence / Abyss Yard / Driving Sequence / Container Yard / Sequence Orbit / Midnight Yard / Rush Sequence / Two Step Yard / Bounce Sequence / Lagoon Yard / Mirrorball Sequence / Cellar Yard / Snow Sequence、各 約 2 分）</td></tr>
+<tr><td>内蔵の音</td><td>365 音（キット 16 音 + 追加 4 音（44.1kHz / 24bit）、PRESET の種類ごとの音 130 音・POP・TRANCE 32 音・SY DRUMS 14 音（FLAC、ステレオ、強さで 3〜4 段）・ENKAI 10 音・デモソングの音 159 音（44.1kHz / 16bit））。音程のある 117 音に音名・コード名を表示（A4 = 440Hz）。VOX の声はオープンソースの読み上げソフト eSpeak NG で作ったもの</td></tr>
+<tr><td>デモソング</td><td>19 曲（Sequence Yard / Let's Play Sequence / Yard Lights / Haze Yard / Candy Yard / Velvet Sequence / Abyss Yard / Driving Sequence / Container Yard / Sequence Orbit / Midnight Yard / Rush Sequence / Two Step Yard / Bounce Sequence / Lagoon Yard / Mirrorball Sequence / Cellar Yard / Snow Sequence / Reflection Yard、各 約 2 分）</td></tr>
 <tr><td>同時発音</td><td>トラックごとに 1 音（レイヤーの STACK なら 4 音まで同時に。次の音で前の音を短くフェードして止める）</td></tr>
 <tr><td>レイヤー</td><td>1 トラックに 4 枚まで（VELOCITY / CYCLE / RANDOM / STACK）。level 0〜200%・pitch ±24 半音・fine ±100 セント・pan・強さの範囲 1〜127</td></tr>
 <tr><td>キットの読み込み</td><td>フォルダ・ZIP・.xpn・.dslibrary・.sf2。プログラム: MPC の .xpm・MPC 500 / 1000 の .pgm・SFZ・Decent Sampler・SoundFont。音 4000 個・プログラム 200 個まで</td></tr>
@@ -1060,6 +1072,7 @@
 <table>
 <tr><th>項目</th><th>仕様</th></tr>
 <tr><td>OS</td><td>Android 9 以降</td></tr>
+<tr><td>入手先</td><td>公式の配布は Google Play だけです。ほかで配られているものは確認していません</td></tr>
 <tr><td>メモリ</td><td>3GB 以上を推奨（アプリの使用量は再生中に約 200MB）</td></tr>
 <tr><td>画面</td><td>横向き。タブレットは幅 1280dp 以上・高さ 600dp 以上、それ以外はスマートフォン用の画面。表示の密度が高く dp では足りなくても、画面が物理的に大きいタブレット（12 型級など）はタブレット用の画面を画面に合わせて縮めて表示します</td></tr>
 <tr><td>文字の大きさ</td><td>端末の文字サイズの設定は、アプリの画面では 115% まで反映します（それより大きくしても、ボタンや表示が欠けないよう 115% で止めます）。説明書は端末の設定どおりの大きさで表示します</td></tr>
